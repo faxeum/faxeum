@@ -1,4 +1,4 @@
-// Ten changes worth knowing, picked from what Open Terms Archive recorded between 9 Sep and 10 Dec 2026.
+// Ten changes worth knowing, picked from what Open Terms Archive recorded between 29 Sep and 10 Dec 2026.
 // Headlines are ours. Every quote is the vendor's, word for word, and was checked against the two
 // versions on either side of the change. The first one leads the page.
 
@@ -31,6 +31,20 @@ export const NOTABLE: Notable[] = [
     after: [
       'Temporary chats and chats you have when your History setting is off are retained with your account for around two months and used to:',
       'Future chats will still be saved for around 2 months and used to respond to you, process your feedback, and protect Google, its users, and the public, with help from human reviewers.',
+    ],
+  },
+  {
+    app: 'gemini',
+    document: 'Privacy Policy',
+    date: '2026-12-10T23:32:16Z',
+    commit: '732cbdcfdf315fefaa65a98c1a70ef3464ddca18',
+    headline: 'Government requests for your data: “we frequently push back” is gone',
+    note: 'The new text links to Google’s page on government requests, which still says it reviews each request and tries to narrow one that asks for too much.',
+    before: [
+      'As with other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data that you store with Google underpins our approach to complying with these legal requests. Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or doesn’t follow the correct process. Find out more in our Transparency Report.',
+    ],
+    after: [
+      'Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data that you store with Google underpins our approach to complying with these legal requests. For more information about how Google responds to such requests, see our data disclosure policies.',
     ],
   },
   {
@@ -136,20 +150,6 @@ export const NOTABLE: Notable[] = [
     after: [
       'You decide how to use dots and related agentic features, including what access, authority, and instructions you give them. You are responsible for actions they take and content they share on your behalf.',
       'If you are a user connecting your account to a service using SIWC, you agree to share information necessary to authenticate you (including name, email, and/or profile photo) and, where relevant, your ChatGPT usage.',
-    ],
-  },
-  {
-    app: 'copilot',
-    document: 'Privacy Policy',
-    date: '2026-09-09T22:34:10Z',
-    commit: '124e558e2f0716ddf18feac0b1f7258ab0726058',
-    headline: 'The sentence about training “unless you opt out” is gone',
-    note: 'The new version no longer mentions opting out of training; the opt-outs left in it are about ads and promotional messages. Microsoft’s help page on Copilot’s privacy controls still says you can opt out of training at any time.',
-    before: [
-      'We will also use your conversation data to monitor performance, troubleshoot and fix bugs and issues, prevent abuse, and to provide and improve Microsoft Copilot. In some markets, this data can help train our AI models in Microsoft Copilot unless you opt out.',
-    ],
-    after: [
-      'We also use your conversation data to monitor performance, troubleshoot and fix bugs and issues, prevent abuse, and to provide and improve Microsoft Copilot.',
     ],
   },
 ];
