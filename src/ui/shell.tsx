@@ -23,7 +23,7 @@ export const LINKS = {
 } as const;
 
 /** The $FAX contract address. Set it at launch; until then the site says "CA at launch". */
-export const CA: string | null = null;
+export const CA: string | null = '0x4781e389D47A2ceA1a88c28D21D97b474A271934';
 
 /** The contract address as a copy button, shortened on screen; the full address is what gets copied. */
 export function CaCopy() {
