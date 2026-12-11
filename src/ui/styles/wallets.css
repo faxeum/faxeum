@@ -1,0 +1,383 @@
+/* The export tool's reader (drop zone, progress, summary, chat cards), plus what the wallet finder adds: the address
+   box, "which are yours?", and a card per address with every chat that names it. */
+@import "./export.css";
+
+.wallets :is(p, li) {
+  text-wrap: pretty;
+}
+.wallets .empty {
+  margin-top: 16px;
+}
+.wallets .section-head + .empty {
+  margin-top: 0;
+}
+/* An address wraps between its pieces; a piece breaks only when it is wider than the line. */
+.wallets .piece {
+  display: inline-block;
+  max-width: 100%;
+}
+.wallets .sum :is(.label, .sum-sub),
+.pick-title {
+  text-wrap: balance;
+}
+
+/* ---------- step 1: the person's addresses ---------- */
+.wallets .paste-list {
+  height: 172px;
+  min-height: 120px;
+}
+.list-state {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.list-state:empty {
+  margin-top: 0;
+}
+.list-warn {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+  color: var(--p);
+  background: var(--k1);
+  border: 1px dashed rgba(255, 230, 0, 0.5);
+  border-radius: var(--r);
+}
+.list-warn .dot {
+  margin-top: 8px;
+}
+
+/* ---------- step 2: one chat, pasted ---------- */
+.paste-chat {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line2);
+}
+.paste-chat summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 2px 6px 0;
+  cursor: pointer;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--p);
+}
+.paste-chat summary::-webkit-details-marker {
+  display: none;
+}
+.paste-chat summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-top: -4px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.2s var(--ease);
+}
+.paste-chat[open] summary::after {
+  margin-top: 3px;
+  transform: rotate(225deg);
+}
+.paste-chat summary:hover {
+  color: var(--c);
+}
+.paste-chat[open] summary {
+  margin-bottom: 14px;
+}
+.paste-chat .paste {
+  height: 220px;
+  min-height: 140px;
+}
+
+/* ---------- step 3: notes above the answer ---------- */
+.owner-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 16px 20px;
+  background: var(--k1);
+  border: 1px solid rgba(255, 230, 0, 0.4);
+  border-radius: var(--r);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.owner-note .dot {
+  margin-top: 8px;
+}
+
+/* ---------- step 3: which are yours? ---------- */
+.pick {
+  min-width: 0;
+  margin-top: 28px;
+  padding: 24px 26px 22px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+/* Floated, a legend sits inside the card like any heading instead of on its border. */
+.pick-title {
+  float: left;
+  width: 100%;
+  padding: 0;
+}
+.pick-title + * {
+  clear: left;
+}
+.pick .hint {
+  padding-top: 8px;
+  margin-top: 0;
+}
+.pick-list {
+  list-style: none;
+  margin-top: 16px;
+  border-top: 1px solid var(--line2);
+}
+.pick-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line2);
+  cursor: pointer;
+}
+.pick-address {
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--p);
+  overflow-wrap: anywhere;
+  transition: color 0.2s;
+}
+.pick-row:hover .pick-address,
+.pick-row:has(:checked) .pick-address {
+  color: var(--c);
+}
+.pick-meta {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--t);
+  white-space: nowrap;
+}
+.pick-all {
+  margin-top: 16px;
+}
+
+/* ---------- step 3: a card per address, the chats that name it beside it ---------- */
+.addrs {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+.addr {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px 44px;
+  padding: 26px 28px 28px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+/* The scan line passes over each address once, right after the summary's. */
+.addr .scan-once {
+  animation-delay: 0.45s;
+}
+.addr-what {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 14px;
+  min-width: 0;
+}
+.addr-value {
+  max-width: 100%;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: clamp(15px, 1.25vw, 18px);
+  line-height: 1.5;
+  color: var(--p);
+  overflow-wrap: anywhere;
+}
+.addr-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+}
+.addr-count b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(44px, 4vw, 60px);
+  line-height: 0.9;
+  color: var(--c);
+  font-variant-numeric: tabular-nums;
+}
+.addr-count span {
+  font-size: 15.5px;
+  color: var(--p2);
+}
+.addr-seen {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--t);
+}
+
+.addr-chats {
+  min-width: 0;
+  padding-left: 44px;
+  border-left: 1px solid var(--line2);
+}
+.mentions {
+  list-style: none;
+}
+.chats-more {
+  margin-top: 22px;
+}
+.mention {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  min-width: 0;
+}
+.mention + .mention {
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line2);
+}
+.mention-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.mention-date {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--t);
+}
+.mention-title {
+  max-width: 100%;
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(18px, 1.45vw, 21px);
+  line-height: 1.2;
+  color: var(--p);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.mention-near {
+  display: grid;
+  gap: 6px;
+  max-width: 100%;
+  text-wrap: pretty;
+}
+.mention-near q {
+  quotes: none;
+  text-wrap: balance;
+  font-family: var(--mono);
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--p2);
+  overflow-wrap: anywhere;
+}
+/* The short address stays one piece. Inline, not inline-block: a line may break after an inline-block even
+   before a comma, so ", please stop" could start a line on its own. */
+.mention-near mark {
+  white-space: nowrap;
+  /* After Arabic or Hebrew words, the 0 of 0x would join their run and stand apart from its x. */
+  unicode-bidi: isolate;
+  direction: ltr;
+  padding: 3px 5px;
+  border-radius: 4px;
+  background: var(--c-dim);
+  color: var(--c);
+}
+.mention-bare {
+  font-size: 14.5px;
+  color: var(--t);
+}
+.mention-keys {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p);
+}
+.mention-keys a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mention-keys a:hover {
+  color: var(--c);
+}
+.mention-open {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 2px;
+}
+
+/* ---------- step 3: the person's addresses no chat names ---------- */
+.missing {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+.miss {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 14px 18px;
+  background: var(--k);
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+}
+.miss-address {
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: 13.5px;
+  color: var(--p2);
+  overflow-wrap: anywhere;
+}
+.miss-note {
+  font-size: 14.5px;
+  color: var(--t);
+}
+
+@media (max-width: 860px) {
+  .pick {
+    padding: 20px;
+  }
+  .pick-row {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .pick-meta {
+    grid-column: 2;
+  }
+  .addr {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 20px;
+  }
+  .addr-chats {
+    padding: 20px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+}

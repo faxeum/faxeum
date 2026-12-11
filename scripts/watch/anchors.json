@@ -1,0 +1,725 @@
+{
+  "questions": [
+    {
+      "id": "training",
+      "text": "Trains on your chats"
+    },
+    {
+      "id": "opt_out",
+      "text": "Can you opt out of training"
+    },
+    {
+      "id": "retention",
+      "text": "How long chats are kept"
+    },
+    {
+      "id": "after_delete",
+      "text": "Kept after you delete"
+    },
+    {
+      "id": "human_review",
+      "text": "Human review"
+    },
+    {
+      "id": "personalization",
+      "text": "Saved facts and personalization across chats"
+    },
+    {
+      "id": "ads",
+      "text": "Used for ads"
+    },
+    {
+      "id": "sharing",
+      "text": "Shared with third parties"
+    },
+    {
+      "id": "export",
+      "text": "Export your data"
+    },
+    {
+      "id": "account_deletion",
+      "text": "Delete your account"
+    },
+    {
+      "id": "storage",
+      "text": "Where data is stored"
+    },
+    {
+      "id": "min_age",
+      "text": "Minimum age"
+    }
+  ],
+  "apps": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "service": "ChatGPT",
+      "cells": {
+        "training": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/",
+          "quote": "ChatGPT, for instance, improves by further training on the conversations people have with it, unless you opt out.",
+          "label": "Trains on your chats unless you opt out"
+        },
+        "opt_out": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/",
+          "quote": "To turn off training for your ChatGPT and Operator conversations, follow the instructions in our Data Controls FAQ. Once you opt out, new conversations will not be used to train our models.",
+          "label": "You can turn it off for new chats"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "Information we retain until you delete it: Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific Memories, or delete your account.",
+          "label": "Kept until you delete them"
+        },
+        "after_delete": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "Once you choose to delete Personal Data, we will remove it from our systems within 30 days unless we need to retain it for longer as described below, or it has already been de-identified and disassociated from your account when you allow us to use your Content to improve our models.",
+          "label": "Removed within 30 days, with exceptions"
+        },
+        "human_review": {
+          "doc": "Terms of Service",
+          "url": "https://openai.com/policies/eu-terms-of-use/",
+          "quote": "We use automated systems and human review to identify and address content that violates our Terms, including our Usage Policies.",
+          "label": "Human review is used to find content that breaks its terms"
+        },
+        "personalization": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "You can decide whether we will remember details between chats to make Content more personalized and relevant.",
+          "label": "Can remember details between chats; your choice"
+        },
+        "ads": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "Where ads personalisation is available and “on”, we use past chats to make the ads you see more relevant.",
+          "label": "Past chats shape your ads when ad personalization is on"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "To assist us in meeting business operations needs and to perform certain services and functions, we disclose Personal Data to vendors and service providers, including providers of hosting services, customer service vendors, cloud services, content delivery services, support and safety services, email communication software, web analytics services, payment and transaction processors, search and shopping providers, and information technology providers.",
+          "label": "Disclosed to vendors and service providers"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "You can export your ChatGPT history and data in your account’s data controls.",
+          "label": "Export it from your data controls"
+        },
+        "account_deletion": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "You can delete or archive chats in ChatGPT, or delete your account entirely.",
+          "label": "You can delete chats or your whole account"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "url": "https://openai.com/policies/eu-privacy-policy/",
+          "quote": "OpenAI processes your Personal Data on servers located outside of the EEA, Switzerland and the UK for the purposes described in this policy. This includes processing and storing your Personal Data in our facilities and servers in the United States or in countries or territories where our affiliates and partners or our vendors and service providers are located.",
+          "label": "Outside the EEA, including the United States"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "url": "https://openai.com/policies/eu-terms-of-use/",
+          "quote": "You must be at least 13 years old or the minimum age required in your country to consent to use the Services. If you are under 18, you must have your parent or legal guardian’s permission to use the Services and ask them to read these Terms with you.",
+          "label": "13+; under 18 needs a parent's permission"
+        }
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "service": "Claude.ai",
+      "cells": {
+        "training": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings.",
+          "label": "Trains on your chats unless you opt out"
+        },
+        "opt_out": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms).",
+          "label": "Opt out in account settings; flagged or reported chats are still used"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "Anthropic retains your personal data for as long as reasonably necessary for the purposes and criteria outlined in this Privacy Policy and explained further in our privacy center.",
+          "label": "For as long as reasonably necessary"
+        },
+        "after_delete": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days.",
+          "label": "Gone from your history at once, from its back-end within 30 days"
+        },
+        "human_review": null,
+        "personalization": null,
+        "ads": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "Anthropic does not “sell” your personal data as that term is defined by applicable laws and regulations. You can opt-out of sharing your personal data for targeted advertising to promote our products and services, and we will honor global privacy controls.",
+          "label": "Doesn't sell your data as the law defines it; you can opt out of ad sharing"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "Service providers & business partners: Anthropic may receive and disclose the categories of personal data described above with service providers and business partners for a variety of business purposes, including website and data hosting, ensuring compliance with industry standards, research, auditing, data processing, investigating and resolving safety and security issues, preventing and investigating fraud, abuse, and violations of our Usage Policy, and providing you with the Services.",
+          "label": "Disclosed to service providers and business partners"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "Access & data portability: the right to request a copy of the personal data Anthropic processes about you, subject to certain exceptions and conditions.",
+          "label": "You can request a copy, with exceptions"
+        },
+        "account_deletion": {
+          "doc": "Terms of Service",
+          "quote": "You may close your Account at any time by contacting us at support@anthropic.com.",
+          "label": "Close your account by emailing support"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "url": "https://www.anthropic.com/legal/privacy",
+          "quote": "Anthropic is a global company, and when you access our Services, your personal data is transferred to our servers in the US, or to other countries outside the European Economic Area (“EEA”) and the UK for the purposes outlined in Section 2 of this Privacy Policy, for example to provide you with the Service, or to train our models, or to conduct research.",
+          "label": "Transferred to servers in the US and other non-EEA countries"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "You must be at least 18 years old to use the Services.",
+          "label": "18+"
+        }
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "service": "Gemini",
+      "formerly": ["Google Generative AI Services"],
+      "cells": {
+        "training": {
+          "doc": "Privacy Policy",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+          "quote": "Depending on your settings, Google also uses your history to train generative AI models and personalize your experience.",
+          "label": "Trains on your chat history, depending on your settings"
+        },
+        "opt_out": {
+          "doc": "Privacy Policy",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+          "quote": "You can control whether Google uses your chat content, including text & attachments, to train generative AI models in Gemini History.",
+          "label": "You control it in Gemini History"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+          "quote": "You can change your auto-delete setting in Gemini History from the default of 18 months to 3 months, 36 months, or indefinite. You can also manually delete your Gemini Apps chats anytime.",
+          "label": "Auto-deleted after 18 months by default"
+        },
+        "after_delete": {
+          "doc": "Privacy Policy",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+          "quote": "Chats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your history. Instead, they are retained for up to three years.",
+          "label": "Human-reviewed chats kept up to 3 years after you delete"
+        },
+        "human_review": {
+          "doc": "Privacy Policy",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+          "quote": "A subset of chats are reviewed by human reviewers (including Google’s trained service providers) to help improve Google services.",
+          "label": "Some chats are reviewed by humans"
+        },
+        "personalization": {
+          "doc": "Privacy Policy",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+          "quote": "Depending on eligibility and your settings, Gemini can remember specific facts, interests, and preferences across conversations so you don’t have to repeat info in new chats.",
+          "label": "Can remember facts and preferences across chats"
+        },
+        "ads": {
+          "doc": "Privacy Policy",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+          "quote": "By default, your Gemini Apps chats are not being used to show you ads. If this changes, we will clearly communicate it to you.",
+          "label": "Not used for ads by default"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "url": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
+          "quote": "We do not share your personal information with companies, organisations or individuals outside of Google except in the following cases:",
+          "label": "Not shared outside Google, except in listed cases"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "url": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
+          "quote": "You can export a copy of content in your Google Account if you want to back it up or use it with a service outside of Google.",
+          "label": "You can export a copy"
+        },
+        "account_deletion": {
+          "doc": "Privacy Policy",
+          "url": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
+          "quote": "You can edit or delete your account at any time through your Google Account settings.",
+          "label": "Delete your account anytime in Google Account settings"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "url": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
+          "quote": "We maintain servers around the world and your information may be processed on servers located outside the country where you live.",
+          "label": "May be processed on servers outside your country"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "url": "https://policies.google.com/terms?hl=en-GB&gl=IE",
+          "quote": "If you’re under the age required to manage your own Google Account, you must have your parent or legal guardian’s permission to use a Google Account.",
+          "label": "Parent's permission needed if you're under the age to manage your own account"
+        }
+      }
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "service": "Meta AI",
+      "cells": {
+        "training": {
+          "doc": "Terms of Service",
+          "quote": "The Meta Privacy Policy explains how we process your personal information in the context of AIs, including how we use your interactions with AIs to improve AI at Meta.",
+          "label": "Your AI chats are used to improve AI at Meta"
+        },
+        "opt_out": null,
+        "retention": null,
+        "after_delete": {
+          "doc": "Terms of Service",
+          "quote": "Depending on how you use AIs, deleting individual messages, entire threads, or even your account may not delete our copy of your personal information, and the Privacy Center describes the correct way to delete your personal information.",
+          "label": "Deleting chats or your account may not delete Meta's copy"
+        },
+        "human_review": {
+          "doc": "Terms of Service",
+          "quote": "In some cases, Meta will review your interactions with AIs, including the content of your conversations with or messages to AIs, and this review can be automated or manual (human).",
+          "label": "Chats may be reviewed, including by humans"
+        },
+        "personalization": {
+          "doc": "Terms of Service",
+          "quote": "When information is shared with AIs, the AIs will sometimes retain and use that information. Do not share information that you don’t want the AIs to use and retain, such as information about sensitive topics.",
+          "label": "The AIs may keep and use what you tell them"
+        },
+        "ads": null,
+        "sharing": {
+          "doc": "Terms of Service",
+          "quote": "Meta may share certain information with select partners, like search engines, to provide you with the most relevant information in connection with our AIs.",
+          "label": "Shared with select partners such as search engines"
+        },
+        "export": {
+          "doc": "Terms of Service",
+          "quote": "Depending on where you reside, you or an authorized agent may have the right to request access to your personal information from Meta in a portable format, deletion of your personal information, or correction of your personal information, subject to certain exceptions.",
+          "label": "Portable copy on request, depending on where you live"
+        },
+        "account_deletion": {
+          "doc": "Terms of Service",
+          "quote": "It is important that you review the Privacy Center before you try to delete any personal information or delete or deactivate your account.",
+          "label": "Read the Privacy Center before deleting your account"
+        },
+        "storage": null,
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "Without limiting the Meta Terms of Service or any other applicable terms or policies, you cannot access AIs if you are under the age of 13 (or such greater age required in your country or territory) or if you are prohibited from receiving our services or software under applicable laws.",
+          "label": "13+, higher where your country requires"
+        }
+      }
+    },
+    {
+      "id": "copilot",
+      "name": "Copilot",
+      "service": "Microsoft Copilot",
+      "cells": {
+        "training": {
+          "doc": "Privacy Policy",
+          "quote": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models.",
+          "label": "Your data may be used to train AI models"
+        },
+        "opt_out": {
+          "doc": "Terms of Service",
+          "quote": "The Microsoft Privacy Statement explains how we use Your Content, and the privacy options in Copilot give you control over some of those uses.",
+          "label": "Privacy options control some uses of your content"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfil the transactions you request.",
+          "label": "As long as necessary for the services you use"
+        },
+        "after_delete": null,
+        "human_review": {
+          "doc": "Terms of Service",
+          "quote": "Copilot may include both automated and manual (human) processing of data. You shouldn’t share any information with Copilot that you don’t want us to review.",
+          "label": "Your data may be processed by humans"
+        },
+        "personalization": {
+          "doc": "Privacy Policy",
+          "quote": "For users in some markets, Microsoft Copilot can use your conversation history (including any memories you save) to personalise your experience.",
+          "label": "Can use your chat history to personalize, in some markets"
+        },
+        "ads": {
+          "doc": "Privacy Policy",
+          "quote": "Microsoft Copilot also uses prompts and related data to provide and improve services, including relevant advertising.",
+          "label": "Prompts are used for relevant advertising"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "quote": "We provide data to Microsoft-controlled affiliates and subsidiaries and to vendors working on our behalf.",
+          "label": "Shared with affiliates and vendors working for Microsoft"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "quote": "If you are signed into Microsoft Copilot with your Microsoft account, you can view, access, export and delete Copilot activity history from your privacy dashboard.",
+          "label": "Export or delete activity history in the privacy dashboard"
+        },
+        "account_deletion": {
+          "doc": "Privacy Policy",
+          "quote": "You can visit the Microsoft account website if you want to access, edit, or remove your account’s profile and payment information, change your password, add security information or close your account.",
+          "label": "Close your account on the Microsoft account website"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "quote": "Typically, the primary storage location is in your region or in the United States, often with a backup to a data centre in another region.",
+          "label": "Usually your region or the US, often backed up in another region"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "To use Copilot you must have a Microsoft Account, and you need to be old enough at least 13, but sometimes older, depending on your country’s laws.",
+          "label": "13+, older in some countries"
+        }
+      }
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "service": "Grok",
+      "cells": {
+        "training": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "quote": "To train and improve our models We process Publicly available data, User Content, X Public posts for over 18 year olds and Feedback Data",
+          "label": "Your content is processed to train models"
+        },
+        "opt_out": {
+          "doc": "Terms of Service",
+          "quote": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.",
+          "label": "Logged in, you choose whether it trains on your content"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy/",
+          "quote": "We retain your personal information where we have an ongoing legitimate business need to do so.",
+          "label": "While there is an ongoing business need"
+        },
+        "after_delete": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy/",
+          "quote": "Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.",
+          "label": "Deleted within 30 days, with legal and safety exceptions"
+        },
+        "human_review": {
+          "doc": "Terms of Service",
+          "quote": "Our authorized personnel may review how you use the Service and your User Content for specific business purposes, including improving product features, investigating security incidents and potential misuse of our Service, and complying with our legal obligations.",
+          "label": "Staff may review your content"
+        },
+        "personalization": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "quote": "This is necessary to perform our contract; otherwise this is necessary for our legitimate interests (to provide and maintain our Service, including customising Output in response to your prompts and- for over-18 users who use X to sign in to our Service - personalising the interaction with the Service)",
+          "label": "Personalized for over-18s who sign in with X"
+        },
+        "ads": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy/",
+          "quote": "This data obtained from these cookies and similar technologies may be used for several different purposes, including to: Provide useful features to simplify your experience with our Services; Deliver relevant content and targeted advertising;",
+          "label": "Cookie data may be used for targeted ads"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "quote": "We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service.",
+          "label": "Parts of your input go to Brave for search"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "quote": "You can object to processing of your personal information when our processing is based on our legitimate interests, ask us to restrict processing of your personal information or request portability of your personal information, (i.e., your data to be transferred in a readable and standardized format).",
+          "label": "You can request a portable copy"
+        },
+        "account_deletion": {
+          "doc": "Terms of Service",
+          "quote": "You are free to stop using our Service at any time and close your account.",
+          "label": "Close your account anytime"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "quote": "We process all of your personal information in the United States, where we maintain our primary data centers.",
+          "label": "All processed in the United States"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "You must be at least 13 years old or the minimum age required in your country to use the Service, and you must confirm that you meet the minimum age requirement. If you are a teenager between the ages of 13 and 17 years old, you must have your parent or legal guardian's permission to use the Service, and they must agree to our Terms of Service.",
+          "label": "13+; ages 13 to 17 need a parent's permission"
+        }
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "service": "DeepSeek",
+      "cells": {
+        "training": {
+          "doc": "Terms of Service",
+          "quote": "Under the premise of secure encryption technology processing, strict de-identification rendering, and irreversibility to identify specific individuals, we may, to a minimal extent, use Inputs and Outputs to provide, maintain, operate, develop or improve the Services or the underlying technologies supporting the Services.",
+          "label": "May use de-identified chats to improve its services"
+        },
+        "opt_out": {
+          "doc": "Terms of Service",
+          "quote": "If you refuse to allow us to process the data in the manner described above, you can opt out by turning off \"Improve the model for everyone\".",
+          "label": "Turn off “Improve the model for everyone”"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "quote": "For example, when we process your Personal Data to provide you with the Services, we keep this Personal Data for as long as you have an account. This Personal Data includes your account Personal Data, input and payment Personal Data.",
+          "label": "Your inputs are kept as long as you have an account"
+        },
+        "after_delete": {
+          "doc": "Terms of Service",
+          "quote": "However, even after the user deletes the account, we still have the right to: Retain certain data of the user as required by laws and regulations.",
+          "label": "Some data kept after account deletion, as laws require"
+        },
+        "human_review": {
+          "doc": "Terms of Service",
+          "quote": "To fulfill legal and compliance requirements, DeepSeek has the right to use technical means to review the behavior of users using the Services, including but not limited to establishing risk filtering mechanisms, and creating databases for illegal content features.",
+          "label": "Reviews how you use it by technical means"
+        },
+        "personalization": null,
+        "ads": {
+          "doc": "Privacy Policy",
+          "quote": "NOTE WE DO NOT ENGAGE IN TARGETED ADVERTISING, “SELL” PERSONAL DATA OR USE PERSONAL DATA FOR “PROFILING” OR OTHERWISE ENGAGE IN AUTOMATED PROCESSING OF PERSONAL DATA TO MAKE DECISIONS THAT COULD HAVE LEGAL OR SIMILARLY SIGNIFICANT IMPACT ON YOU OR OTHERS.",
+          "label": "Says it does no targeted advertising"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "quote": "We integrate third-party APIs to provide search services, and we will share your input keywords to provide these services.",
+          "label": "Input keywords go to third-party search APIs"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "quote": "Should you choose to do so, you may also copy or delete your chat history via your settings.",
+          "label": "Copy or delete chat history in settings"
+        },
+        "account_deletion": {
+          "doc": "Privacy Policy",
+          "quote": "If you choose to delete your account, you will not be able to reactivate your account or retrieve any of the content or Personal Data in connection with your account.",
+          "label": "Account deletion can't be undone"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "quote": "To provide you with our services, we directly collect, process and store your Personal Data in People's Republic of China.",
+          "label": "Stored in the People's Republic of China"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "The Services are primarily intended for adults. If you are under 18 years old or the minimum age required in your country, please read these Terms with your legal guardian and use the Services only with the consent of your legal guardian.",
+          "label": "Mainly for adults; under 18 needs a guardian's consent"
+        }
+      }
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "service": "Perplexity",
+      "cells": {
+        "training": {
+          "doc": "Privacy Policy",
+          "quote": "We also use data to: Identify you when you visit our sites. Complete transactions. Improve or create services and products, including our AI models.",
+          "label": "Data is used to improve its AI models"
+        },
+        "opt_out": null,
+        "retention": {
+          "doc": "Privacy Policy",
+          "quote": "We keep your personal data for only as long as necessary to fulfil the purposes in this Notice unless a longer retention period is required or permitted by law.",
+          "label": "As long as necessary for its stated purposes"
+        },
+        "after_delete": {
+          "doc": "Privacy Policy",
+          "quote": "Note, however, that in many cases we must keep your personal data to comply with legal obligations, resolve disputes, enforce agreements, or for other business purposes.",
+          "label": "In many cases kept for legal or business reasons"
+        },
+        "human_review": null,
+        "personalization": {
+          "doc": "Privacy Policy",
+          "quote": "We also use this data to understand your preferences, create convenient services across sessions, and otherwise allow you to tailor your experience to your interests and needs.",
+          "label": "Learns your preferences across sessions"
+        },
+        "ads": {
+          "doc": "Privacy Policy",
+          "quote": "Among other things, third parties may use this data to serve ads tailored to your interests, which may include ads about our products or services.",
+          "label": "Third parties may use shared data for tailored ads"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "quote": "We may share data with third parties to measure the performance of our advertising, including via server-to-server connections and web attribution and measurement technologies (e.g., a cookie or a pixel).",
+          "label": "Shared with third parties to measure its ads"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "quote": "You can export or delete your data yourself from your account settings.",
+          "label": "Export or delete it in account settings"
+        },
+        "account_deletion": {
+          "doc": "Privacy Policy",
+          "quote": "Go to https://www.perplexity.ai/account/details, or click the bottom-left corner and select My Account. Scroll to the bottom of the page and select Delete account / Learn more.",
+          "label": "Delete it under My Account"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "quote": "By submitting your personal data to us you agree to the transfer, storage, and processing of your data in a country other than your country of residence including, but not limited to, the United States.",
+          "label": "May be stored outside your country, including the US"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "You must be at least 18 years old and legally an adult under the laws where you live to use the Services. If the age of adulthood where you live is higher than 18, you must meet that higher age requirement.",
+          "label": "18+ from 1 Jan 2027, or your country's age of adulthood"
+        }
+      }
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen Chat",
+      "service": "Qwen Chat",
+      "cells": {
+        "training": {
+          "doc": "Privacy Policy",
+          "quote": "Model training and improvement: We may use de-identified user content and feedback data to train and improve the accuracy, performance, and quality of our AI models and services.",
+          "label": "De-identified chats may be used for training"
+        },
+        "opt_out": {
+          "doc": "Terms of Service",
+          "quote": "You may opt out of model training by notifying us at privacy@qwen.com. After you opt out, we will no longer use your content for model training, but feedback you provide regarding content will still be used for model training.",
+          "label": "Opt out by emailing privacy@qwen.com; feedback is still used"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "quote": "We retain your personal data only for as long as necessary to provide services to you and fulfill the purposes described in this policy.",
+          "label": "As long as necessary for the service"
+        },
+        "after_delete": {
+          "doc": "Privacy Policy",
+          "quote": "In certain circumstances, we may need to continue retaining your personal data after your account has been deleted.",
+          "label": "Some data may be kept after account deletion"
+        },
+        "human_review": {
+          "doc": "Privacy Policy",
+          "quote": "Unless necessary for security, fraud/abuse prevention, debugging, or compliance with applicable laws and regulations, we will not manually review the input content you submit.",
+          "label": "No manual review, except for security, abuse, debugging or law"
+        },
+        "personalization": {
+          "doc": "Privacy Policy",
+          "quote": "Personalized services: Used to provide personalized services, including retaining specific details from your conversations through the Memory feature to provide more personalized and consistent responses in future conversations.",
+          "label": "Keeps details from your chats for future replies"
+        },
+        "ads": {
+          "doc": "Privacy Policy",
+          "quote": "Subject to legal requirements, we may share some automatically collected device information with advertising and analytics partners that assist in promoting Qwen services, so that relevant ads can be displayed on third-party platforms and the effectiveness and reach of marketing campaigns can be evaluated.",
+          "label": "Device info shared with ad partners to promote Qwen"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "quote": "When you use AI features, such as AI chat, document summarization, image analysis, and translation, your input content is sent to our AI technology service provider, Alibaba Cloud (Singapore) Private Limited, for processing.",
+          "label": "Chats are sent to Alibaba Cloud (Singapore) for processing"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "quote": "Right to be informed/access: You have the right to request a copy of your personal data that we have collected, as well as information about how it is processed.",
+          "label": "You can request a copy of your data"
+        },
+        "account_deletion": {
+          "doc": "Privacy Policy",
+          "quote": "Currently, you may choose to delete your account yourself from the Qwen Settings page.",
+          "label": "Delete your account in Qwen Settings"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "quote": "We collect, process, and store your personal data in Singapore, whose data protection laws may differ from those in your jurisdiction.",
+          "label": "Stored in Singapore"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "You must be at least 18 years old or meet the minimum age required to consent to using this Service in your location, whichever is greater.",
+          "label": "18+, or your local minimum if higher"
+        }
+      }
+    },
+    {
+      "id": "vibe",
+      "name": "Vibe (formerly Le Chat)",
+      "service": "Vibe",
+      "cells": {
+        "training": {
+          "doc": "Terms of Service",
+          "quote": "We do not use Your Data to train our artificial intelligence models except (a) when you have not opted out of training or (b) when you provide Feedback to us.",
+          "label": "Trains on your chats unless you opt out"
+        },
+        "opt_out": {
+          "doc": "Privacy Policy",
+          "quote": "We’ve introduced a user control which allows you to object to the use of your input and output data for model training directly from your account.",
+          "label": "Opt out from your account"
+        },
+        "retention": {
+          "doc": "Privacy Policy",
+          "quote": "Data we use to provide Vibe to you: we keep your Input and Output until you delete your account or until you delete the conversation from Vibe.",
+          "label": "Kept until you delete the chat or your account"
+        },
+        "after_delete": {
+          "doc": "Privacy Policy",
+          "quote": "Account Data (such as the phone number or email address you provided to verify or change your account password, etc.): for 1 year after you delete your account.",
+          "label": "Account data kept 1 year after you delete your account"
+        },
+        "human_review": {
+          "doc": "Privacy Policy",
+          "quote": "Our Team Members. Authorized members of our teams who need to access your personal data, strictly to perform their jobs",
+          "label": "Authorized staff may access it for their jobs"
+        },
+        "personalization": {
+          "doc": "Privacy Policy",
+          "quote": "To enhance your experience on Vibe via the Memory feature (now becoming Knowledge Base) by providing you more relevant and personalized answers based on your past interactions with Vibe.",
+          "label": "Personalized answers based on your past chats"
+        },
+        "ads": {
+          "doc": "Privacy Policy",
+          "quote": "Mistral AI has not “sold,” “shared,” or engaged in “targeted advertising” with (as those terms are defined under U.S. state privacy laws) any personal data of consumers in the preceding 12 months, including of any consumer that we know is under 18 years old.",
+          "label": "No targeted advertising in the past 12 months, in US-law terms"
+        },
+        "sharing": {
+          "doc": "Privacy Policy",
+          "quote": "Additionally, we may share all or part of your personal data with our service providers.",
+          "label": "May be shared with service providers"
+        },
+        "export": {
+          "doc": "Privacy Policy",
+          "quote": "We've introduced a user control which allows you to export your data at all times from your Mistral AI account.",
+          "label": "Export your data anytime from your account"
+        },
+        "account_deletion": {
+          "doc": "Privacy Policy",
+          "quote": "We’ve introduced a user control which allows you to delete your account at all times.",
+          "label": "Delete your account anytime"
+        },
+        "storage": {
+          "doc": "Privacy Policy",
+          "quote": "We prioritize selecting providers within the European Union that strictly adhere to the GDPR. However, in exceptional cases, we may opt for non-EU providers that meet our high standards of data security and Personal Data protection.",
+          "label": "Mostly EU providers; non-EU in exceptional cases"
+        },
+        "min_age": {
+          "doc": "Terms of Service",
+          "quote": "You must be at least thirteen (13) years old to use the Mistral AI Products. In addition, you must have parental or legal guardian permission, where required, if you are a minor creating a Mistral AI account or using the Mistral AI Products.",
+          "label": "13+; minors need a guardian's permission where required"
+        }
+      }
+    }
+  ]
+}

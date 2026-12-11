@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "about": "Key finder rules. Each pattern is a JavaScript regular expression. 'prefix' marks the public part a masked preview may show; 'group' picks the capture group that holds the secret when the pattern needs words around it; 'check' runs an extra test in code; 'mixed' requires upper case, lower case and a digit. Earlier rules win when two match the same text.",
+  "credits": [
+    {
+      "name": "gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2019 Zachary Rice",
+      "adapted": [
+        "anthropic",
+        "openai",
+        "github",
+        "github-fine-grained",
+        "gitlab",
+        "stripe-live",
+        "stripe-test",
+        "slack-token",
+        "slack-webhook",
+        "telegram-bot",
+        "twilio-api-key",
+        "sendgrid",
+        "mailgun",
+        "huggingface",
+        "npm",
+        "pypi",
+        "aws-access-key",
+        "google-api-key",
+        "perplexity",
+        "jwt"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "anthropic",
+      "label": "Anthropic API key",
+      "pattern": "(?<![\\w-])sk-ant-(?:api|admin|oat|ort)\\d{2}-[A-Za-z0-9_-]{80,120}(?![\\w-])",
+      "prefix": "^sk-ant-[a-z]+\\d{2}-",
+      "confidence": "high",
+      "revoke": "https://platform.claude.com/settings/keys",
+      "steps": [
+        "Open the Claude Console keys page, find this key and delete it.",
+        "Create a new key and update the apps that use it."
+      ]
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter API key",
+      "pattern": "(?<![\\w-])sk-or-v1-[0-9a-f]{64}(?![\\w-])",
+      "prefix": "^sk-or-v1-",
+      "confidence": "high",
+      "revoke": "https://openrouter.ai/settings/keys",
+      "steps": [
+        "Open OpenRouter's keys page and delete this key.",
+        "Create a new key, and set a credit limit on it."
+      ]
+    },
+    {
+      "id": "openai",
+      "label": "OpenAI API key",
+      "pattern": "(?<![\\w-])(?:sk-(?:proj|svcacct|admin)-[A-Za-z0-9_-]{40,}|sk-[A-Za-z0-9]{20}T3BlbkFJ[A-Za-z0-9]{20})(?![\\w-])",
+      "prefix": "^sk-(?:proj-|svcacct-|admin-)?",
+      "confidence": "high",
+      "revoke": "https://platform.openai.com/api-keys",
+      "steps": [
+        "Open OpenAI's API keys page and revoke this key.",
+        "Create a new key and update the apps that use it."
+      ]
+    },
+    {
+      "id": "perplexity",
+      "label": "Perplexity API key",
+      "pattern": "(?<![\\w-])pplx-[A-Za-z0-9]{48}(?![\\w-])",
+      "prefix": "^pplx-",
+      "confidence": "high",
+      "revoke": "https://console.perplexity.ai",
+      "steps": [
+        "Open the Perplexity API console and delete this key.",
+        "Create a new key and update the apps that use it."
+      ]
+    },
+    {
+      "id": "github",
+      "label": "GitHub token",
+      "pattern": "(?<![\\w-])gh[pousr]_[A-Za-z0-9]{36}(?![\\w-])",
+      "prefix": "^gh[pousr]_",
+      "confidence": "high",
+      "revoke": "https://github.com/settings/tokens",
+      "steps": [
+        "Open GitHub's token settings and delete this token. A gho_/ghu_/ghs_ token belongs to an app: revoke that app under Settings, Applications.",
+        "Check your security log (Settings, Security log) for anything you don't recognize."
+      ]
+    },
+    {
+      "id": "github-fine-grained",
+      "label": "GitHub fine-grained token",
+      "pattern": "(?<![\\w-])github_pat_[A-Za-z0-9_]{82}(?![\\w-])",
+      "prefix": "^github_pat_",
+      "confidence": "high",
+      "revoke": "https://github.com/settings/personal-access-tokens",
+      "steps": [
+        "Open GitHub's fine-grained token settings and delete this token.",
+        "Check your security log (Settings, Security log) for anything you don't recognize."
+      ]
+    },
+    {
+      "id": "gitlab",
+      "label": "GitLab token",
+      "pattern": "(?<![\\w-])gl(?:pat|dt|rt|ptt|ft)-[A-Za-z0-9_-]{20,300}(?:\\.[A-Za-z0-9_-]{2,})*(?![\\w-])",
+      "prefix": "^gl[a-z]+-",
+      "confidence": "high",
+      "revoke": "https://gitlab.com/-/user_settings/personal_access_tokens",
+      "steps": [
+        "Open GitLab's access token settings and revoke this token (deploy and runner tokens live in the project's settings).",
+        "Create a new token with only the scopes you need."
+      ]
+    },
+    {
+      "id": "stripe-live",
+      "label": "Stripe live secret key",
+      "pattern": "(?<![\\w-])[rs]k_live_[A-Za-z0-9]{24,99}(?![\\w-])",
+      "prefix": "^[rs]k_live_",
+      "confidence": "high",
+      "revoke": "https://dashboard.stripe.com/apikeys",
+      "steps": [
+        "Open Stripe's API keys page and roll this key (Roll key, expire now).",
+        "Check recent payments, payouts and refunds for anything you didn't do."
+      ]
+    },
+    {
+      "id": "stripe-test",
+      "label": "Stripe test secret key",
+      "pattern": "(?<![\\w-])[rs]k_test_[A-Za-z0-9]{24,99}(?![\\w-])",
+      "prefix": "^[rs]k_test_",
+      "confidence": "high",
+      "note": "Test mode: it can't move real money, but roll it anyway.",
+      "revoke": "https://dashboard.stripe.com/test/apikeys",
+      "steps": ["Open Stripe's test API keys page and roll this key."]
+    },
+    {
+      "id": "stripe-webhook",
+      "label": "Stripe webhook signing secret",
+      "pattern": "(?<![\\w-])whsec_[A-Za-z0-9+/=]{32,}(?![\\w-])",
+      "prefix": "^whsec_",
+      "confidence": "high",
+      "revoke": "https://dashboard.stripe.com/webhooks",
+      "steps": [
+        "Open Stripe's webhooks page, pick the endpoint and roll its signing secret.",
+        "Update the server that checks the signatures."
+      ]
+    },
+    {
+      "id": "slack-token",
+      "label": "Slack token",
+      "pattern": "(?<![\\w-])(?:xox[abeoprs]-(?:\\d+-)+[A-Za-z0-9-]{10,}|xapp-\\d-[A-Z0-9]+-\\d+-[a-z0-9]+)(?![\\w-])",
+      "prefix": "^x(?:ox[a-z]|app)-",
+      "confidence": "high",
+      "revoke": "https://api.slack.com/apps",
+      "steps": [
+        "Open your Slack app's settings and revoke or regenerate this token (OAuth & Permissions, or Basic Information for app-level tokens).",
+        "Check the workspace's access logs for anything you don't recognize."
+      ]
+    },
+    {
+      "id": "slack-webhook",
+      "label": "Slack webhook URL",
+      "pattern": "https://hooks\\.slack\\.com/(?:services|workflows|triggers)/[A-Za-z0-9+/_-]{30,80}",
+      "prefix": "^https://hooks\\.slack\\.com/[a-z]+/",
+      "confidence": "high",
+      "revoke": "https://api.slack.com/apps",
+      "steps": [
+        "Open your Slack app's Incoming Webhooks page and remove this webhook.",
+        "Add a new webhook and update whatever posts to it."
+      ]
+    },
+    {
+      "id": "telegram-bot",
+      "label": "Telegram bot token",
+      "pattern": "(?<![\\w:-])\\d{6,12}:A[A-Za-z0-9_-]{34}(?![\\w-])",
+      "prefix": "^\\d+:",
+      "confidence": "high",
+      "revoke": "https://t.me/BotFather",
+      "steps": [
+        "Message @BotFather, send /revoke and pick this bot to get a new token.",
+        "Update the bot's server with the new token."
+      ]
+    },
+    {
+      "id": "discord-bot",
+      "label": "Discord bot token",
+      "pattern": "(?<![\\w.-])[MNO][A-Za-z0-9_-]{23,25}\\.[A-Za-z0-9_-]{6}\\.[A-Za-z0-9_-]{27,38}(?![\\w.-])",
+      "prefix": "^[^.]+\\.",
+      "confidence": "high",
+      "revoke": "https://discord.com/developers/applications",
+      "steps": [
+        "Open the Discord developer portal, pick the app, go to Bot and press Reset Token.",
+        "Update the bot's server with the new token."
+      ]
+    },
+    {
+      "id": "discord-webhook",
+      "label": "Discord webhook URL",
+      "pattern": "https://(?:ptb\\.|canary\\.)?discord(?:app)?\\.com/api/webhooks/\\d{17,20}/[A-Za-z0-9_-]{60,70}",
+      "prefix": "^https://[^/]+/api/webhooks/\\d+/",
+      "confidence": "high",
+      "revoke": "https://discord.com/developers/applications",
+      "steps": [
+        "In Discord, open the channel's settings, Integrations, Webhooks, and delete this webhook.",
+        "Make a new webhook and update whatever posts to it."
+      ]
+    },
+    {
+      "id": "twilio-auth-token",
+      "label": "Twilio auth token",
+      "pattern": "twilio[\\s\\S]{0,40}?(?:auth|token|secret)[\\s\\S]{0,20}?(?<![0-9a-f])([0-9a-f]{32})(?![0-9a-f])",
+      "flags": "i",
+      "group": 1,
+      "confidence": "medium",
+      "revoke": "https://console.twilio.com/",
+      "steps": [
+        "Open the Twilio console, Account, API keys & tokens, and request a secondary auth token, then promote it so this one stops working.",
+        "Update the apps that use it."
+      ]
+    },
+    {
+      "id": "twilio-api-key",
+      "label": "Twilio API key SID",
+      "pattern": "(?<![\\w-])SK[0-9a-fA-F]{32}(?![\\w-])",
+      "prefix": "^SK",
+      "confidence": "medium",
+      "note": "The key's ID. Its secret is often pasted right next to it.",
+      "revoke": "https://console.twilio.com/",
+      "steps": ["Open the Twilio console, Account, API keys & tokens, and delete this API key."]
+    },
+    {
+      "id": "sendgrid",
+      "label": "SendGrid API key",
+      "pattern": "(?<![\\w-])SG\\.[A-Za-z0-9_-]{22}\\.[A-Za-z0-9_-]{43}(?![\\w-])",
+      "prefix": "^SG\\.",
+      "confidence": "high",
+      "revoke": "https://app.sendgrid.com/settings/api_keys",
+      "steps": [
+        "Open SendGrid's API keys page and delete this key.",
+        "Check recent sends for mail you didn't send."
+      ]
+    },
+    {
+      "id": "mailgun",
+      "label": "Mailgun API key",
+      "pattern": "(?<![\\w-])key-[0-9a-f]{32}(?![\\w-])",
+      "prefix": "^key-",
+      "confidence": "high",
+      "revoke": "https://app.mailgun.com/settings/api_security",
+      "steps": [
+        "Open Mailgun's API security page and delete this key.",
+        "Check sending logs for mail you didn't send."
+      ]
+    },
+    {
+      "id": "mailgun-v2",
+      "label": "Mailgun API key",
+      "pattern": "mailgun[\\s\\S]{0,40}?(?<![0-9a-f])([0-9a-f]{32}-[0-9a-f]{8}-[0-9a-f]{8})(?![0-9a-f])",
+      "flags": "i",
+      "group": 1,
+      "confidence": "medium",
+      "revoke": "https://app.mailgun.com/settings/api_security",
+      "steps": [
+        "Open Mailgun's API security page and delete this key.",
+        "Check sending logs for mail you didn't send."
+      ]
+    },
+    {
+      "id": "huggingface",
+      "label": "Hugging Face token",
+      "pattern": "(?<![\\w-])(?:hf|api_org)_[A-Za-z0-9]{34}(?![\\w-])",
+      "prefix": "^(?:hf|api_org)_",
+      "confidence": "high",
+      "revoke": "https://huggingface.co/settings/tokens",
+      "steps": ["Open Hugging Face's token settings and invalidate this token, then make a new one."]
+    },
+    {
+      "id": "replicate",
+      "label": "Replicate API token",
+      "pattern": "(?<![\\w-])r8_[A-Za-z0-9]{37}(?![\\w-])",
+      "prefix": "^r8_",
+      "confidence": "high",
+      "revoke": "https://replicate.com/account/api-tokens",
+      "steps": ["Open Replicate's API tokens page and disable this token, then make a new one."]
+    },
+    {
+      "id": "groq",
+      "label": "Groq API key",
+      "pattern": "(?<![\\w-])gsk_[A-Za-z0-9]{52}(?![\\w-])",
+      "prefix": "^gsk_",
+      "confidence": "high",
+      "revoke": "https://console.groq.com/keys",
+      "steps": ["Open GroqCloud's API keys page and delete this key, then make a new one."]
+    },
+    {
+      "id": "xai",
+      "label": "xAI API key",
+      "pattern": "(?<![\\w-])xai-[A-Za-z0-9]{80}(?![\\w-])",
+      "prefix": "^xai-",
+      "confidence": "high",
+      "revoke": "https://console.x.ai",
+      "steps": ["Open the xAI console, API Keys, and revoke this key, then make a new one."]
+    },
+    {
+      "id": "npm",
+      "label": "npm access token",
+      "pattern": "(?<![\\w-])npm_[A-Za-z0-9]{36}(?![\\w-])",
+      "prefix": "^npm_",
+      "confidence": "high",
+      "revoke": "https://www.npmjs.com/settings/~/tokens",
+      "steps": [
+        "Open npm's access tokens page and delete this token.",
+        "Check your packages' recent versions for releases you didn't publish."
+      ]
+    },
+    {
+      "id": "pypi",
+      "label": "PyPI upload token",
+      "pattern": "(?<![\\w-])pypi-AgEIcHlwaS5vcmc[A-Za-z0-9_-]{50,1000}(?![\\w-])",
+      "prefix": "^pypi-AgEIcHlwaS5vcmc",
+      "confidence": "high",
+      "revoke": "https://pypi.org/manage/account/#api-tokens",
+      "steps": [
+        "Open your PyPI account's API tokens and remove this token.",
+        "Check your projects' release history for uploads you didn't make."
+      ]
+    },
+    {
+      "id": "supabase-secret",
+      "label": "Supabase secret key",
+      "pattern": "(?<![\\w-])sb_secret_[A-Za-z0-9_-]{20,}(?![\\w-])",
+      "prefix": "^sb_secret_",
+      "confidence": "high",
+      "revoke": "https://supabase.com/dashboard/project/_/settings/api-keys",
+      "steps": [
+        "Open the project's API keys page, create a new secret key and delete this one.",
+        "Update the servers that use it."
+      ]
+    },
+    {
+      "id": "aws-access-key",
+      "label": "AWS access key ID",
+      "pattern": "(?<![A-Za-z0-9])(?:A3T[A-Z0-9]|AKIA|ASIA|ABIA|ACCA)[A-Z2-7]{16}(?![A-Za-z0-9])",
+      "prefix": "^[A-Z0-9]{4}",
+      "confidence": "high",
+      "note": "The key's ID. Its secret is often pasted right next to it.",
+      "revoke": "https://console.aws.amazon.com/iam/home#/security_credentials",
+      "steps": [
+        "In the IAM console, make this access key inactive, then delete it (for an IAM user, open the user's Security credentials).",
+        "Look through CloudTrail for calls you didn't make."
+      ]
+    },
+    {
+      "id": "aws-secret-key",
+      "label": "AWS secret access key",
+      "pattern": "aws[\\s\\S]{0,50}?secret[\\s\\S]{0,30}?(?<![A-Za-z0-9/+])([A-Za-z0-9/+]{40})(?![A-Za-z0-9/+=])",
+      "flags": "i",
+      "group": 1,
+      "mixed": true,
+      "confidence": "high",
+      "revoke": "https://console.aws.amazon.com/iam/home#/security_credentials",
+      "steps": [
+        "In the IAM console, make the access key this secret belongs to inactive, then delete it.",
+        "Look through CloudTrail for calls you didn't make."
+      ]
+    },
+    {
+      "id": "google-api-key",
+      "label": "Google API key",
+      "pattern": "(?<![\\w-])AIza[A-Za-z0-9_-]{35}(?![\\w-])",
+      "prefix": "^AIza",
+      "confidence": "high",
+      "note": "Firebase web keys are meant to be public. Gemini, Maps and Cloud keys are not.",
+      "revoke": "https://console.cloud.google.com/apis/credentials",
+      "steps": [
+        "Open Google Cloud's Credentials page (or AI Studio's API keys page for a Gemini key) and delete or regenerate this key.",
+        "Add API and app restrictions to the new key."
+      ]
+    },
+    {
+      "id": "supabase-service-role",
+      "label": "Supabase service_role key",
+      "pattern": "(?<![\\w-])eyJ[A-Za-z0-9_-]{10,}\\.eyJ[A-Za-z0-9_-]{10,}\\.[A-Za-z0-9_-]{20,}(?![\\w-])",
+      "prefix": "^eyJ[A-Za-z0-9_-]+\\.",
+      "check": "jwt-service-role",
+      "confidence": "high",
+      "note": "It bypasses every row-level security rule in the project.",
+      "revoke": "https://supabase.com/dashboard/project/_/settings/api-keys",
+      "steps": [
+        "Open the project's API settings and rotate the JWT secret, or move to the new API keys and disable the legacy ones.",
+        "Update the servers that use the key."
+      ]
+    },
+    {
+      "id": "jwt",
+      "label": "Session token (JWT)",
+      "pattern": "(?<![\\w-])eyJ[A-Za-z0-9_-]{10,}\\.eyJ[A-Za-z0-9_-]{10,}\\.[A-Za-z0-9_-]{20,}(?![\\w-])",
+      "prefix": "^eyJ[A-Za-z0-9_-]+\\.",
+      "check": "jwt",
+      "confidence": "medium",
+      "steps": [
+        "Sign out of that service on every device (or change your password) so this token stops working.",
+        "If it is your own app's token, rotate the signing secret."
+      ]
+    }
+  ]
+}

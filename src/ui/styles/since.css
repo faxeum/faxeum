@@ -1,0 +1,539 @@
+@import "../keys/tool.css";
+
+/* ---------- step 1: two boxes beside the notes, laid out like the key finder's bench ---------- */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+.split > :first-child {
+  padding-right: clamp(28px, 3.2vw, 52px);
+}
+.side {
+  padding-left: clamp(28px, 3.2vw, 52px);
+  border-left: 1px solid var(--line2);
+}
+.side > .label:first-child {
+  display: block;
+  margin-top: 4px;
+}
+.side-hint {
+  margin: 12px 0 16px;
+}
+
+.slots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.slot {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 10px;
+  min-width: 0;
+}
+/* The whole box is the file picker's label; the input before it carries the focus ring over. */
+.drop {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 14px;
+  width: 100%;
+  min-height: 272px;
+  padding: 20px 22px 24px;
+  background: var(--k1);
+  border: 1.5px dashed rgba(242, 243, 240, 0.28);
+  border-radius: var(--r);
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+.drop:hover,
+.drop[data-ready] {
+  border-color: var(--c);
+}
+.drop[data-over] {
+  border-color: var(--c);
+  background: var(--c-dim);
+}
+.slot[data-state="loaded"] .drop:not([data-ready], :hover) {
+  border-style: solid;
+  border-color: var(--line);
+}
+.slot-input:focus-visible + .drop {
+  outline: 2px solid var(--c);
+  outline-offset: 3px;
+}
+.slot-body {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 8px;
+  min-width: 0;
+}
+/* A filled box reads from the top, so two side by side keep their dates level however long the lines below. */
+.slot:not([data-state="empty"]) .slot-body {
+  align-content: start;
+}
+.slot-empty {
+  justify-items: center;
+  text-align: center;
+}
+.drop-icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 6px;
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.slot-empty b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(24px, 2.2vw, 32px);
+  line-height: 1.1;
+  color: var(--p);
+}
+.slot-empty > span {
+  font-size: 16px;
+  color: var(--p2);
+}
+.slot-date {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(32px, 3.2vw, 48px);
+  line-height: 1;
+  color: var(--p);
+}
+.slot-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--p);
+  overflow-wrap: anywhere;
+}
+.slot-meta,
+.slot-problem {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--t);
+}
+.slot-problem {
+  color: var(--p2);
+}
+
+/* ---------- step 2: the count, then one column per app ---------- */
+.since-result {
+  position: relative;
+}
+.since-sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+}
+.since-total {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(40px, 5.4vw, 84px);
+  line-height: 0.95;
+  color: var(--p);
+}
+.since-total span {
+  white-space: nowrap;
+}
+.n-new {
+  color: var(--new);
+}
+.n-gone {
+  color: var(--gone);
+}
+.since-span {
+  margin-top: 20px;
+  max-width: 74ch;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.since-swap {
+  display: flex;
+  width: fit-content;
+  margin-top: 14px;
+}
+.since-flags {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+.since-flags li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p);
+}
+.since-flags .dot {
+  margin-top: 8px;
+}
+
+.since-topics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 30px 0 0;
+}
+.since-topics ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.since-topics li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 14px;
+  color: var(--p);
+  white-space: nowrap;
+}
+.since-topics b {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+}
+.since-topics .n-changed {
+  font-weight: 500;
+  color: var(--t);
+}
+
+/* One column per app, each a subgrid, so Added, Gone and Changed line up across apps. */
+.since-apps {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  margin-top: 28px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: clip;
+}
+.since-app {
+  grid-row: 1 / span 3;
+  display: grid;
+  grid-template-rows: subgrid;
+  min-width: 0;
+}
+.since-apps[data-rows="4"] .since-app {
+  grid-row: 1 / span 4;
+}
+.since-app + .since-app {
+  border-left: 1px solid var(--line);
+}
+.since-app-head {
+  padding: 20px 22px 18px;
+}
+.since-app-n {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--t);
+}
+.since-list {
+  min-width: 0;
+  padding: 16px 22px 22px;
+  border-top: 1px solid var(--line2);
+}
+.since-list > .label {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.since-list > .label b {
+  color: var(--p);
+}
+.since-list ul {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+/* A bar in the margin says which way it went: new for added, gone for dropped. */
+.since-fact {
+  position: relative;
+  padding-left: 15px;
+}
+.since-fact::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  bottom: 3px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--new);
+}
+.since-list[data-kind="gone"] .since-fact::before {
+  background: var(--gone);
+}
+.since-text {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--p);
+  overflow-wrap: anywhere;
+}
+.since-list[data-kind="gone"] .since-text {
+  color: var(--p2);
+}
+.fact-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 7px;
+}
+.fact-tags .chip {
+  font-size: 10.5px;
+  padding: 1px 7px;
+}
+.since-none {
+  font-size: 14px;
+  color: var(--t);
+}
+.since-pair p {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+}
+.since-pair p + p {
+  margin-top: 4px;
+}
+.since-tag {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--t);
+}
+.since-pair del {
+  color: var(--gone);
+  text-decoration-color: rgba(255, 106, 85, 0.6);
+}
+/* underlined, not only coloured: the green alone is too close to the text around it to tell apart */
+.since-pair ins {
+  color: var(--new);
+  text-decoration: underline;
+  text-decoration-color: rgba(140, 227, 143, 0.6);
+  text-underline-offset: 3px;
+}
+.since-pair .fact-tags {
+  margin-left: 42px;
+}
+
+.since-skip {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.since-skip li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--k1);
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.since-skip .dot {
+  margin-top: 8px;
+}
+.since-skip b {
+  font-weight: 600;
+  color: var(--p);
+}
+.since-skip a {
+  color: var(--c);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+/* The signature: a canary line passes down the comparison once, as it is drawn. */
+.sweep {
+  position: absolute;
+  /* one screen of the result, the part reveal() brings into view, so a tall phone result doesn't hide the line */
+  inset: 0 0 auto;
+  height: min(100%, 100svh);
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.scan {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent calc(100% - 110px),
+    rgba(255, 230, 0, 0.09) calc(100% - 2px),
+    var(--c) calc(100% - 2px)
+  );
+  opacity: 0;
+  animation: since-scan 640ms linear both;
+}
+@keyframes since-scan {
+  0% {
+    opacity: 1;
+    transform: translateY(-100%);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- step 3: how it compares ---------- */
+.ways {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line2);
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.way {
+  padding: 22px 24px 24px;
+  background: var(--k);
+}
+.way-name {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--p);
+}
+.way p {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--t);
+}
+
+/* No word left alone on a line. */
+.since-page :is(p, li, .slot-meta, .slot-problem) {
+  text-wrap: pretty;
+}
+.since-page :is(.h2, .h3, .way-name) {
+  text-wrap: balance;
+}
+
+@media (max-width: 1099px) {
+  .since-apps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: none;
+    border: 0;
+    overflow: visible;
+  }
+  .since-app,
+  .since-apps[data-rows="4"] .since-app {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    background: var(--k1);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+  }
+  .since-app + .since-app {
+    border-left: 1px solid var(--line);
+  }
+  .since-app-head,
+  .since-list[data-kind="changed"] {
+    grid-column: 1 / -1;
+  }
+  .since-list[data-kind="gone"] {
+    border-left: 1px solid var(--line2);
+  }
+  /* Here reveal() glides further, and Chromium takes up to ~0.7 s: the line waits, so it passes on screen. */
+  .scan {
+    animation-delay: 380ms;
+  }
+}
+
+@media (max-width: 1079px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .split > :first-child {
+    padding-right: 0;
+  }
+  .side {
+    margin-top: 40px;
+    padding: 36px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+  .ways {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .drop {
+    min-height: 220px;
+  }
+}
+
+@media (max-width: 640px) {
+  .slots {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .drop {
+    min-height: 0;
+    padding: 18px 20px 22px;
+  }
+  .slot-empty {
+    padding: 14px 0 6px;
+  }
+  .since-app,
+  .since-apps[data-rows="4"] .since-app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .since-list[data-kind="gone"] {
+    border-left: 0;
+  }
+  .since-app-head,
+  .since-list {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .since-skip li {
+    padding: 14px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sweep {
+    display: none;
+  }
+}

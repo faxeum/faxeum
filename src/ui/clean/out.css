@@ -1,0 +1,237 @@
+/* Shared by the clean paste and the hidden text check: the two columns, the big number, the notices, the
+   result text in its box with the canary scan line, and the cells of what a tool looks for. */
+
+/* ---------- two columns, as on the key finder ---------- */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+.split > :first-child {
+  padding-right: clamp(28px, 3.2vw, 52px);
+}
+.side {
+  padding-left: clamp(28px, 3.2vw, 52px);
+  border-left: 1px solid var(--line2);
+}
+.side > .label:first-child {
+  display: block;
+  margin-top: 4px;
+}
+
+/* ---------- the big numbers ---------- */
+.sum {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.sum b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(52px, 5.4vw, 84px);
+  line-height: 0.9;
+  color: var(--c);
+}
+.sum span {
+  font-size: 17px;
+  line-height: 1.45;
+  color: var(--p2);
+}
+
+/* ---------- notices: the result no longer matches, or something to check ---------- */
+.changed,
+.unknown {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p);
+  background: var(--k1);
+  border: 1px dashed rgba(255, 230, 0, 0.5);
+  border-radius: var(--r);
+}
+.changed span:not(.dot) {
+  flex: 1 1 260px;
+}
+
+/* ---------- the result text ---------- */
+.out {
+  position: relative;
+  overflow: hidden;
+  background: var(--k2);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.out-text {
+  position: relative;
+  max-height: 440px;
+  overflow: auto;
+  padding: 18px 20px;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--p);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  transition: opacity 0.25s;
+  /* A canary glow at an edge while more text lies past it (overlay scrollbars show nothing). The first two layers
+     scroll with the text and cover the glow once that edge is reached. */
+  background:
+    linear-gradient(var(--k2) 30%, transparent) center top / 100% 40px no-repeat local,
+    linear-gradient(transparent, var(--k2) 70%) center bottom / 100% 40px no-repeat local,
+    radial-gradient(farthest-side at 50% 0, rgba(255, 230, 0, 0.28), transparent) center top / 100% 12px
+    no-repeat scroll,
+    radial-gradient(farthest-side at 50% 100%, rgba(255, 230, 0, 0.28), transparent) center bottom / 100% 12px
+    no-repeat scroll;
+}
+/* Dimmed, but still readable (4.5:1 and up). */
+.out[data-stale] .out-text {
+  opacity: 0.6;
+}
+.out mark {
+  color: inherit;
+  background: none;
+}
+.out .masked {
+  font-weight: 700;
+  color: var(--c);
+}
+.copy-big {
+  height: 56px;
+  padding: 0 28px;
+  font-size: 17px;
+}
+
+/* Past the drawing limits the text stops, and says how much is left. */
+.out-rest {
+  display: block;
+  margin-top: 16px;
+  padding-top: 12px;
+  font-family: var(--ui);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--p2);
+  white-space: normal;
+  text-wrap: pretty;
+  border-top: 1px dashed var(--line);
+}
+
+/* The signature: the canary line passes over the result text; what it has passed is printed. */
+.out-scan {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: rgba(27, 27, 24, 0.9);
+  animation: sweep 0.6s cubic-bezier(0.45, 0.05, 0.35, 1) forwards;
+}
+.out-scan::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--c) 8%, var(--c) 92%, transparent);
+  box-shadow: 0 0 18px 2px rgba(255, 230, 0, 0.45);
+}
+.out-scan::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 34px;
+  background: linear-gradient(to top, rgba(255, 230, 0, 0.12), transparent);
+}
+@keyframes sweep {
+  85% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+/* A mark printed as the line reaches it: delay it by its height in the box (--at, set by ScanBox). */
+@keyframes stamp {
+  from {
+    opacity: 0;
+    transform: scale(1.45);
+  }
+  55% {
+    opacity: 1;
+  }
+}
+
+/* ---------- what it looks for: one cell per kind ---------- */
+.kinds {
+  list-style: none;
+  display: grid;
+  gap: 1px;
+  background: var(--line2);
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.kind {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 10px;
+  padding: 20px 22px 22px;
+  background: var(--k);
+}
+.kind-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--p);
+}
+.kind p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--t);
+}
+
+@media (max-width: 1079px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .split > :first-child {
+    padding-right: 0;
+  }
+  .side {
+    margin-top: 40px;
+    padding: 36px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+}
+
+@media (max-width: 860px) {
+  .out-text {
+    max-height: 360px;
+    padding: 16px;
+    font-size: 13px;
+  }
+  .sum {
+    gap: 14px;
+  }
+  .sum span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .copy-big {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .out-scan {
+    display: none;
+  }
+}

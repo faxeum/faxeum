@@ -1,0 +1,266 @@
+/* Shared by the audit and the key finder: sections, the two-column bench, notes, findings, copy buttons. */
+
+.tool .section-head {
+  margin-bottom: 26px;
+}
+.tool .section-head .h2 {
+  font-size: clamp(26px, 2.4vw, 36px);
+}
+.label {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--t);
+}
+
+/* Two steps side by side on wide screens. */
+.bench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  border-bottom: 1px solid var(--line2);
+}
+.bench > .section {
+  border-bottom: 0;
+}
+.bench > :first-child {
+  padding-right: clamp(28px, 3.2vw, 52px);
+}
+.bench > :last-child {
+  padding-left: clamp(28px, 3.2vw, 52px);
+  border-left: 1px solid var(--line2);
+}
+
+.field-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+.field-count {
+  color: var(--t);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+.status {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--t);
+}
+.hint {
+  margin-top: 14px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--t);
+  max-width: 64ch;
+}
+.fine {
+  margin-top: 20px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--t);
+}
+.fine a {
+  color: var(--t);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fine a:hover {
+  color: var(--c);
+}
+.arrow {
+  width: 11px;
+  height: 11px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+.chip-dash {
+  border-style: dashed;
+  border-color: rgba(242, 243, 240, 0.42);
+}
+
+/* Numbered notes: what the prompt asks for, what happens on a read. */
+.notes-title {
+  margin-top: 36px;
+}
+.notes {
+  list-style: none;
+  counter-reset: note;
+  margin-top: 12px;
+  border-top: 1px solid var(--line2);
+}
+.notes li {
+  counter-increment: note;
+  position: relative;
+  padding: 13px 0 13px 44px;
+  border-bottom: 1px solid var(--line2);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.notes li::before {
+  content: counter(note, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 15px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c);
+}
+.notes code {
+  font-size: 13px;
+  color: var(--p);
+  background: var(--k2);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 0 5px;
+}
+.notes b {
+  font-family: var(--mono);
+  color: var(--c);
+}
+
+/* Steps to follow: fixes and paste blocks. */
+.steps {
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  gap: 10px;
+}
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 32px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 21px;
+  height: 21px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--k3);
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--p);
+}
+
+.empty {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 22px;
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  background: var(--k1);
+  font-size: 15px;
+  color: var(--p2);
+}
+.empty .dot {
+  margin-top: 8px;
+}
+
+/* ---------- a finding: masked, located, with the fix ---------- */
+.finding {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px 44px;
+  padding: 26px 28px 28px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.finding + .finding {
+  margin-top: 14px;
+}
+.finding-what {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 14px;
+  min-width: 0;
+}
+.finding-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.finding-source {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--t);
+}
+.finding-preview {
+  max-width: 100%;
+  font-family: var(--mono);
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--c);
+  background: var(--k2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 9px 14px;
+  overflow-wrap: anywhere;
+}
+.finding-note {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.finding-fix {
+  padding-left: 44px;
+  border-left: 1px solid var(--line2);
+}
+.finding-fix .label {
+  margin-bottom: 14px;
+}
+
+@media (max-width: 1079px) {
+  .bench {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bench > :first-child {
+    padding-right: 0;
+  }
+  .bench > :last-child {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+}
+
+@media (max-width: 860px) {
+  .tool .section {
+    padding: 44px 0;
+  }
+  .finding {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 20px;
+  }
+  .finding-fix {
+    padding: 20px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+  .finding-preview {
+    font-size: 15px;
+  }
+}

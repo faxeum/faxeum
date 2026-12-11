@@ -1,0 +1,961 @@
+@import "./fonts.css";
+
+/* Faxeum: thermal black, canary, paper. One accent, used for what matters. */
+:root {
+  --k: #0d0d0b;
+  --k1: #141412;
+  --k2: #1b1b18;
+  --k3: #25251f;
+  --c: #ffe600;
+  --c2: #fff04d;
+  --c-dim: rgba(255, 230, 0, 0.12);
+  --p: #f2f3f0;
+  --p2: rgba(242, 243, 240, 0.78);
+  --t: #8e908a;
+  --t2: #5e605c;
+  --line: rgba(242, 243, 240, 0.14);
+  --line2: rgba(242, 243, 240, 0.08);
+  --gone: #ff6a55;
+  --new: #8ce38f;
+  --disp: "Mozilla Headline", system-ui, sans-serif;
+  --ui: "Mozilla Text", system-ui, sans-serif;
+  --mono: "Intel One Mono", ui-monospace, monospace;
+  --pad: clamp(20px, 2.8vw, 44px);
+  --max: 1360px;
+  /* the one left/right edge every block lines up to: the side padding, or wider to centre --max */
+  --edge: max(var(--pad), calc((100% - var(--max)) / 2));
+  --r: 14px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  /* The nav is fixed, so anchors, scrollIntoView and focus all stop below it. */
+  scroll-padding-top: 92px;
+  background: var(--k);
+  color: var(--p);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+body {
+  font-family: var(--ui);
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+code,
+pre,
+kbd {
+  font-family: var(--mono);
+  font-size: 0.92em;
+}
+::selection {
+  background: var(--c);
+  color: var(--k);
+}
+:focus-visible {
+  outline: 2px solid var(--c);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+/* Sections take focus when a result appears; the heading is announced, no ring is drawn round the block. */
+section[tabindex="-1"]:focus {
+  outline: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- nav ---------- */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  height: 72px;
+  padding: 0 var(--edge);
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: rgba(13, 13, 11, 0.82);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.nav::after {
+  content: "";
+  position: absolute;
+  left: var(--edge);
+  right: var(--edge);
+  bottom: 0;
+  height: 1px;
+  background: var(--line);
+  transform-origin: left;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-family: var(--disp);
+  font-size: 21px;
+  letter-spacing: 0.01em;
+}
+.brand svg {
+  height: 15px;
+  width: auto;
+  fill: var(--c);
+}
+.ca {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--t);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 12px 4px 5px;
+  white-space: nowrap;
+}
+.ca b {
+  background: var(--c);
+  color: var(--k);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-weight: 700;
+}
+.links {
+  margin-left: auto;
+  display: flex;
+  gap: 30px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--p2);
+}
+.links a {
+  position: relative;
+  padding: 6px 0;
+  white-space: nowrap;
+}
+.links a:hover,
+.links a[aria-current="page"] {
+  color: var(--p);
+}
+.links > a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  background: var(--c);
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  white-space: nowrap;
+  transition:
+    transform 0.25s var(--ease),
+    background 0.25s,
+    border-color 0.25s,
+    color 0.25s;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+.btn-accent {
+  background: var(--c);
+  color: var(--k);
+}
+.btn-accent:hover:not(:disabled) {
+  background: var(--c2);
+}
+.btn-ghost {
+  border: 1.5px solid rgba(242, 243, 240, 0.32);
+  color: var(--p);
+}
+.btn-ghost:hover:not(:disabled) {
+  border-color: var(--p);
+}
+.btn-sm {
+  height: 38px;
+  padding: 0 15px;
+  border-radius: 10px;
+  font-size: 14.5px;
+}
+.nav-cta {
+  height: 42px;
+  font-size: 15px;
+  padding: 0 18px;
+}
+
+/* a link that opens another site */
+.ext {
+  color: var(--p);
+  text-decoration: underline;
+  text-decoration-color: rgba(242, 243, 240, 0.28);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s;
+}
+.ext::after {
+  content: "↑";
+  display: inline-block;
+  margin-left: 5px;
+  font-size: 0.85em;
+  color: var(--c);
+  transform: rotate(45deg);
+}
+.ext:hover {
+  text-decoration-color: var(--c);
+}
+
+/* A copy button keeps its width: every label sits in the same cell, one shown at a time. */
+.btn.copy {
+  display: inline-grid;
+  place-items: center;
+}
+.copy > span:not(.sr-only) {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+.copy[data-state="idle"] .copy-idle,
+.copy[data-state="done"] .copy-done,
+.copy[data-state="failed"] .copy-failed {
+  visibility: visible;
+}
+
+/* the contract address, once it exists, is its own copy button */
+.ca-copy {
+  display: inline-grid;
+  place-items: center start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--p);
+  font: inherit;
+  /* the UI font draws the x in "0x" as a times sign between digits */
+  font-family: var(--mono);
+  cursor: pointer;
+}
+/* sized to the address; the longer fallback label only takes room when it shows */
+.ca-copy:not([data-state="failed"]) .copy-failed {
+  display: none;
+}
+.ca-copy:hover .copy-idle {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- type ---------- */
+.kicker {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c);
+}
+.h1 {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(36px, 4.8vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+}
+.h2 {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(28px, 3.2vw, 52px);
+  line-height: 1.05;
+}
+.h3 {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(19px, 1.6vw, 24px);
+  line-height: 1.15;
+}
+.h1 em,
+.h2 em,
+.h3 em {
+  font-style: normal;
+  color: var(--c);
+}
+.lede {
+  font-size: clamp(17px, 1.3vw, 19px);
+  line-height: 1.55;
+  color: var(--p2);
+  max-width: 62ch;
+}
+.muted {
+  color: var(--t);
+}
+.mono {
+  font-family: var(--mono);
+}
+
+/* ---------- layout ---------- */
+.page {
+  position: relative;
+  z-index: 1;
+  padding: 136px var(--edge) 120px;
+}
+.page-head {
+  display: grid;
+  gap: 18px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--line);
+}
+.section {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--line2);
+}
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.step {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--k);
+  background: var(--c);
+  border-radius: 6px;
+  padding: 2px 7px;
+  transform: translateY(-3px);
+}
+
+/* ---------- pieces ---------- */
+.panel {
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 24px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--p2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+.chip-c {
+  background: var(--c);
+  border-color: var(--c);
+  color: var(--k);
+  font-weight: 700;
+}
+.chip-warn {
+  border-color: rgba(255, 230, 0, 0.5);
+  color: var(--c);
+}
+.code {
+  display: block;
+  font-family: var(--mono);
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--p);
+  background: var(--k2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.paste {
+  display: block;
+  width: 100%;
+  min-height: 220px;
+  resize: vertical;
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--p);
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 18px 20px;
+  transition: border-color 0.2s;
+}
+.paste::placeholder {
+  color: var(--t);
+}
+.paste:focus {
+  outline: none;
+  border-color: var(--c);
+}
+.select {
+  appearance: none;
+  font: inherit;
+  font-size: 15px;
+  color: var(--p);
+  background: var(--k1)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f2f3f0' stroke-width='1.6'/%3E%3C/svg%3E")
+    no-repeat right 14px center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 40px 10px 14px;
+}
+/* Under 16px, Safari on a phone zooms the page in when a text field takes focus, and leaves it zoomed. */
+@media (pointer: coarse) {
+  .paste,
+  .select {
+    font-size: 16px;
+  }
+}
+.check {
+  appearance: none;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid rgba(242, 243, 240, 0.4);
+  border-radius: 5px;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+.check:checked {
+  background: var(--c)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M1 5l3.5 3.5L11 1' fill='none' stroke='%230d0d0b' stroke-width='2'/%3E%3C/svg%3E")
+    no-repeat center;
+  border-color: var(--c);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c);
+  flex: none;
+}
+.dot.live {
+  animation: pulse 2.4s infinite;
+}
+@keyframes pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 230, 0, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(255, 230, 0, 0);
+  }
+}
+
+.dot.ping {
+  animation: ping 0.6s var(--ease);
+}
+@keyframes ping {
+  from {
+    box-shadow: 0 0 0 0 rgba(255, 230, 0, 0.8);
+  }
+  to {
+    box-shadow: 0 0 0 10px rgba(255, 230, 0, 0);
+  }
+}
+
+/* hidden until a keyboard reaches it: then the first stop on every page */
+.skip {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--c);
+  color: var(--k);
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-160%);
+}
+.skip:focus-visible {
+  transform: none;
+}
+main:focus {
+  outline: none;
+}
+
+/* ---------- the meter: every page carries its own proof, in the nav ---------- */
+.meter {
+  position: relative;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--p2);
+}
+.meter summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 30px;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0 12px;
+  white-space: nowrap;
+  transition: border-color 0.2s;
+}
+.meter summary:hover,
+.meter[open] summary {
+  border-color: rgba(255, 230, 0, 0.55);
+}
+.meter summary::-webkit-details-marker {
+  display: none;
+}
+.meter summary b {
+  color: var(--p);
+  font-weight: 700;
+}
+.meter-panel {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 14px);
+  width: min(460px, calc(100vw - 2 * var(--pad)));
+  max-height: 70vh;
+  overflow: auto;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+.meter-panel dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.meter-panel dt {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--t);
+}
+.meter-panel dd {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--p);
+}
+.meter-panel ol {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+.meter-panel .code {
+  font-size: 12px;
+  padding: 12px 14px;
+}
+
+/* ---------- footer ---------- */
+.foot {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid var(--line);
+  padding: 64px var(--edge) 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  background: var(--k);
+}
+.foot-mark svg {
+  width: min(320px, 100%);
+  height: auto;
+  fill: var(--c);
+}
+/* h2: the footer follows an h1 on some pages, and heading levels must not skip */
+.foot h2 {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--t);
+  margin-bottom: 14px;
+}
+.foot ul {
+  list-style: none;
+  display: grid;
+  gap: 9px;
+  font-size: 15px;
+  color: var(--p2);
+}
+/* set on li: the global `li { text-wrap: pretty }` beats anything a list hands down */
+.foot li {
+  text-wrap: balance;
+}
+.foot a:hover {
+  color: var(--c);
+}
+.foot-legal {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line2);
+  font-size: 13.5px;
+  color: var(--t);
+  /* on a phone the second line otherwise ends in "site." alone */
+  text-wrap: balance;
+}
+
+/* No single word alone on a last line: body copy breaks "pretty", headings balance their lines. */
+p,
+li,
+dd,
+blockquote,
+.lede {
+  text-wrap: pretty;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+.nowrap {
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  html {
+    scroll-padding-top: 124px;
+  }
+  .nav {
+    height: 64px;
+    gap: 14px;
+  }
+  .ca {
+    display: none;
+  }
+  .links {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    margin: 0;
+    gap: 22px;
+    padding: 10px var(--pad);
+    overflow-x: auto;
+    background: var(--k);
+    border-bottom: 1px solid var(--line2);
+    font-size: 14px;
+    scrollbar-width: none;
+  }
+  .nav-cta {
+    margin-left: auto;
+  }
+  .page {
+    padding-top: 132px;
+  }
+  .foot {
+    grid-template-columns: 1fr 1fr;
+  }
+  .foot-mark,
+  .foot-fax {
+    grid-column: 1 / -1;
+  }
+  .meter-panel {
+    position: fixed;
+    left: var(--pad);
+    right: var(--pad);
+    top: 118px;
+    width: auto;
+  }
+}
+
+/* laptops and tablets: one row of links; the Audit link and the hero already lead to the audit */
+@media (min-width: 861px) and (max-width: 1180px) {
+  .nav-cta {
+    display: none;
+  }
+}
+@media (min-width: 861px) and (max-width: 960px) {
+  .ca {
+    display: none;
+  }
+}
+/* Once "More tools" joins the nav it needs room: no button up to 1260px, and short link names on phones and up to
+   1100px, where the $FAX pill still shows. Each switch leaves 40px spare, because Linux lays the same text out about
+   23px wider than a Mac. Before the first tool opens, the nav stays as it was. */
+.links .short {
+  display: none;
+}
+@media (min-width: 1181px) and (max-width: 1260px) {
+  .nav:has(.more-tools) .nav-cta {
+    display: none;
+  }
+}
+@media (max-width: 520px), (min-width: 861px) and (max-width: 1100px) {
+  .links:has(.more-tools) .long {
+    display: none;
+  }
+  .links:has(.more-tools) .short {
+    display: inline;
+  }
+}
+
+/* phones: the hero and the tool links already lead to the audit, so the nav keeps the meter */
+@media (max-width: 520px) {
+  .nav-cta {
+    display: none;
+  }
+  .meter {
+    margin-left: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion has to beat every component's own timing */
+    animation-duration: 0.01ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion has to beat every component's own timing */
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- tools opened after launch: "More tools" in the nav ---------- */
+.more-tools {
+  position: relative;
+}
+.more-tools summary {
+  list-style: none;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.more-tools summary::-webkit-details-marker {
+  display: none;
+}
+.more-tools summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-top: -4px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.2s var(--ease);
+}
+.more-tools[open] summary::after {
+  margin-top: 3px;
+  transform: rotate(225deg);
+}
+.more-tools summary:hover,
+.more-tools[open] summary,
+.more-tools summary.here {
+  color: var(--p);
+}
+.more-tools summary.here::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 14px;
+  bottom: -2px;
+  height: 2px;
+  background: var(--c);
+}
+.more-panel {
+  position: absolute;
+  right: -14px;
+  top: calc(100% + 18px);
+  width: 340px;
+  list-style: none;
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  /* every tool stays in reach, however many are open */
+  max-height: calc(100dvh - 90px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+/* on a laptop, two columns from four tools on; an odd last one takes the whole row */
+@media (min-width: 861px) {
+  .more-panel:has(> li:nth-child(4)) {
+    width: min(640px, calc(100vw - 2 * var(--pad)));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .more-panel > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+.more-panel a {
+  display: grid;
+  gap: 2px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  white-space: normal;
+}
+.more-panel a:hover {
+  background: var(--k2);
+}
+.more-panel b {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--p);
+}
+.more-panel a[aria-current="page"] b {
+  color: var(--c);
+}
+.more-panel span {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--t);
+}
+
+/* ---------- a built tool that is not open yet ---------- */
+.preview-bar {
+  position: fixed;
+  z-index: 30;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: calc(100vw - 24px);
+  padding: 7px 16px 7px 7px;
+  font-size: 14px;
+  color: var(--p2);
+  white-space: nowrap;
+  background: rgba(20, 20, 18, 0.92);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 230, 0, 0.4);
+  border-radius: 999px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+.preview-bar b {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--c);
+  color: var(--k);
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.preview-bar a {
+  color: var(--c);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.preview-bar .short {
+  display: none;
+}
+
+/* the bar must never cover the end of the page, nor a control the keyboard moves to */
+body:has(.preview-bar) {
+  padding-bottom: 76px;
+}
+html:has(.preview-bar) {
+  scroll-padding-bottom: 80px;
+}
+
+@media (max-width: 860px) {
+  .more-panel {
+    position: fixed;
+    left: var(--pad);
+    right: var(--pad);
+    top: 118px;
+    width: auto;
+    max-height: calc(100dvh - 130px);
+  }
+}
+/* phones: names only, so every tool fits without scrolling the menu */
+@media (max-width: 520px) {
+  .more-panel span {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .preview-bar {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    transform: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 6px;
+    padding: 9px 12px;
+    border-radius: 18px;
+    font-size: 13px;
+    white-space: normal;
+    text-align: center;
+  }
+  body:has(.preview-bar) {
+    padding-bottom: 104px;
+  }
+  .preview-bar .long {
+    display: none;
+  }
+  .preview-bar .short {
+    display: inline;
+  }
+}

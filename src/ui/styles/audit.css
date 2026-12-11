@@ -1,0 +1,521 @@
+@import "../keys/tool.css";
+
+/* ---------- step 1: one tab per app, its prompt ---------- */
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 14px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--p2);
+  white-space: nowrap;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.tab:hover {
+  color: var(--p);
+}
+.tab[aria-selected="true"] {
+  background: var(--p);
+  color: var(--k);
+}
+.tab-n {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 18px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--c);
+  color: var(--k);
+}
+.prompt .code {
+  min-height: 352px;
+}
+.audit .paste {
+  height: 352px;
+  min-height: 200px;
+}
+
+/* ---------- step 3: the scoreboard ---------- */
+.score {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.3fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.score-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px 22px 20px;
+  background: var(--k);
+}
+.score-n {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(44px, 4.2vw, 64px);
+  line-height: 0.92;
+  color: var(--p);
+}
+.score-open .score-n {
+  color: var(--t);
+}
+.score-open .btn {
+  margin-top: auto;
+}
+.score-total {
+  background: var(--k1);
+}
+.score-total .score-n {
+  color: var(--c);
+}
+.score-sub {
+  display: grid;
+  gap: 2px;
+  margin-top: auto;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--t);
+}
+.score + .empty {
+  margin-top: 16px;
+}
+/* One tick per fact: canary when sensitive, hollow when inferred. */
+.ticks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  max-height: 35px;
+  overflow: hidden;
+}
+.ticks i {
+  width: 4px;
+  height: 16px;
+  border-radius: 1.5px;
+  background: rgba(242, 243, 240, 0.62);
+}
+.ticks .tick-i {
+  background: none;
+  box-shadow: inset 0 0 0 1.5px rgba(242, 243, 240, 0.42);
+}
+.ticks .tick-s {
+  background: var(--c);
+}
+
+/* ---------- step 3: keys found inside answers ---------- */
+.file-keys {
+  margin-top: 28px;
+}
+.file-keys-head .dot {
+  margin-top: 8px;
+}
+.file-keys-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  color: var(--p);
+}
+.found-more {
+  margin-top: 22px;
+}
+
+/* ---------- step 3: the legend and the file ---------- */
+.legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 28px 0 16px;
+  font-size: 13.5px;
+  color: var(--t);
+}
+.legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.legend-check {
+  width: 15px;
+  height: 15px;
+  border-radius: 4px;
+  background:
+    var(--c)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M1 5l3.5 3.5L11 1' fill='none' stroke='%230d0d0b' stroke-width='2'/%3E%3C/svg%3E")
+    no-repeat center / 10px;
+}
+.legend .chip,
+.fact-tags .chip {
+  font-size: 10.5px;
+  padding: 1px 7px;
+}
+
+/* One column per app, one row per topic. Each app's column is a subgrid, so topics line up across apps. */
+.file {
+  display: grid;
+  grid-template-columns: 136px;
+  grid-auto-columns: minmax(0, 1fr);
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: clip;
+}
+.file-labels,
+.file-col {
+  grid-row: 1 / span 11;
+  display: grid;
+  grid-template-rows: subgrid;
+}
+.file-labels {
+  background: var(--k);
+}
+.file-col {
+  border-left: 1px solid var(--line);
+}
+.file-corner,
+.file-head {
+  padding: 22px 22px 20px;
+}
+.file-corner {
+  display: flex;
+  align-items: flex-end;
+}
+.file-label,
+.file-cell,
+.file-none {
+  padding: 16px 22px 18px;
+  border-top: 1px solid var(--line2);
+}
+.file-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 6px 8px;
+}
+.file-label b {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--p);
+}
+.file-label .dot {
+  margin-top: 4px;
+}
+.file-none {
+  font-family: var(--mono);
+  color: var(--t);
+}
+.file-head .h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.file-n {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--c);
+}
+.roast {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--t);
+}
+.roast b {
+  font-weight: 500;
+  color: var(--p);
+}
+.file-warn {
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: var(--c);
+}
+/* Desktop shows topics in the label column; the stacked layout shows them in each cell. */
+.file-cell-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.file-cell ul {
+  list-style: none;
+  display: grid;
+  gap: 13px;
+}
+.fact label {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  cursor: pointer;
+  font-size: 14.5px;
+  line-height: 1.42;
+  color: var(--p);
+}
+.fact .check {
+  margin-top: 1px;
+}
+.fact-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 7px 0 0 28px;
+}
+.fact label span {
+  background: linear-gradient(rgba(242, 243, 240, 0.45), rgba(242, 243, 240, 0.45)) no-repeat 0 58% / 0 1.5px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition:
+    background-size 0.18s var(--ease),
+    color 0.18s;
+}
+.fact-out label span {
+  color: var(--t);
+  background-size: 100% 1.5px;
+}
+.fact-out .fact-tags {
+  opacity: 0.4;
+}
+
+/* ---------- step 4: your copy ---------- */
+.copy-top {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 44px;
+}
+.copy-count {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.copy-n {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-top: 8px;
+}
+.copy-n b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(64px, 7vw, 112px);
+  line-height: 0.9;
+  color: var(--c);
+}
+.copy-n span {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--t);
+}
+.copy-file {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.copy-flag {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p);
+}
+.copy-flag .dot {
+  margin-top: 8px;
+}
+/* A file shown as its first lines and a count of the rest: nothing is cut mid-line. */
+.excerpt {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.excerpt pre {
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.excerpt-more {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  color: var(--t);
+}
+.copy-file .excerpt {
+  font-size: 12.5px;
+}
+.copy-file figcaption {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.blocks-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 48px;
+  padding-top: 36px;
+  border-top: 1px solid var(--line2);
+}
+.plan {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.blocks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  margin-top: 20px;
+}
+/* Each card is a subgrid, so the excerpt, the fit line and the button line up across the three. */
+.block {
+  grid-row: span 6;
+  display: grid;
+  grid-template-rows: subgrid;
+  row-gap: 14px;
+  min-width: 0;
+  padding: 22px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.block .excerpt {
+  font-size: 12px;
+  padding: 14px 16px;
+}
+.block-fit {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--p);
+}
+.block-note {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--t);
+}
+.block .copy {
+  justify-self: start;
+  align-self: end;
+}
+
+@media (max-width: 1099px) {
+  .file {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: none;
+    border: 0;
+    overflow: visible;
+  }
+  .file-labels,
+  .file-none {
+    display: none;
+  }
+  .file-col {
+    display: block;
+    background: var(--k1);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+  }
+  .file-cell-title {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--t);
+  }
+  .file-cell-title b {
+    color: var(--p);
+  }
+  .file-cell-title .dot {
+    align-self: center;
+  }
+  .blocks {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 16px;
+  }
+  .block {
+    grid-row: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .block .copy {
+    align-self: flex-start;
+  }
+  .copy-top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 560px) {
+  .tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .score {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .score-total {
+    grid-column: 1 / -1;
+  }
+  .score-cell {
+    padding: 16px 16px 18px;
+  }
+  .tab {
+    font-size: 14px;
+  }
+  .prompt .code {
+    min-height: 0;
+    font-size: 12.5px;
+  }
+  .audit .paste {
+    height: 240px;
+  }
+  .file-head,
+  .file-cell {
+    padding: 18px;
+  }
+  .plan {
+    flex-wrap: wrap;
+  }
+  .plan .select {
+    max-width: 100%;
+  }
+}

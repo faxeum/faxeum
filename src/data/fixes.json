@@ -1,0 +1,211 @@
+{
+  "about": "Steps and notes are quoted from each vendor’s own help page, read at readAt; icons are given by their alt text. path lists the vendor’s own labels in order and is null where the page describes no setting. A task set to null has no help page.",
+  "tasks": [
+    {
+      "id": "training",
+      "text": "Turn off training on your chats"
+    },
+    {
+      "id": "saved_facts",
+      "text": "See and delete what it saved about you"
+    },
+    {
+      "id": "delete_chats",
+      "text": "Delete your chats"
+    },
+    {
+      "id": "export",
+      "text": "Export your data"
+    }
+  ],
+  "apps": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "fixes": {
+        "training": {
+          "path": ["Settings", "Data controls", "Improve the model for everyone"],
+          "steps": [
+            "Open your profile menu.",
+            "Select Settings.",
+            "Select Data controls.",
+            "Turn off Improve the model for everyone."
+          ],
+          "note": "If you choose to provide feedback, such as selecting thumbs up or thumbs down on a response, the entire conversation associated with that feedback may be used to train OpenAI models.",
+          "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+          "readAt": "2026-12-04T08:09:32Z"
+        },
+        "saved_facts": {
+          "path": ["Settings", "Personalization", "Memory"],
+          "steps": ["Open Settings.", "Select Personalization.", "Select Memory."],
+          "note": "Deleting a chat alone does not necessarily delete a separate saved memory created from that chat.",
+          "url": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+          "readAt": "2026-12-04T08:09:57Z"
+        },
+        "delete_chats": {
+          "path": ["Settings", "Data controls", "Delete all"],
+          "steps": [
+            "Open Settings.",
+            "Select Data controls.",
+            "On the web, select Archive all or Delete all. On iOS, select Archive all chats or Delete all chats. On Android, select Archive chat history or Clear chat history.",
+            "Review the confirmation message and confirm your choice."
+          ],
+          "note": "You can’t restore deleted chats, including if you deleted all your chats at once.",
+          "url": "https://help.openai.com/en/articles/8809935-deleting-and-archiving-chats-in-chatgpt",
+          "readAt": "2026-12-04T08:09:59Z"
+        },
+        "export": {
+          "path": ["Settings", "Data controls", "Export"],
+          "steps": [
+            "Sign in to ChatGPT.",
+            "Open your profile menu.",
+            "Select Settings.",
+            "Select Data controls.",
+            "Under Export data, select Export.",
+            "On the confirmation screen, select Confirm export."
+          ],
+          "note": "ChatGPT sends an email or SMS message when the export is ready. Exports can take up to 7 days to arrive.",
+          "url": "https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data",
+          "readAt": "2026-12-04T08:10:02Z"
+        }
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "fixes": {
+        "training": {
+          "path": ["Settings", "Privacy", "Help Improve our AI models"],
+          "steps": [
+            "Select your name from your settings menu and click the drop down button",
+            "Select Settings",
+            "Select Privacy",
+            "Under Help Improve our AI models, click the button to toggle it off/on"
+          ],
+          "note": "If you decide to turn off the model training setting, we will not use any new chats and coding sessions you have with Claude for future model training. Your data will still be included in model training that has already started and in models that have already been trained, but we will stop using your previously stored chats and coding sessions in future model training runs.",
+          "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+          "readAt": "2026-12-04T08:10:37Z"
+        },
+        "saved_facts": {
+          "path": ["Settings", "Your Claude", "Manage"],
+          "steps": [
+            "See exactly what Claude remembers about you in Settings > Your Claude by selecting \"Manage\" next to Your memory (or in Settings > Memory in the older Settings layout).",
+            "Everything Claude remembers is listed under Topics.",
+            "Select any topic to read it, then use the edit icon to change it or select \"Delete\" to remove it."
+          ],
+          "note": "When a conversation is deleted, including under a retention period, memory entries generated from it aren’t removed, but you can delete individual memories while memory is on.",
+          "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "readAt": "2026-12-04T08:10:51Z"
+        },
+        "delete_chats": {
+          "path": ["claude.ai/recents", "Select", "Select all", "Delete"],
+          "steps": [
+            "Go to your recent chats (claude.ai/recents).",
+            "Hover over the conversation you want to delete and click the \"⋮\" button on the right side.",
+            "Click \"Select.\" If you don't see it, click the filter icon first.",
+            "Click the checkbox on the left side of additional conversations you want to delete, or click \"Select all\" at the top.",
+            "Click \"Delete,\" then click \"Delete\" again in the confirmation prompt."
+          ],
+          "note": "When you delete a conversation, it's removed from your conversation history immediately and deleted from our back-end systems within 30 days.",
+          "url": "https://support.claude.com/en/articles/8230524-delete-or-rename-a-conversation",
+          "readAt": "2026-12-04T08:10:54Z"
+        },
+        "export": {
+          "path": ["Settings", "Privacy", "Export data"],
+          "steps": [
+            "Go to Settings > Privacy.",
+            "Click “Export data”.",
+            "Once the export has been processed, you will receive a download link via email."
+          ],
+          "note": "It's not possible to run an export from Claude for iOS or Android.",
+          "url": "https://support.claude.com/en/articles/9450526-export-your-claude-data",
+          "readAt": "2026-12-04T08:10:57Z"
+        }
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "fixes": {
+        "training": {
+          "path": ["Settings", "Gemini History", "Chat content including text & uploads"],
+          "steps": [
+            "Click Settings and then Gemini History.",
+            "Select which setting or settings you want to turn on or off.",
+            "Next to “Chat content including text & uploads”, check or uncheck the box.",
+            "Click Turn on or Turn off."
+          ],
+          "note": "\"Chat content including text & attachments\" is on by default if you are over 18.",
+          "url": "https://support.google.com/gemini/answer/13278892?hl=en",
+          "readAt": "2026-12-04T08:11:29Z"
+        },
+        "saved_facts": {
+          "path": ["Settings", "Personal Intelligence", "Memory summary"],
+          "steps": [
+            "On your phone or tablet, go to gemini.google.com.",
+            "At the left, tap Menu.",
+            "In the bottom left, tap Settings and then Personal Intelligence and then Memory summary.",
+            "Use prompts to update your info."
+          ],
+          "note": "To remove info: \"Remove my old phone number from your memory.\"",
+          "url": "https://support.google.com/gemini/answer/18617127?hl=en",
+          "readAt": "2026-12-04T08:11:54Z"
+        },
+        "delete_chats": {
+          "path": ["Settings", "Gemini History", "Delete", "All time"],
+          "steps": [
+            "On your computer, go to gemini.google.com.",
+            "At the bottom, click Settings and then Gemini History.",
+            "All your Gemini history: Above your history, click Delete and then All time."
+          ],
+          "note": "If a shared chat is deleted, it doesn’t delete the related public link.",
+          "url": "https://support.google.com/gemini/answer/13278892?hl=en",
+          "readAt": "2026-12-04T08:11:29Z"
+        },
+        "export": {
+          "path": ["Google Takeout", "Next step", "Create export"],
+          "steps": [
+            "Go to the Google Takeout page. Google products which you utilize and hold your data are automatically selected.",
+            "If you don’t want to download data from a product, uncheck the box beside it.",
+            "Select Next step.",
+            "For \"Delivery method,\" select Send download link via email.",
+            "Select Create export.",
+            "In the email that arrives, select Download archive."
+          ],
+          "note": "If you download your Google data, it doesn’t delete it from Google’s servers.",
+          "url": "https://support.google.com/accounts/answer/3024190?hl=en",
+          "readAt": "2026-12-04T08:12:44Z"
+        }
+      }
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "fixes": {
+        "training": {
+          "path": null,
+          "steps": [],
+          "note": null,
+          "url": "https://www.meta.com/help/artificial-intelligence/2457110494637611/",
+          "readAt": null
+        },
+        "saved_facts": null,
+        "delete_chats": {
+          "path": null,
+          "steps": [],
+          "note": null,
+          "url": "https://www.meta.com/help/artificial-intelligence/2457110494637611/",
+          "readAt": null
+        },
+        "export": {
+          "path": null,
+          "steps": [],
+          "note": null,
+          "url": "https://www.meta.com/help/artificial-intelligence/1314808549771571/",
+          "readAt": null
+        }
+      },
+      "linkOnly": "Meta's help pages forbid automated collection, so we link to them instead of copying them."
+    }
+  ]
+}

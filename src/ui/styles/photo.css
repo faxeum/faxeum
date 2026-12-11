@@ -1,0 +1,551 @@
+@import "../keys/tool.css";
+
+/* ---------- step 1: the drop zone beside the notes, laid out like the key finder's bench ---------- */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+.split > :first-child {
+  padding-right: clamp(28px, 3.2vw, 52px);
+}
+.side {
+  padding-left: clamp(28px, 3.2vw, 52px);
+  border-left: 1px solid var(--line2);
+}
+.side > .label:first-child {
+  display: block;
+  margin-top: 4px;
+}
+
+/* The whole box is the file picker's label; the input before it carries the focus ring over. */
+.drop {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  min-height: 320px;
+  padding: 40px 24px;
+  text-align: center;
+  background: var(--k1);
+  border: 1.5px dashed rgba(242, 243, 240, 0.28);
+  border-radius: var(--r);
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+.drop:hover,
+.drop[data-over] {
+  border-color: var(--c);
+}
+.drop[data-over] {
+  background: var(--c-dim);
+}
+.photo-input:focus-visible + .drop {
+  outline: 2px solid var(--c);
+  outline-offset: 3px;
+}
+.drop-icon {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 8px;
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.drop b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(26px, 2.4vw, 36px);
+  line-height: 1.1;
+  color: var(--p);
+}
+.drop > span {
+  font-size: 16px;
+  color: var(--p2);
+}
+.drop > .label {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--t);
+}
+
+.cautions {
+  list-style: none;
+  margin-top: 12px;
+  border-top: 1px solid var(--line2);
+}
+.cautions li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line2);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.cautions .dot {
+  margin-top: 8px;
+}
+
+/* ---------- step 2: the count, then one card per photo ---------- */
+.photo-sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 28px;
+  margin-bottom: 22px;
+}
+.found-sum {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  flex: 1 1 440px;
+  min-width: 0;
+}
+.found-sum b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(52px, 5.4vw, 84px);
+  line-height: 0.9;
+  color: var(--c);
+}
+.found-sum span {
+  max-width: 62ch;
+  font-size: 17px;
+  line-height: 1.45;
+  color: var(--p2);
+}
+.photo-sum-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.photo-status {
+  margin-bottom: 14px;
+}
+.photo-status:empty {
+  margin: 0;
+}
+
+.photos {
+  display: grid;
+  gap: 14px;
+}
+.photo {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px 44px;
+  padding: 26px 28px 28px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.photo-media {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  min-width: 0;
+}
+.photo-thumb,
+.photo-none {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--k2);
+}
+.photo-thumb {
+  object-fit: cover;
+}
+.photo-none {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 6px;
+  padding: 12px;
+  text-align: center;
+  border-style: dashed;
+}
+.photo-none b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--p);
+}
+.photo-none span {
+  font-size: 13.5px;
+  line-height: 1.35;
+  color: var(--t);
+}
+.photo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  min-width: 0;
+}
+.photo-name {
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--p);
+  overflow-wrap: anywhere;
+}
+.photo-size {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--t);
+}
+
+.photo-body {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  min-width: 0;
+  padding-left: 44px;
+  border-left: 1px solid var(--line2);
+}
+.photo-reading {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--t);
+  /* only shows when a photo takes long enough to need it */
+  animation: photo-appear 0.2s 0.3s both;
+}
+.photo-head {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(24px, 2.2vw, 34px);
+  line-height: 1.1;
+  color: var(--p);
+}
+.photo-place {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+  align-items: center;
+  gap: 18px 32px;
+}
+.photo-where {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(30px, 3vw, 46px);
+  line-height: 1.05;
+  color: var(--c);
+}
+.photo-where span {
+  white-space: nowrap;
+}
+.photo-detail {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(20px, 1.7vw, 26px);
+  line-height: 1.2;
+  color: var(--c);
+  overflow-wrap: anywhere;
+}
+.photo[data-kind="none"] .photo-detail,
+.photo[data-kind="extra"] .photo-detail {
+  font-family: var(--ui);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+
+/* The world map: one dot per 3 degrees of land, a crosshair and a canary dot. */
+.map {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.map-land {
+  fill: none;
+  stroke: rgba(242, 243, 240, 0.32);
+  stroke-width: 0.56;
+  stroke-linecap: round;
+  stroke-dasharray: 0 1;
+}
+.map-cross {
+  fill: none;
+  stroke: var(--c);
+  stroke-opacity: 0.3;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.map-ring {
+  fill: var(--c-dim);
+  stroke: var(--c);
+  stroke-width: 0.4;
+}
+.map-dot {
+  fill: var(--c);
+}
+
+.fields {
+  columns: 2 280px;
+  column-gap: 36px;
+}
+.field-set {
+  break-inside: avoid;
+  padding-bottom: 18px;
+}
+.field-set .label {
+  display: block;
+  margin-bottom: 8px;
+}
+.field-set dl {
+  border-top: 1px solid var(--line2);
+}
+.field {
+  display: grid;
+  grid-template-columns: minmax(0, 10em) minmax(0, 1fr);
+  gap: 2px 14px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line2);
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+.field dt {
+  color: var(--t);
+}
+.field dd {
+  position: relative;
+  color: var(--p);
+  overflow-wrap: anywhere;
+}
+.field[data-group="key"] dd {
+  font-family: var(--mono);
+  font-size: 13.5px;
+  color: var(--c);
+}
+/* The same text, invisible, carrying only the strike: it fades in as the scan line passes its row. */
+.strike {
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  text-decoration-line: line-through;
+  text-decoration-color: var(--c);
+  text-decoration-thickness: 1.5px;
+  pointer-events: none;
+  user-select: none;
+  animation: photo-appear 0.12s calc(var(--at, 0) * 560ms) both;
+}
+
+.photo-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line2);
+}
+.photo-done {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1 1 300px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.photo-done .dot {
+  margin-top: 8px;
+}
+.photo-problem {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.photo-removed {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  flex-basis: 100%;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--t);
+}
+
+/* The signature: a canary line sweeps down the card once, as the copy is made. */
+.scan {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    transparent calc(100% - 96px),
+    rgba(255, 230, 0, 0.09) calc(100% - 2px),
+    var(--c) calc(100% - 2px)
+  );
+  opacity: 0;
+  animation: photo-scan 560ms linear both;
+}
+@keyframes photo-scan {
+  0% {
+    opacity: 1;
+    transform: translateY(-100%);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+}
+@keyframes photo-appear {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---------- step 3: what goes, what stays, by format ---------- */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line2);
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.fact {
+  padding: 22px 24px 24px;
+  background: var(--k);
+}
+.fact-name {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--p);
+}
+.fact p {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--t);
+}
+.formats-title {
+  margin: 52px 0 16px;
+}
+.formats {
+  list-style: none;
+  border-top: 1px solid var(--line2);
+}
+.formats li {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 6px 24px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line2);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+
+/* No word left alone on a line. */
+.photo-page :is(p, li, dd) {
+  text-wrap: pretty;
+}
+.photo-page :is(.h2, .h3, .photo-head, .fact-name, dt) {
+  text-wrap: balance;
+}
+
+@media (max-width: 1079px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .split > :first-child {
+    padding-right: 0;
+  }
+  .side {
+    margin-top: 40px;
+    padding: 36px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+  .photo-place {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .photo-place .map {
+    max-width: 360px;
+  }
+  .facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .drop {
+    min-height: 230px;
+    padding: 32px 20px;
+  }
+  .found-sum {
+    flex-basis: 100%;
+  }
+  .photo {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 20px;
+  }
+  .photo-media {
+    grid-template-columns: 112px minmax(0, 1fr);
+    align-items: center;
+  }
+  .photo[data-state="error"] .photo-media {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .photo-thumb,
+  .photo-none {
+    aspect-ratio: 1;
+  }
+  .photo-none {
+    padding: 8px;
+  }
+  .photo-none b {
+    font-size: 20px;
+  }
+  .photo-none span {
+    font-size: 11.5px;
+  }
+  .photo-body {
+    padding: 18px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+  .formats li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .field {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scan {
+    display: none;
+  }
+  /* the strikes simply show; base.css shortens durations but not delays */
+  .strike {
+    animation: none;
+  }
+}

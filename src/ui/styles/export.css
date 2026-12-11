@@ -1,0 +1,715 @@
+@import "../keys/tool.css";
+
+.export :is(p, li) {
+  text-wrap: pretty;
+}
+
+/* ---------- step 1: the drop zone beside how to get an export (the key finder's layout) ---------- */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+.split > :first-child {
+  padding-right: clamp(28px, 3.2vw, 52px);
+}
+.side {
+  padding-left: clamp(28px, 3.2vw, 52px);
+  border-left: 1px solid var(--line2);
+}
+.side > .label:first-child {
+  display: block;
+  margin-top: 4px;
+}
+.paths {
+  list-style: none;
+  margin-top: 14px;
+  border-top: 1px solid var(--line2);
+}
+.paths li {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  grid-template-areas: "name path link";
+  gap: 14px;
+  align-items: baseline;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line2);
+}
+.paths li > .label {
+  grid-area: name;
+}
+.paths li > a {
+  grid-area: link;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  color: var(--p2);
+}
+.paths li > a:hover {
+  color: var(--c);
+}
+.path {
+  grid-area: path;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--p);
+  /* a wrapped path splits evenly: never one step alone on the last line */
+  text-wrap: balance;
+}
+.path > span {
+  display: inline-block;
+}
+/* each step ends with its "›": a wrapped path ends a line on one and never starts a line with it */
+.path > span:not(:last-child)::after {
+  content: "›";
+  margin: 0 8px;
+  color: var(--t2);
+}
+.path-none {
+  font-family: var(--ui);
+  font-size: 14px;
+  color: var(--t);
+}
+
+.drop {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 380px;
+  padding: 36px;
+  background: var(--k1);
+  border: 1.5px dashed rgba(242, 243, 240, 0.26);
+  border-radius: var(--r);
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+.drop[data-over] {
+  border-color: var(--c);
+  background-color: var(--k2);
+}
+.drop[data-busy] {
+  place-items: stretch;
+  align-content: center;
+  border-style: solid;
+  border-color: var(--line);
+}
+.drop-idle {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.drop-title {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(26px, 2.4vw, 36px);
+  line-height: 1.05;
+  color: var(--p);
+}
+.drop[data-over] .drop-title {
+  color: var(--c);
+}
+.drop-text {
+  max-width: 44ch;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--p2);
+  text-wrap: balance;
+}
+.drop-idle .actions {
+  justify-content: center;
+  margin-top: 8px;
+}
+
+/* ---------- reading: the scan line passes over the file being read ---------- */
+.reading {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.files {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+.file-row {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  background: var(--k2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--t);
+  transition:
+    border-color 0.3s,
+    color 0.3s;
+}
+.file-row[data-active] {
+  border-color: rgba(255, 230, 0, 0.42);
+  color: var(--p);
+}
+.file-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.file-size {
+  flex: none;
+  color: var(--t);
+}
+.scan {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+.scan::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: var(--c);
+  box-shadow: 0 0 14px 2px rgba(255, 230, 0, 0.45);
+}
+.scan::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  width: 96px;
+  background: linear-gradient(90deg, rgba(255, 230, 0, 0), rgba(255, 230, 0, 0.1));
+}
+/* One pass takes 0.65 s; the rest of the cycle is a rest, so the line reads as a scan, not a spinner. */
+.file-row[data-active] .scan {
+  animation: pass 1.7s var(--ease) infinite;
+}
+.scan-once {
+  animation: pass-once 0.65s var(--ease) 0.12s both;
+}
+@keyframes pass {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  4% {
+    opacity: 1;
+  }
+  36% {
+    opacity: 1;
+  }
+  38%,
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+@keyframes pass-once {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  10%,
+  92% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+.read-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+}
+.read-count b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(44px, 4.4vw, 68px);
+  line-height: 0.9;
+  color: var(--p);
+  font-variant-numeric: tabular-nums;
+}
+.read-count span {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--t);
+}
+.bar {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--k3);
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--c);
+  transform-origin: left;
+  transition: transform 0.3s linear;
+}
+.read-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.read-now {
+  min-width: 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p2);
+  overflow-wrap: anywhere;
+}
+.read-found {
+  color: var(--c);
+}
+.read-late {
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 230, 0, 0.5);
+  border-radius: 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p);
+}
+
+/* ---------- step 2: the summary ---------- */
+.sample-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.sum {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.sum-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px 22px;
+  background: var(--k);
+}
+.sum-n {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(44px, 4.2vw, 64px);
+  line-height: 0.92;
+  color: var(--p);
+  font-variant-numeric: tabular-nums;
+}
+.sum-keys {
+  background: var(--k1);
+}
+.sum-keys .sum-n {
+  color: var(--c);
+}
+.sum-sub {
+  margin-top: auto;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--t);
+}
+.sum-apps > span {
+  display: block;
+}
+
+/* ---------- step 2: some files were not read, or not all of them ---------- */
+.partial {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 18px 22px 20px;
+  background: var(--k1);
+  border: 1px solid rgba(255, 106, 85, 0.5);
+  border-radius: var(--r);
+}
+.partial-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--p);
+}
+.partial .read-notes {
+  margin-top: 0;
+}
+.sum-dates {
+  display: grid;
+  gap: 4px;
+}
+.sum-dates b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(21px, 1.9vw, 28px);
+  line-height: 1.05;
+  white-space: nowrap;
+  color: var(--p);
+}
+.sum-dates span {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--t);
+}
+
+/* ---------- step 2: the chats that held a key ---------- */
+.flag-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 18px 32px;
+  margin: 40px 0 18px;
+}
+.flag-head .hint {
+  margin-top: 8px;
+}
+.chats {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+.chat {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 24px 44px;
+  padding: 26px 28px 28px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.chat-what {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 14px;
+  min-width: 0;
+}
+.chat-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.chat-date {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--t);
+}
+.chat-title {
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.chat-open {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+.chat-sample {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--t);
+}
+.chat-delete {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--t);
+}
+.chat-delete a {
+  color: var(--p2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.chat-delete a:hover {
+  color: var(--c);
+}
+.chat-finds {
+  list-style: none;
+  padding-left: 44px;
+  border-left: 1px solid var(--line2);
+}
+.find {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  min-width: 0;
+}
+.find + .find {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line2);
+}
+.find-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+.find-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--p);
+}
+.find-where {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.find-fix {
+  width: 100%;
+}
+.find-fix summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 2px 4px 0;
+  cursor: pointer;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--p2);
+}
+.find-fix summary::-webkit-details-marker {
+  display: none;
+}
+.find-fix summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.2s var(--ease);
+}
+.find-fix[open] summary::after {
+  margin-top: 3px;
+  transform: rotate(225deg);
+}
+.find-fix summary:hover {
+  color: var(--c);
+}
+.find-fix .steps {
+  margin: 12px 0 16px;
+}
+/* A revoke link names its host, which can be wider than a phone's column. */
+.find-fix .btn {
+  max-width: 100%;
+  height: auto;
+  min-height: 38px;
+  padding-block: 8px;
+  white-space: normal;
+  text-align: left;
+}
+.export .empty {
+  margin-top: 16px;
+}
+
+/* ---------- step 2: a word list that fails the seed checksum ---------- */
+.maybe {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+.maybe li {
+  display: grid;
+  gap: 6px;
+  padding: 16px 22px;
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.maybe b {
+  font-weight: 600;
+  color: var(--p);
+}
+.maybe-chat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+}
+.maybe-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--p);
+}
+.maybe a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--p2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.maybe a:hover {
+  color: var(--c);
+}
+.export .section-head + .empty {
+  margin-top: 0;
+}
+
+/* ---------- step 2: nothing could be read ---------- */
+.fail {
+  display: grid;
+  gap: 10px;
+  padding: 24px 26px;
+  background: var(--k1);
+  border: 1px solid rgba(255, 106, 85, 0.5);
+  border-radius: var(--r);
+}
+.fail-title {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(22px, 2vw, 30px);
+  line-height: 1.15;
+  color: var(--p);
+}
+.fail .hint {
+  margin-top: 0;
+}
+.read-notes {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.read-notes-file {
+  margin-right: 6px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--t);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- step 3: what it reads ---------- */
+.reads {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line2);
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.read-app {
+  padding: 22px 24px 24px;
+  background: var(--k);
+}
+.read-app-name {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--p);
+}
+.read-app p {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--t);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scan {
+    display: none;
+  }
+}
+
+@media (max-width: 1079px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .split > :first-child {
+    padding-right: 0;
+  }
+  .side {
+    margin-top: 40px;
+    padding: 36px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+  .sum {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .drop {
+    min-height: 300px;
+    padding: 28px 20px;
+  }
+  .chat {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 20px;
+  }
+  .chat-finds {
+    padding: 20px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+  .finding-preview {
+    font-size: 15px;
+  }
+  .reads {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sum-cell {
+    padding: 16px 16px 18px;
+  }
+}
+
+/* the path goes under its name on phones, and where the side column is narrowest (just above the
+   one-column switch): beside the name, a three-step path would wrap with one step alone */
+@media (max-width: 860px), (min-width: 1080px) and (max-width: 1199px) {
+  .paths li {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "name link"
+      "path path";
+    gap: 8px 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .drop-idle .actions .btn {
+    flex: 1 1 100%;
+  }
+  .sum-dates b {
+    font-size: clamp(17px, 5.3vw, 21px);
+  }
+  .read-foot {
+    flex-wrap: wrap;
+  }
+}

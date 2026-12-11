@@ -1,0 +1,265 @@
+/* The export tool's reader (drop zone, progress, summary, notes), plus what the year adds: a year and size
+   chooser, the when grid, the per-app table and the card. */
+@import "./export.css";
+
+.year :is(p, li) {
+  text-wrap: pretty;
+}
+.year .empty {
+  margin-top: 16px;
+}
+.year :is(.empty, .side li, .side .hint) {
+  text-wrap: balance;
+}
+.year .section-head + .empty,
+.year .split .empty {
+  margin-top: 0;
+}
+/* A path that wraps on a narrow phone breaks in balance, never leaving ".zip" alone on its line. */
+.year .path {
+  display: block;
+  text-wrap: balance;
+}
+.year .path span {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* ---------- choosers: native radios, drawn as chips ---------- */
+.pick {
+  min-width: 0;
+  margin: 0 0 22px;
+  padding: 0;
+  border: 0;
+}
+.pick legend {
+  margin-bottom: 10px;
+  padding: 0;
+}
+.pick-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pick-option {
+  position: relative;
+  display: inline-flex;
+  cursor: pointer;
+}
+.pick-option input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.pick-option span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  min-height: 40px;
+  padding: 9px 16px;
+  border: 1.5px solid rgba(242, 243, 240, 0.32);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--p);
+  white-space: nowrap;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    color 0.2s;
+}
+.pick-option span i {
+  font-style: normal;
+  color: var(--t);
+}
+.pick-option:hover span {
+  border-color: var(--p);
+}
+.pick-option input:checked + span {
+  background: var(--c);
+  border-color: var(--c);
+  color: var(--k);
+}
+.pick-option input:checked + span i {
+  color: rgba(13, 13, 11, 0.62);
+}
+/* :focus, not :focus-visible: Safari drops :focus-visible from a radio the arrow keys moved to, and the
+   ring with it. */
+.pick-option input:focus + span {
+  outline: 2px solid var(--c);
+  outline-offset: 3px;
+}
+
+/* ---------- step 2: the year in numbers ---------- */
+.year .sample-note {
+  margin-bottom: 22px;
+  text-wrap: balance;
+}
+/* A number fits its cell however long it gets (12,345,678 words): --chars is its length, and a digit is
+   about half an em wide. Short numbers keep their full size. */
+.year .sum-cell {
+  container-type: inline-size;
+}
+.year .sum-n {
+  font-size: min(clamp(34px, 3.7vw, 60px), calc(200cqi / var(--chars, 4)));
+  white-space: nowrap;
+}
+.when {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 14px;
+  background: var(--line2);
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.when-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding: 18px 22px 20px;
+  background: var(--k);
+}
+.when-n {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(26px, 2.3vw, 36px);
+  line-height: 1;
+  color: var(--p);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.when-n small {
+  font-family: var(--ui);
+  font-size: 0.5em;
+  font-weight: 600;
+  color: var(--p2);
+}
+.when .sum-sub {
+  margin-top: 0;
+}
+.year .sum-sub {
+  text-wrap: balance;
+}
+.year .read-app p {
+  text-wrap: balance;
+}
+
+.apps {
+  width: 100%;
+  max-width: 860px;
+  margin-top: 26px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.apps th,
+.apps td {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line2);
+  text-align: right;
+  white-space: nowrap;
+}
+.apps th:first-child {
+  text-align: left;
+}
+.apps thead th {
+  padding-top: 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--t);
+}
+.apps tbody th {
+  font-weight: 600;
+  color: var(--p);
+}
+.apps td {
+  padding-left: 16px;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--p2);
+}
+.year-stats .hint a {
+  color: var(--p);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.year-stats .hint a:hover {
+  color: var(--c);
+}
+.undated {
+  margin-top: 16px;
+}
+
+/* ---------- step 3: the card prints, the scan line passing over it once ---------- */
+.card-bench {
+  display: grid;
+  justify-items: start;
+  min-width: 0;
+}
+.card-frame {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1200 / 675;
+  background: var(--k);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.card-frame[data-size="tall"] {
+  max-width: 460px;
+  aspect-ratio: 1080 / 1350;
+}
+.card-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.card-frame .scan-once {
+  animation-delay: 0.05s;
+}
+.card-bench .actions {
+  justify-self: stretch;
+  margin-top: 18px;
+}
+
+@media (max-width: 1079px) {
+  .when {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .year .sum-n {
+    font-size: min(clamp(28px, 8.4vw, 36px), calc(200cqi / var(--chars, 4)));
+  }
+  .when-cell {
+    padding: 16px 16px 18px;
+  }
+  .when-n {
+    font-size: clamp(21px, 6.2vw, 26px);
+  }
+  /* five columns of a heavy year (127,828 messages, 12,353,310 words) on a 360 px screen */
+  .apps {
+    font-size: 13px;
+  }
+  .apps td {
+    padding-left: 6px;
+  }
+  .apps thead th {
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+  .card-bench .actions .btn {
+    flex: 1 1 100%;
+  }
+}

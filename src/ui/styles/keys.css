@@ -1,0 +1,262 @@
+@import "../keys/tool.css";
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+.split > :first-child {
+  padding-right: clamp(28px, 3.2vw, 52px);
+}
+.side {
+  padding-left: clamp(28px, 3.2vw, 52px);
+  border-left: 1px solid var(--line2);
+}
+.side > .label:first-child {
+  display: block;
+  margin-top: 4px;
+}
+.keys .paste {
+  height: 400px;
+  min-height: 200px;
+}
+
+/* ---------- where to get a whole history ---------- */
+.paths {
+  list-style: none;
+  margin-top: 14px;
+  border-top: 1px solid var(--line2);
+}
+.paths li {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  grid-template-areas: "name path link";
+  gap: 14px;
+  align-items: baseline;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line2);
+}
+.paths li > .label {
+  grid-area: name;
+}
+.paths li > a {
+  grid-area: link;
+}
+.path {
+  grid-area: path;
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 4px;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--p);
+}
+.path span + span::before {
+  content: "›";
+  margin: 0 8px;
+  color: var(--t2);
+}
+.path-none {
+  font-family: var(--ui);
+  font-size: 14px;
+  color: var(--t);
+}
+.paths a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  color: var(--p2);
+}
+.paths a:hover {
+  color: var(--c);
+}
+
+/* ---------- what it found ---------- */
+.found-sum {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.found-sum b {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(52px, 5.4vw, 84px);
+  line-height: 0.9;
+  color: var(--c);
+}
+.found-sum span {
+  font-size: 17px;
+  line-height: 1.45;
+  color: var(--p2);
+}
+.found-more {
+  margin-top: 22px;
+}
+
+/* ---------- what it looks for ---------- */
+.wallets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line2);
+  border: 1px solid var(--line2);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.wallet {
+  padding: 22px 24px 24px;
+  background: var(--k);
+}
+.wallet-name {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--p);
+}
+.wallet p {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--t);
+}
+.bip39 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 16px;
+  padding: 16px 20px;
+  background: var(--k1);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.rules-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 52px 0 16px;
+}
+.rules {
+  list-style: none;
+  columns: 3;
+  column-gap: 36px;
+  border-top: 1px solid var(--line2);
+}
+.rules li {
+  break-inside: avoid;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "name tags"
+    "revoke revoke";
+  gap: 3px 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line2);
+}
+.rule-name {
+  grid-area: name;
+  font-size: 14.5px;
+  color: var(--p);
+}
+.rule-tags {
+  grid-area: tags;
+  display: flex;
+  gap: 5px;
+}
+.rule-tags .chip {
+  font-size: 10.5px;
+  padding: 1px 7px;
+}
+.rule-revoke {
+  grid-area: revoke;
+  justify-self: start;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--t);
+}
+a.rule-revoke:hover {
+  color: var(--c);
+}
+
+@media (max-width: 1079px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .split > :first-child {
+    padding-right: 0;
+  }
+  .side {
+    margin-top: 40px;
+    padding: 36px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+  }
+  .rules {
+    columns: 2;
+  }
+  .wallets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .keys .paste {
+    height: 260px;
+  }
+  .wallets {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rules {
+    columns: 1;
+  }
+  .bip39 {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .paths li {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "name link"
+      "path path";
+    gap: 8px 14px;
+  }
+}
+
+/* each scan sends the canary line once down the text it reads (a full-height box whose bottom edge is the line) */
+.paste-wrap {
+  position: relative;
+}
+.sweep-clip {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: var(--r);
+  pointer-events: none;
+}
+.sweep {
+  position: absolute;
+  inset: 0;
+  border-bottom: 2px solid var(--c);
+  box-shadow: 0 8px 18px -6px rgba(255, 230, 0, 0.5);
+  opacity: 0;
+  transform: translateY(-100%);
+  animation: sweep 0.65s var(--ease);
+}
+@keyframes sweep {
+  from {
+    opacity: 1;
+    transform: translateY(-100%);
+  }
+  85% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(0);
+  }
+}

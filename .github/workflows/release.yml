@@ -1,0 +1,40 @@
+name: release
+
+# A version tag (v1.1, v1.2, ...) becomes a GitHub release whose notes are that version's entry in the board's
+# changelog, so the board, the repo and the release page always say the same thing.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Notes from the board's changelog
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const tag = process.env.GITHUB_REF_NAME;
+            const board = require("./src/data/board.json");
+            const release = board.changelog.find((entry) => entry.version === tag);
+            if (!release) throw new Error(`${tag} has no entry in the changelog of src/data/board.json`);
+            // A release that opened one tool links its page; the launch, which opened several, links the site.
+            const opened = board.live.filter((item) => item.version === tag && item.href);
+            const page = opened.length === 1 ? opened[0].href : "/";
+            const items = release.items.map((item) => `- ${item.text}`).join("\n");
+            fs.writeFileSync("title.txt", `${release.version}: ${release.title}`);
+            fs.writeFileSync("notes.md", `${items}\n\nTry it: https://faxeum.com${page}\n`);
+          '
+
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" --verify-tag --title "$(cat title.txt)" --notes-file notes.md

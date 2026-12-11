@@ -1,0 +1,61 @@
+.lost-tools {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 48px;
+  list-style: none;
+}
+.lost-tools a {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  height: 100%;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  color: var(--p);
+  text-decoration: none;
+  transition:
+    border-color 0.2s var(--ease),
+    transform 0.16s var(--ease);
+}
+.lost-tools a:hover,
+.lost-tools a:focus-visible {
+  border-color: var(--c);
+  transform: translateY(-2px);
+}
+.lost-tools b::after {
+  content: "→" / "";
+  display: inline-block;
+  margin-left: 8px;
+  color: var(--c);
+  transition: transform 0.16s var(--ease);
+}
+.lost-tools a:hover b::after,
+.lost-tools a:focus-visible b::after {
+  transform: translateX(3px);
+}
+.lost-tools b {
+  text-wrap: balance;
+}
+.lost-tools span {
+  color: var(--p2);
+  line-height: 1.5;
+}
+/* a card alone on the last row takes the whole row */
+.lost-tools li:last-child:nth-child(4n + 1) {
+  grid-column: 1 / -1;
+}
+@media (max-width: 1180px) {
+  .lost-tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lost-tools li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 520px) {
+  .lost-tools {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "updated": "2026-12-11",
+  "live": [
+    {
+      "id": "audit",
+      "title": "The audit",
+      "text": "Ask ChatGPT, Claude, Gemini and Meta AI what they keep about you, about 60 seconds per app, and get every fact sorted, plus your own copy.",
+      "href": "/audit/",
+      "test": "e2e/audit.spec.ts",
+      "version": "v1.0",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "keys",
+      "title": "The key finder",
+      "text": "Finds seed phrases, private keys and API keys in a pasted chat or export, masks them and tells you what to do.",
+      "href": "/keys/",
+      "test": "e2e/keys.spec.ts",
+      "version": "v1.0",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "meter",
+      "title": "The 0-bytes meter",
+      "text": "Counts every request a page makes. A strict CSP blocks fetch, uploads and sockets, and a test fails the build on a single request.",
+      "href": null,
+      "where": "In the top bar",
+      "test": "e2e/audit.spec.ts",
+      "version": "v1.0",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "watch",
+      "title": "The policy watch",
+      "text": "What 10 AI apps say about training, retention, human review and ads, quoted word for word and checked every day.",
+      "href": "/watch/",
+      "test": "e2e/watch.spec.ts",
+      "version": "v1.0",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "board",
+      "title": "The board",
+      "text": "What is live, what is next and what we will never do, all from one file in the repo.",
+      "href": null,
+      "where": "You are on it",
+      "test": "e2e/board.spec.ts",
+      "version": "v1.0",
+      "date": "2026-12-11"
+    }
+  ],
+  "soon": [
+    {
+      "id": "clean",
+      "title": "Clean paste",
+      "text": "Swap your keys, wallet addresses, emails, phone numbers and listed names for placeholders before you paste into an AI, then get them back.",
+      "href": "/clean/",
+      "test": "e2e/clean.spec.ts",
+      "changelog": "Placeholders for your keys, wallet addresses, emails, phone numbers and names before you paste into an AI, then your values back."
+    },
+    {
+      "id": "export",
+      "title": "Export scan",
+      "text": "Drop your ChatGPT, Claude or Gemini export, scan every chat you ever had for keys, and find each chat that held one.",
+      "href": "/export/",
+      "test": "e2e/export.spec.ts",
+      "changelog": "Every chat in your ChatGPT, Claude or Gemini export scanned for keys, and each chat that held one pointed out."
+    },
+    {
+      "id": "telegram",
+      "title": "Telegram scan",
+      "text": "Find the seed phrases and keys sitting in your own Telegram history, Saved Messages first, from Telegram's own export.",
+      "href": "/telegram/",
+      "test": "e2e/telegram.spec.ts",
+      "changelog": "Seed phrases and keys in your own Telegram history, read from Telegram Desktop's export."
+    },
+    {
+      "id": "hidden",
+      "title": "Hidden text check",
+      "text": "Paste text an AI, a website or an agent gave you and see the characters hidden in it and the messages they spell, then copy it clean.",
+      "href": "/hidden/",
+      "test": "e2e/hidden.spec.ts",
+      "changelog": "The invisible characters in a text shown one by one, the messages they spell decoded, and a clean copy to paste."
+    },
+    {
+      "id": "wallets",
+      "title": "Wallet finder",
+      "text": "Paste your addresses, drop your ChatGPT, Claude, Gemini or Telegram export, and see every chat that names them and what sits next to them.",
+      "href": "/wallets/",
+      "test": "e2e/wallets.spec.ts",
+      "changelog": "Every chat in your ChatGPT, Claude, Gemini or Telegram export that names your wallet addresses, with the words around them."
+    },
+    {
+      "id": "photo",
+      "title": "Photo cleaner",
+      "text": "Strip the location, camera and time hidden in a photo before you upload it to an AI app, without touching a pixel.",
+      "href": "/photo/",
+      "test": "e2e/photo.spec.ts",
+      "changelog": "The location, camera and time inside a photo, shown and stripped in your browser, pixels untouched."
+    },
+    {
+      "id": "since",
+      "title": "Since last time",
+      "text": "Drop two of your copies and see what each app added or dropped about you since you last checked.",
+      "href": "/since/",
+      "test": "e2e/since.spec.ts",
+      "changelog": "Two of your copies side by side, with what each app added or dropped about you."
+    },
+    {
+      "id": "year",
+      "title": "Your year in AI",
+      "text": "Your year with ChatGPT, Claude and Gemini in numbers, and a card to keep. Counted in this tab from your exports, with no chat text.",
+      "href": "/year/",
+      "test": "e2e/year.spec.ts",
+      "changelog": "Chats, prompts, your busiest hour and longest streak across ChatGPT, Claude and Gemini, and a card to keep. Counts only."
+    },
+    {
+      "title": "Watch more",
+      "text": "Burn $FAX to add an AI app's privacy page to the watch. Everyone gets its quotes and changes from the next daily check.",
+      "token": true
+    },
+    {
+      "title": "Receipts",
+      "text": "Every burn of $FAX on one page: what it bought and when it took effect.",
+      "token": true
+    },
+    {
+      "title": "Leak drill",
+      "text": "Found a key? The steps to move your funds first, a check for a sweeper on that wallet, and the links to revoke it."
+    },
+    {
+      "title": "For your AI tools",
+      "text": "An API and an MCP server, so your AI tools can quote what the AI apps changed, word for word."
+    }
+  ],
+  "planned": [
+    {
+      "title": "Daily proof",
+      "text": "One fingerprint of every quote on the site, written on-chain once a day, so anyone can check nothing was edited later."
+    },
+    {
+      "title": "Public counters",
+      "text": "Counts only, all from public data: changes recorded, quotes checked and $FAX burned. Nothing comes from your browser."
+    },
+    {
+      "title": "Alerts",
+      "text": "Only the policy changes that touch your apps and plan, by RSS or Telegram. RSS and one Telegram slot are free; burn $FAX for more.",
+      "token": true
+    },
+    {
+      "title": "Screenshot scan",
+      "text": "Drop a screenshot and see any seed grid, key or wallet QR on it, blacked out, before you post."
+    },
+    {
+      "title": "Rotate list",
+      "text": "Every API key the scan found, with the one link to kill each."
+    },
+    {
+      "title": "Cleanup list",
+      "text": "Delete and unshare the chats that held a seed, a key or your address, with the vendor's own words on how long copies stay."
+    },
+    {
+      "title": "Paste Stop",
+      "text": "A browser extension that stops a seed or key mid-paste into an AI chat. Open source, no data collected."
+    },
+    {
+      "title": "Plan check",
+      "text": "Your app, your plan: does it train on your chats, which toggle changes it, how long copies stay, in the vendor's words."
+    },
+    {
+      "title": "Offline CLI",
+      "text": "One command scans your export and your AI tool configs for keys, fully offline."
+    },
+    {
+      "title": "Photo roll scan",
+      "text": "Find old seed screenshots in your camera roll before malware does. Nothing uploaded."
+    },
+    {
+      "title": "More apps",
+      "text": "The same audit for more AI apps, each listed only once it passes our test."
+    },
+    {
+      "title": "Wallet watch",
+      "text": "The same word-for-word watch for the privacy pages of the wallets you use. Burn $FAX to add one.",
+      "token": true
+    },
+    {
+      "title": "Repo guard",
+      "text": "A 3-line hook that blocks any commit containing a valid seed phrase or wallet key."
+    },
+    {
+      "title": "Open dataset",
+      "text": "Every change on the pages we watch in one file, credited to Open Terms Archive."
+    }
+  ],
+  "notDoing": [
+    {
+      "title": "No hosted copy of your data",
+      "why": "Your chats stay on your device. There is nothing of yours on a server to leak or hand over."
+    },
+    {
+      "title": "No accounts or passwords",
+      "why": "Nothing to sign up for, so there is no user list to lose."
+    },
+    {
+      "title": "No logging in to AI apps for you",
+      "why": "You paste what you choose. We never hold your logins or reach into your accounts."
+    },
+    {
+      "title": "No AI reading your data on our servers",
+      "why": "Every scan runs in your browser with fixed rules. No model, ours or anyone's, reads what you paste."
+    },
+    {
+      "title": "No email lists",
+      "why": "News goes on this board and on X."
+    },
+    {
+      "title": "No rescue buttons or seed boxes",
+      "why": "Nothing here asks you to type a seed phrase or key, and nothing moves your funds. Sites that do are how wallets get drained."
+    },
+    {
+      "title": "No unmasking other people's wallets",
+      "why": "The tools read your own data. They never trace or name anyone else."
+    },
+    {
+      "title": "No yield, staking, prizes, revenue share or buyback promises",
+      "why": "$FAX has uses inside the tool, and nothing is promised beyond them."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "v1.0",
+      "title": "Launch",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "tag": "New",
+          "text": "The audit for ChatGPT, Claude, Gemini and Meta AI, about 60 seconds per app, with your own copy as Markdown and JSON."
+        },
+        {
+          "tag": "New",
+          "text": "The key finder: seed phrases, private keys and API keys, found and masked, with what to do next."
+        },
+        {
+          "tag": "New",
+          "text": "The 0-bytes meter on every page, a strict CSP, and a test that fails the build on a single request."
+        },
+        {
+          "tag": "New",
+          "text": "The policy watch: 10 AI apps, 12 questions, quoted word for word and rebuilt every day."
+        },
+        {
+          "tag": "New",
+          "text": "This board, with every item's test one click away."
+        }
+      ]
+    }
+  ]
+}

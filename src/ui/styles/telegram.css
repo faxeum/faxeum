@@ -1,0 +1,115 @@
+/* The export tool's reader (drop zone, progress, summary, chat cards), plus what Telegram adds: the steps to
+   export, who wrote each key, and the words around it to find it by. */
+@import "./export.css";
+
+.telegram :is(p, li) {
+  text-wrap: pretty;
+}
+.telegram .empty {
+  margin-top: 16px;
+}
+.telegram .section-head + .empty {
+  margin-top: 0;
+}
+
+/* ---------- step 1: Telegram Desktop's export, step by step ---------- */
+.get {
+  margin-top: 16px;
+}
+.get b {
+  font-weight: 600;
+  color: var(--p);
+  white-space: nowrap;
+}
+.get .path {
+  padding-top: 1px;
+}
+.get-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  color: var(--p);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.get-link:hover {
+  color: var(--c);
+}
+
+/* ---------- step 2 ---------- */
+/* What the numbers can't say alone, boxed right under them: whose messages are whose, a file read in part. */
+.owner-note,
+.found > .read-notes {
+  margin-top: 16px;
+  padding: 16px 20px;
+  background: var(--k1);
+  border: 1px solid rgba(255, 230, 0, 0.4);
+  border-radius: var(--r);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p2);
+}
+.owner-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.owner-note .dot {
+  margin-top: 8px;
+}
+/* Saved Messages: the scan line passes over it once, right after the summary's. */
+.telegram .chat {
+  position: relative;
+  overflow: hidden;
+}
+.telegram .chat .scan-once {
+  animation-delay: 0.55s;
+}
+.chat-why {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p);
+}
+.find-near {
+  display: grid;
+  gap: 6px;
+  max-width: 100%;
+}
+.find-near q {
+  quotes: none;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--p2);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+/* The preview and a word either side of it stay one piece, wrapping inside only when wider than the line. */
+.near-key {
+  display: inline-block;
+  max-width: 100%;
+}
+.find-near mark {
+  display: inline-block;
+  max-width: 100%;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--c-dim);
+  color: var(--c);
+}
+.find-theirs {
+  margin: 12px 0 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--p);
+}
+.find-fix .find-theirs + .steps {
+  margin-top: 12px;
+}
+.done-hint {
+  margin-top: 14px;
+}
+.telegram .fail-title {
+  text-wrap: balance;
+}
