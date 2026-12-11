@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { budget } from '../budget';
 import { gpsEntries, tiff, xmpPacket } from './build';
 import { readTiff, TAG } from './exif';
 import { coordinates, deviceName, emptyMeta, fieldsOf, type Meta, when } from './fields';
@@ -215,7 +216,7 @@ describe('describe', () => {
     const notes = Array.from({ length: 10_000 }, (_, i) => `note ${i}`);
     const started = performance.now();
     const { fields } = await fieldsOf(meta({ comments: [...notes, ...notes] }));
-    expect(performance.now() - started).toBeLessThan(1000);
+    expect(performance.now() - started).toBeLessThan(budget(1_000));
     const joined = notes.join(' · ');
     expect(fields).toEqual([
       {

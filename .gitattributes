@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Written by scripts, never by hand: the daily watch job rebuilds the two watch files, and `npm run headers`
+# writes _headers from src/engine/policy.ts. GitHub collapses their diffs.
+src/data/watch.json linguist-generated
+src/data/watch-changes.json linguist-generated
+public/_headers linguist-generated
+
+*.ico binary
+*.png binary
+*.woff2 binary

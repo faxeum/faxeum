@@ -4,6 +4,14 @@
   "private": true,
   "description": "AI keeps a file on you. Keep yours. A browser-only tool: nothing you paste leaves the page.",
   "license": "MIT",
+  "homepage": "https://faxeum.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faxeum/faxeum.git"
+  },
+  "bugs": {
+    "url": "https://github.com/faxeum/faxeum/issues"
+  },
   "type": "module",
   "engines": {
     "node": ">=22.18"

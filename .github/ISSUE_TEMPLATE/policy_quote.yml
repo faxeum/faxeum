@@ -1,0 +1,70 @@
+name: Policy watch quote
+description: A quote on the policy watch is wrong, out of date or missing.
+labels: [watch]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        The [policy watch](https://faxeum.com/watch/) quotes each app's own documents word for word, as Open
+        Terms Archive recorded them. Each quote and its label are chosen by hand in
+        [`scripts/watch/anchors.json`](https://github.com/faxeum/faxeum/blob/main/scripts/watch/anchors.json),
+        and the watch is rebuilt every day.
+
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - ChatGPT
+        - Claude
+        - Gemini
+        - Meta AI
+        - Copilot
+        - Grok
+        - DeepSeek
+        - Perplexity
+        - Qwen Chat
+        - Vibe (formerly Le Chat)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: question
+    attributes:
+      label: Question
+      options:
+        - Trains on your chats
+        - Can you opt out of training
+        - How long chats are kept
+        - Kept after you delete
+        - Human review
+        - Saved facts and personalization across chats
+        - Used for ads
+        - Shared with third parties
+        - Export your data
+        - Delete your account
+        - Where data is stored
+        - Minimum age
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: >-
+        The quote, its label (the short answer above the quote), or an answer the watch marks "Not stated"
+        although the documents give one. If the document now says something else, paste its new words.
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: >-
+        A link to the app's current document, or to the Open Terms Archive record: the "Archived copy" link
+        under the quote.
+      placeholder: https://
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+name: Feature request
+description: An idea for a new tool, or a change to one that is live.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Check [the board](https://faxeum.com/board/) first: it lists what is live, what is next, what is
+        planned and what Faxeum will not do. Faxeum reads what people paste only inside their browser tab, so
+        an idea that needs a server to read it can't be built.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How it could work, from the point of view of someone using it.
+    validations:
+      required: true

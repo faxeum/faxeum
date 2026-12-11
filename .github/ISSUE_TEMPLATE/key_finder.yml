@@ -1,0 +1,61 @@
+name: Key finder format
+description: The key finder misses a kind of key, or flags text that isn't one.
+labels: [key-finder]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        ## Never paste a real key here
+
+        Not even one you have revoked: this issue is public, and so is its edit history. Describe the format
+        instead. If an example helps, make one up: keep the public prefix and replace every other character
+        with a made-up one of the same kind, so the length stays the same.
+
+  - type: checkboxes
+    id: no-real-key
+    attributes:
+      label: No real keys
+      options:
+        - label: >-
+            Nothing in this issue is a real key, live or revoked. Any example is made up, in the same shape
+            as a real one.
+          required: true
+
+  - type: input
+    id: service
+    attributes:
+      label: Service
+      description: The company or tool that issues the key.
+    validations:
+      required: true
+
+  - type: textarea
+    id: format
+    attributes:
+      label: The key's public format
+      description: >-
+        Its prefix, its length and the characters it uses, with a link to the service's documentation if it
+        describes the format.
+      placeholder: |
+        Prefix: abc_
+        Length: 40 characters after the prefix
+        Characters: A-Z, a-z and 0-9
+        Documentation: https://
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      placeholder: The key finder flags it as a key for this service and masks it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      placeholder: It found nothing, or it flagged text that isn't a key.
+    validations:
+      required: true

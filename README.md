@@ -1,11 +1,30 @@
 [![Faxeum's home page: the headline "AI keeps a file on you. Keep yours." next to the Faxeum mark, drawn from rows of a made-up person's saved facts with names and numbers shown as bars](.github/readme/home.png)](https://faxeum.com)
 
+<p align="center">
+  <a href="https://github.com/faxeum/faxeum/actions/workflows/ci.yml"><img src="https://github.com/faxeum/faxeum/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="https://github.com/faxeum/faxeum/blob/main/LICENSE"><img src="https://img.shields.io/badge/licence-MIT-blue" alt="Licence: MIT"></a>
+  <a href="#does-anything-leave-the-tab"><img src="https://img.shields.io/badge/CSP-connect--src%20%27none%27-ffe600" alt="Content Security Policy: connect-src 'none'"></a>
+</p>
+
 Ask ChatGPT, Claude, Gemini and Meta AI what they keep about you, paste their answers into Faxeum, and it sorts
 every fact into one file you keep, masking the seed phrases, private keys and API keys it recognises
 ([the list](src/engine/keys/scan.ts)) on the way. It all happens inside your browser tab, on a page whose security
 policy blocks uploads and whose tests fail if it sends even one request.
 
 [faxeum.com](https://faxeum.com) | [Policy watch](https://faxeum.com/watch/) | [How to check it](#does-anything-leave-the-tab) | [Code map](#reading-the-code) | [Security policy](SECURITY.md)
+
+## What's in it
+
+- [The audit](https://faxeum.com/audit/): sorts every fact ChatGPT, Claude, Gemini and Meta AI say they keep
+  about you into ten topics, and gives you your own copy as Markdown and JSON.
+- [The key finder](https://faxeum.com/keys/): finds seed phrases, private keys and API keys in text you paste,
+  masks them and tells you what to do next.
+- [The policy watch](https://faxeum.com/watch/): what ten AI apps say about training, retention, human review,
+  ads and more, quoted word for word from their own terms and rebuilt every day.
+- [The 0-bytes meter](#the-network-panel): in the top bar of every page, it counts requests, bytes sent and
+  refusals from the moment the page has loaded.
+- [The board](https://faxeum.com/board/): what is live, what comes next, what is planned and what Faxeum won't
+  do, all from one file, [`src/data/board.json`](src/data/board.json).
 
 ## Does anything leave the tab?
 
@@ -167,6 +186,14 @@ The dev server loosens the policy for Vite's live reload: it allows inline style
 `preview` and the tests serve the production headers. To rebuild the policy watch, clone the three Open Terms
 Archive repositories the way `watch.yml` does and run `OTA_DIR=<folder holding the clones> node scripts/watch/build.ts`.
 
+## Contributing
+
+[CONTRIBUTING.md](CONTRIBUTING.md) covers setting up, the rules every change follows, and the steps for common
+changes such as adding a key format or correcting a quote on the policy watch. Issues start from one of the
+[issue forms](https://github.com/faxeum/faxeum/issues/new/choose), and everyone taking part follows the
+[Code of Conduct](CODE_OF_CONDUCT.md). Security problems are reported privately, as [SECURITY.md](SECURITY.md)
+explains.
+
 ## Licensing
 
 MIT, see [LICENSE](LICENSE). Faxeum is independent of the companies whose apps it names and quotes.
@@ -180,3 +207,6 @@ MIT, see [LICENSE](LICENSE). Faxeum is independent of the companies whose apps i
   Name requires.
 - Key finder patterns: some are adapted from [gitleaks](https://github.com/gitleaks/gitleaks) (MIT, Copyright (c)
   2019 Zachary Rice), as [`src/data/rules.json`](src/data/rules.json) records.
+
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists everything the site ships from others, with its licence
+and copyright line where there is one.

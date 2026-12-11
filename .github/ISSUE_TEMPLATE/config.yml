@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/faxeum/faxeum/security/advisories/new
+    about: A way for pasted text to leave the page, or a key shown unmasked. The report stays private.
+  - name: See what is live, next and planned
+    url: https://faxeum.com/board/
+    about: Check the board before you ask for a feature. It also lists what Faxeum will not do.
+  - name: Ask a question
+    url: https://x.com/faxeum
+    about: Questions go to @faxeum on X.

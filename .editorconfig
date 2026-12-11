@@ -1,0 +1,19 @@
+root = true
+
+# The same settings as biome.json, for editors that don't run Biome.
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+max_line_length = 110
+
+# Tables and long links can't wrap.
+[*.md]
+max_line_length = off
+
+# Licence texts stay exactly as their authors published them.
+[public/fonts/*.txt]
+trim_trailing_whitespace = false

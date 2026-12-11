@@ -1,0 +1,93 @@
+name: Bug report
+description: Something on faxeum.com doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        If what you found lets pasted text, a finding or a fact leave the page, don't file it here.
+        [Report it privately](https://github.com/faxeum/faxeum/security/advisories/new) instead.
+
+  - type: dropdown
+    id: page
+    attributes:
+      label: Page
+      options:
+        - Home (faxeum.com)
+        - The audit (/audit/)
+        - The key finder (/keys/)
+        - The policy watch (/watch/)
+        - The board (/board/)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: A screenshot helps. Check it for keys and personal details first.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: >-
+        Use made-up text where you can: Sam's file on the audit page, or a key you invent in the same shape
+        as a real one.
+      placeholder: |
+        1. Open /audit/
+        2. Press "Try Sam's file"
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      description: The browser's About page shows the version.
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: Include its version.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: meter
+    attributes:
+      label: Did the meter show any requests?
+      description: >-
+        Click the pill at the top of the page, the one that says "bytes sent". Extensions can add requests of
+        their own, so a private window with extensions off gives the cleanest reading. If it counted anything,
+        copy the lines it lists into "What happened". If it counted requests with extensions off, report it
+        privately instead.
+      options:
+        - No, it showed 0 requests, 0 bytes sent and 0 blocked
+        - Yes, it counted requests or bytes sent
+        - It counted blocked attempts only
+        - I didn't check
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: nothing-private
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed keys, seed phrases and personal details from everything I pasted here
+          required: true

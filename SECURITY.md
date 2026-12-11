@@ -2,13 +2,13 @@
 
 Faxeum runs entirely in your browser. Nothing you paste is sent anywhere, and the page is built to keep it that
 way: its Content Security Policy blocks every fetch, upload, beacon and socket and every outside script, image and
-font, and a meter on the page counts any attempt, WebRTC included, from the moment you start.
+font, and a meter on the page counts any attempt, WebRTC included, from the moment the page has loaded.
 
 ## Reporting a vulnerability
 
 Report it privately on GitHub: open this repository's **Security** tab and choose **Report a vulnerability**.
-Please keep the details out of public issues: if that button is missing, open an issue that only asks for a
-private contact.
+Please keep the details out of public issues. If that button is missing, send a direct message to
+[@faxeum on X](https://x.com/faxeum) asking for a private contact.
 
 We most want to hear about:
 

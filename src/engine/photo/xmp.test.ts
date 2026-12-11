@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { budget } from '../budget';
 import { xmpPacket } from './build';
 import { readXmp, xmpDegrees } from './xmp';
 
@@ -49,7 +50,7 @@ describe('readXmp', () => {
     const { props } = readXmp(
       `<photoshop:DocumentAncestors><rdf:Bag>${list}</rdf:Bag></photoshop:DocumentAncestors>`,
     );
-    expect(performance.now() - started).toBeLessThan(1000);
+    expect(performance.now() - started).toBeLessThan(budget(1_000));
     expect(props.get('photoshop:DocumentAncestors')).toHaveLength(100);
   });
 
