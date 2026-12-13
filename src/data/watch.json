@@ -5,7 +5,7 @@
     "openTermsArchive": "https://opentermsarchive.org",
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
-  "checkedAt": "2026-12-11T23:35:54Z",
+  "checkedAt": "2026-12-12T23:35:50Z",
   "questions": [
     {
       "id": "training",
@@ -823,8 +823,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/europe-privacy-policy-addendum",
           "vendorLink": "https://x.ai/legal/europe-privacy-policy-addendum#:~:text=To%20train%20and%20improve%20our,year%20olds%20and%20Feedback%20Data",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
@@ -849,8 +849,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/privacy-policy/",
           "vendorLink": "https://x.ai/legal/privacy-policy/#:~:text=We%20retain%20your%20personal%20information,business%20need%20to%20do%20so.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
@@ -862,8 +862,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/privacy-policy/",
           "vendorLink": "https://x.ai/legal/privacy-policy/#:~:text=Further%2C%20if%20you%20choose%20to,legal%2C%20compliance%2C%20or%20safety%20purposes.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
@@ -888,8 +888,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/europe-privacy-policy-addendum",
           "vendorLink": "https://x.ai/legal/europe-privacy-policy-addendum#:~:text=This%20is%20necessary%20to%20perform,the%20interaction%20with%20the%20Service)",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
@@ -901,8 +901,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/privacy-policy/",
           "vendorLink": "https://x.ai/legal/privacy-policy/#:~:text=This%20data%20obtained%20from%20these,relevant%20content%20and%20targeted%20advertising%3B",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
@@ -914,8 +914,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/europe-privacy-policy-addendum",
           "vendorLink": "https://x.ai/legal/europe-privacy-policy-addendum#:~:text=We%20share%20parts%20of%20Input,search%20results%20in%20the%20Service.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
@@ -927,8 +927,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/europe-privacy-policy-addendum",
           "vendorLink": "https://x.ai/legal/europe-privacy-policy-addendum#:~:text=You%20can%20object%20to%20processing,a%20readable%20and%20standardized%20format).",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
@@ -953,8 +953,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://x.ai/legal/europe-privacy-policy-addendum",
           "vendorLink": "https://x.ai/legal/europe-privacy-policy-addendum#:~:text=We%20process%20all%20of%20your,maintain%20our%20primary%20data%20centers.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f246da49385a8ae5235072ab86f0ff6d3bf2fd3a/Grok/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-11-30T23:32:20Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce0a05a4eea4051785c9b491c5398c74612c9082/Grok/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-12T11:32:17Z",
           "state": "live",
           "since": null
         },
