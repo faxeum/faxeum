@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-09-13T11:33:04Z",
-    "to": "2026-12-12T11:33:04Z"
+    "from": "2026-09-15T23:34:06Z",
+    "to": "2026-12-14T23:34:06Z"
   },
   "documents": [
     {
@@ -15,6 +15,44 @@
       "document": "Acceptable Use Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Acceptable%20Use%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-14T23:30:30Z",
+          "commit": "3d7e252cf8165ade96e3b9fb42e71f769f610419",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/3d7e252cf8165ade96e3b9fb42e71f769f610419",
+          "paragraphs": [
+            [
+              {
+                "op": "removed",
+                "text": "1. Misleading Activities"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "2. Illegal Activities"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "3. Harmful Activities"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "4. High Stakes Domains"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "5. Circumventing Restrictions and Safeguards"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-06T11:30:22Z",
           "commit": "941585812f984f06892a4fbe5cc9647da39175c1",
@@ -829,13 +867,102 @@
       "app": "chatgpt",
       "document": "Privacy Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Privacy%20Policy.md",
-      "changes": []
+      "changes": [
+        {
+          "otaFetchedAt": "2026-12-14T23:30:10Z",
+          "commit": "13b7c2f786f2296805517707f66ded7ff86baca2",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/13b7c2f786f2296805517707f66ded7ff86baca2",
+          "paragraphs": [
+            [
+              {
+                "op": "removed",
+                "text": "1. Personal Data we collect"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "2. How we use Personal Data"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "3. Disclosure of Personal Data"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "4. Retention"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "5. Data controls"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "6. Your rights"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "7. Children"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "8. Security"
+              }
+            ]
+          ],
+          "moreParagraphs": 9
+        }
+      ]
     },
     {
       "app": "chatgpt",
       "document": "Terms of Service",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Terms%20of%20Service.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-14T23:30:01Z",
+          "commit": "d899d775deea833bf2a91ce66ab6a60e955166ec",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/d899d775deea833bf2a91ce66ab6a60e955166ec",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Updated: "
+              },
+              {
+                "op": "removed",
+                "text": "13 November"
+              },
+              {
+                "op": "added",
+                "text": "14 December"
+              },
+              {
+                "op": "same",
+                "text": " 2026"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "(d) Communications with others. Dots may communicate with others on your behalf, including by email. In connection with these communications, we may process information about or received from others. You must obtain any permissions and consents required by applicable law in connection with your use of these features."
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-11-23T23:30:01Z",
           "commit": "dde1a663ec500408705171afc106311ae1ee6155",
@@ -3186,6 +3313,100 @@
       "document": "Privacy Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Gemini/Privacy%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-14T23:32:06Z",
+          "commit": "adff6ec98c1945397aa93f05d84eecc4fb1f5c64",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/adff6ec98c1945397aa93f05d84eecc4fb1f5c64",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Last updated: December "
+              },
+              {
+                "op": "removed",
+                "text": "2,"
+              },
+              {
+                "op": "added",
+                "text": "14,"
+              },
+              {
+                "op": "same",
+                "text": " 2026"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "What happens to my data when I use proactive help in Gemini?"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "Last updated: December "
+              },
+              {
+                "op": "removed",
+                "text": "2,"
+              },
+              {
+                "op": "added",
+                "text": "14,"
+              },
+              {
+                "op": "same",
+                "text": " 2026"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "What happens to my data when I use proactive help in Gemini?"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Gemini can offer proactive help—such as morning briefings, timely check-ins, and suggestions—based on your history and Connected Apps data. Proactive help requires your Gemini History setting and Tasks to be on."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Here are more details:"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Background proactive check-ins: When proactive help is on, Gemini periodically checks for helpful updates in the background using info from your chats and tasks, what Gemini remembers about you (depending on your settings), and your connected apps (such as Gmail, Calendar, Drive, and other apps you connect)."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "History and AI training: Proactive updates you receive in Gemini are saved in Gemini History and used per the Gemini Apps Privacy Notice."
+              }
+            ]
+          ],
+          "moreParagraphs": 4
+        },
+        {
+          "otaFetchedAt": "2026-12-14T11:32:04Z",
+          "commit": "03abc88304043d80ef30ec6d684e9973b9ba6ab9",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/03abc88304043d80ef30ec6d684e9973b9ba6ab9",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "keyboard_arrow_up"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-10T23:32:16Z",
           "commit": "732cbdcfdf315fefaa65a98c1a70ef3464ddca18",
@@ -6158,6 +6379,20 @@
       "document": "Terms of Service",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Gemini/Terms%20of%20Service.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-14T11:32:02Z",
+          "commit": "65dc63f6c316e73df8bffe362578a145dd43a0f5",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/65dc63f6c316e73df8bffe362578a145dd43a0f5",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "keyboard_arrow_up"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-08T23:32:00Z",
           "commit": "6e676efd3ec2357a4650f56f39deaa42579d3ccd",
@@ -10506,6 +10741,23 @@
       "document": "Terms of Service",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Perplexity/Terms%20of%20Service.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-14T23:34:06Z",
+          "commit": "30f7f4e7af39f9f3f20ad391f918051a7e046c11",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/30f7f4e7af39f9f3f20ad391f918051a7e046c11",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "7.2 Account Information Services in the United Kingdom. If you are located in the United Kingdom and choose to connect a bank, credit card, loan, investment or other payment account to the Services through Plaid, the following applies. Perplexity AI, Inc. is an agent of Plaid Financial Ltd., an authorised payment institution regulated by the Financial Conduct Authority under the "
+              },
+              {
+                "op": "cut"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-11-24T11:34:09Z",
           "commit": "132fbf6b0f992d58fe2799488878f8121f615453",
