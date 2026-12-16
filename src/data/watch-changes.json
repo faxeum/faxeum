@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-09-15T23:34:06Z",
-    "to": "2026-12-14T23:34:06Z"
+    "from": "2026-09-16T23:34:22Z",
+    "to": "2026-12-15T23:34:22Z"
   },
   "documents": [
     {
@@ -15,6 +15,44 @@
       "document": "Acceptable Use Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Acceptable%20Use%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-15T23:30:29Z",
+          "commit": "7547ee065b36296368ea7f63b093c333dedc05a5",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/7547ee065b36296368ea7f63b093c333dedc05a5",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "1. Misleading Activities"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "2. Illegal Activities"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "3. Harmful Activities"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "4. High Stakes Domains"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "5. Circumventing Restrictions and Safeguards"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-14T23:30:30Z",
           "commit": "3d7e252cf8165ade96e3b9fb42e71f769f610419",
@@ -618,7 +656,40 @@
       "app": "chatgpt",
       "document": "Commercial Terms",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Commercial%20Terms.md",
-      "changes": []
+      "changes": [
+        {
+          "otaFetchedAt": "2026-12-15T23:31:03Z",
+          "commit": "76b3e3297c73d6c0887c479e8163d0ea21d66e42",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/76b3e3297c73d6c0887c479e8163d0ea21d66e42",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Download "
+              },
+              {
+                "op": "removed",
+                "text": "PDFView previous business terms"
+              },
+              {
+                "op": "added",
+                "text": "PDF"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "Effective: January 1, 2026 "
+              },
+              {
+                "op": "added",
+                "text": "(Previous version)"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        }
+      ]
     },
     {
       "app": "chatgpt",
@@ -868,6 +939,62 @@
       "document": "Privacy Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Privacy%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "commit": "f0c8cd0568866a2749a88cb70e7e27724d170c4a",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/f0c8cd0568866a2749a88cb70e7e27724d170c4a",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "1. Personal Data we collect"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "2. How we use Personal Data"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "3. Disclosure of Personal Data"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "4. Retention"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "5. Data controls"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "6. Your rights"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "7. Children"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "8. Security"
+              }
+            ]
+          ],
+          "moreParagraphs": 9
+        },
         {
           "otaFetchedAt": "2026-12-14T23:30:10Z",
           "commit": "13b7c2f786f2296805517707f66ded7ff86baca2",
@@ -9266,6 +9393,34 @@
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Grok/Trackers%20Policy.md",
       "changes": [
         {
+          "otaFetchedAt": "2026-12-15T23:33:10Z",
+          "commit": "eaec89d741cc679690ee9cc1bed922c9d6269b43",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/eaec89d741cc679690ee9cc1bed922c9d6269b43",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "xAI __Host-grok_signin_challenge Security – keeps a sign-in verification step in progress while you enter a code we emailed you 70 min grok.com Essential"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
+        {
+          "otaFetchedAt": "2026-12-15T11:33:06Z",
+          "commit": "e349a4b144a91122827ec2fe086ed309cbf0603f",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/e349a4b144a91122827ec2fe086ed309cbf0603f",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "xAI oauth2_prompt_login_session Login 10 min accounts.x.ai, accounts.spacexsi.com Essential"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
+        {
           "otaFetchedAt": "2026-12-12T11:33:04Z",
           "commit": "e4444438619c0100602005659b5fb404fde0cb43",
           "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/e4444438619c0100602005659b5fb404fde0cb43",
@@ -9901,38 +10056,6 @@
               {
                 "op": "same",
                 "text": " console.x.ai Essential"
-              }
-            ]
-          ],
-          "moreParagraphs": 0
-        },
-        {
-          "otaFetchedAt": "2026-09-16T22:32:23Z",
-          "commit": "fe14b78528b46392020f33bdb09a0cc2183df1eb",
-          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/fe14b78528b46392020f33bdb09a0cc2183df1eb",
-          "paragraphs": [
-            [
-              {
-                "op": "same",
-                "text": "Effective: September "
-              },
-              {
-                "op": "removed",
-                "text": "3,"
-              },
-              {
-                "op": "added",
-                "text": "16,"
-              },
-              {
-                "op": "same",
-                "text": " 2026 (previous version)"
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "xAI oauth_fresh_login Login 2 min accounts.x.ai Essential"
               }
             ]
           ],
