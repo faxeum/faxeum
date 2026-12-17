@@ -5,7 +5,7 @@
     "openTermsArchive": "https://opentermsarchive.org",
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
-  "checkedAt": "2026-12-15T23:35:57Z",
+  "checkedAt": "2026-12-16T23:35:52Z",
   "questions": [
     {
       "id": "training",
@@ -69,8 +69,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/",
           "vendorLink": "https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/#:~:text=ChatGPT%2C%20for%20instance%2C%20improves%20by,it%2C%20unless%20you%20opt%20out.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -82,8 +82,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/",
           "vendorLink": "https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/#:~:text=To%20turn%20off%20training%20for,used%20to%20train%20our%20models.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -95,8 +95,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=Information%20we%20retain%20until%20you,Memories%2C%20or%20delete%20your%20account.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -108,21 +108,23 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=Once%20you%20choose%20to%20delete,Content%20to%20improve%20our%20models.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
         {
           "question": "human_review",
           "label": "Human review is used to find content that breaks its terms",
-          "status": "ok",
+          "status": "changed",
           "quote": "We use automated systems and human review to identify and address content that violates our Terms, including our Usage Policies.",
           "document": "Terms of Service",
           "vendorUrl": "https://openai.com/policies/eu-terms-of-use/",
           "vendorLink": "https://openai.com/policies/eu-terms-of-use/#:~:text=We%20use%20automated%20systems%20and,Terms%2C%20including%20our%20Usage%20Policies.",
           "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/d899d775deea833bf2a91ce66ab6a60e955166ec/ChatGPT/Terms%20of%20Service.md",
           "otaFetchedAt": "2026-12-14T23:30:01Z",
+          "changedAt": "2026-12-16T23:30:01Z",
+          "changeUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/fbeef6e0b47fc227e5c6b17e8188683eff671d22",
           "state": "live",
           "since": null
         },
@@ -134,8 +136,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=You%20can%20decide%20whether%20we,Content%20more%20personalized%20and%20relevant.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -147,8 +149,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=Where%20ads%20personalisation%20is%20available,ads%20you%20see%20more%20relevant.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -160,8 +162,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=To%20assist%20us%20in%20meeting,providers%2C%20and%20information%20technology%20providers.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -173,8 +175,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=You%20can%20export%20your%20ChatGPT,in%20your%20account%E2%80%99s%20data%20controls.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -186,8 +188,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=You%20can%20delete%20or%20archive,or%20delete%20your%20account%20entirely.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -199,8 +201,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://openai.com/policies/eu-privacy-policy/",
           "vendorLink": "https://openai.com/policies/eu-privacy-policy/#:~:text=OpenAI%20processes%20your%20Personal%20Data,and%20service%20providers%20are%20located.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/f0c8cd0568866a2749a88cb70e7e27724d170c4a/ChatGPT/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:30:10Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/ce60591ca12282414703804e0eda34afe62fb508/ChatGPT/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-16T23:30:09Z",
           "state": "live",
           "since": null
         },
@@ -212,8 +214,8 @@
           "document": "Terms of Service",
           "vendorUrl": "https://openai.com/policies/eu-terms-of-use/",
           "vendorLink": "https://openai.com/policies/eu-terms-of-use/#:~:text=You%20must%20be%20at%20least,read%20these%20Terms%20with%20you.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/d899d775deea833bf2a91ce66ab6a60e955166ec/ChatGPT/Terms%20of%20Service.md",
-          "otaFetchedAt": "2026-12-14T23:30:01Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/fbeef6e0b47fc227e5c6b17e8188683eff671d22/ChatGPT/Terms%20of%20Service.md",
+          "otaFetchedAt": "2026-12-16T23:30:01Z",
           "state": "live",
           "since": null
         }
