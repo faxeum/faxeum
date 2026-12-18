@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-09-17T23:34:54Z",
-    "to": "2026-12-16T23:34:54Z"
+    "from": "2026-09-18T23:32:05Z",
+    "to": "2026-12-17T23:32:05Z"
   },
   "documents": [
     {
@@ -15,6 +15,80 @@
       "document": "Acceptable Use Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Acceptable%20Use%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-17T23:30:29Z",
+          "commit": "2c900d5c19f06450fc837bb86c3fd31492b1419b",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/2c900d5c19f06450fc837bb86c3fd31492b1419b",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Effective: "
+              },
+              {
+                "op": "removed",
+                "text": "20 November"
+              },
+              {
+                "op": "added",
+                "text": "17 December"
+              },
+              {
+                "op": "same",
+                "text": " 2026"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "Effective: "
+              },
+              {
+                "op": "removed",
+                "text": "November 20,"
+              },
+              {
+                "op": "added",
+                "text": "December 17,"
+              },
+              {
+                "op": "same",
+                "text": " 2026 | Previous Version"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "developing or improving attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised. This restriction does not apply to explaining published work, using cryptography, designing new cryptographic schemes, or conducting mathematical research unrelated to such attacks."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Monthly Update"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "When using OpenAI’s services, you must follow our Usage Policies. We update these rules occasionally both to ensure they are not overly restrictive and to strengthen protections for our users. Here’s what changed."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Added a prohibition on using OpenAI’s services to develop or improve attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "2026-12-17: We’ve updated our Usage Policies to prohibit using our services to develop or improve attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such attacks, even if no system has been compromised. This change is effective December 17, 2026."
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-16T23:30:27Z",
           "commit": "6a738378e1c3489aeab0f49ab130c07ddc3bdcd8",
@@ -3754,6 +3828,65 @@
       "document": "Privacy Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Gemini/Privacy%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "commit": "0973c021ba07925aac5ea85df49722db17821997",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/0973c021ba07925aac5ea85df49722db17821997",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "What happens to my data when I use the new Google Messages connected app?"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "What happens to my data when I use the new Google Messages connected app?"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "If you’re an eligible user and choose to connect Google Messages in Android beta on your Android phone (off by default):"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Your eligible sent and received messages on your Android phone are encrypted on your device and synced to Google’s Private AI Compute."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Gemini can receive data based on your messages from Private AI Compute to help respond to you. Data shared may relate to topics you find sensitive. Unused data remains private to you."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "When you connect Google Messages in Android beta with Gemini"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Private AI Compute & what is shared with Gemini: Private AI Compute stores your synced messages in encrypted cloud storage within protected, hardware-isolated environments, using encryption keys stored on your device. Safeguards within Private AI Compute are designed to determine and share only the information Gemini needs to help you (such as relevant summaries, or actual messages when you explicitly "
+              },
+              {
+                "op": "cut"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "End-to-end encryption: Connecting Google Messages in Android beta doesn’t change how end-to-end encryption works for eligible messages as they travel between your phone and the phone you message. Learn more about how end-to-end encryption in Google Messages provides more security."
+              }
+            ]
+          ],
+          "moreParagraphs": 8
+        },
         {
           "otaFetchedAt": "2026-12-14T23:32:06Z",
           "commit": "adff6ec98c1945397aa93f05d84eecc4fb1f5c64",
@@ -11447,6 +11580,93 @@
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Qwen%20Chat/Privacy%20Policy.md",
       "changes": [
         {
+          "otaFetchedAt": "2026-12-17T11:35:16Z",
+          "commit": "88eb82a54a56b6073b85e837030941f2b26f315e",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/88eb82a54a56b6073b85e837030941f2b26f315e",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Effective Date: "
+              },
+              {
+                "op": "removed",
+                "text": "September 07,"
+              },
+              {
+                "op": "added",
+                "text": "December 17,"
+              },
+              {
+                "op": "same",
+                "text": " 2026"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "XIII. Supplementary "
+              },
+              {
+                "op": "added",
+                "text": "Privacy Notice and Resources"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "If you connect Google services to Qwen, additional data processing terms and restrictions apply to our access to and use of data obtained through Google APIs. For more information, please refer to our Google Connector Data Usage Notice."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "XIV. Supplementary"
+              },
+              {
+                "op": "same",
+                "text": " Terms for Specific Regions"
+              }
+            ],
+            [
+              {
+                "op": "removed",
+                "text": "the "
+              },
+              {
+                "op": "same",
+                "text": "Philippines"
+              }
+            ],
+            [
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "located in the Philippines, the following provisions apply to you under the"
+              },
+              {
+                "op": "removed",
+                "text": " Philippine"
+              },
+              {
+                "op": "same",
+                "text": " Data Privacy Act "
+              },
+              {
+                "op": "added",
+                "text": "of 2012 (Republic Act No. 10173)."
+              },
+              {
+                "op": "same",
+                "text": " and other relevant laws and regulations."
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
+        {
           "otaFetchedAt": "2026-09-30T10:34:49Z",
           "commit": "93d6a204398d8f71d94f25ce5ff06a9dd645c56e",
           "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/93d6a204398d8f71d94f25ce5ff06a9dd645c56e",
@@ -11770,409 +11990,6 @@
             ]
           ],
           "moreParagraphs": 8
-        },
-        {
-          "otaFetchedAt": "2026-09-18T10:34:28Z",
-          "commit": "a947f90ca113aacb27961167330ea16af1e07fc3",
-          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/a947f90ca113aacb27961167330ea16af1e07fc3",
-          "paragraphs": [
-            [
-              {
-                "op": "removed",
-                "text": "Last updated: May 19,"
-              },
-              {
-                "op": "added",
-                "text": "Effective Date: September 07,"
-              },
-              {
-                "op": "same",
-                "text": " 2026"
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "Thank you for using our services! Before using our services, please read this Privacy Policy carefully to learn how we collect, use, disclose, and protect"
-              },
-              {
-                "op": "added",
-                "text": "Qwen places great importance on protecting"
-              },
-              {
-                "op": "same",
-                "text": " your personal data. This Privacy Policy "
-              },
-              {
-                "op": "removed",
-                "text": "will also provide you with more information about the bases upon which"
-              },
-              {
-                "op": "added",
-                "text": "(the “Policy”) explains how"
-              },
-              {
-                "op": "same",
-                "text": " we"
-              },
-              {
-                "op": "removed",
-                "text": " may lawfully"
-              },
-              {
-                "op": "same",
-                "text": " collect, use, "
-              },
-              {
-                "op": "removed",
-                "text": "and/or"
-              },
-              {
-                "op": "added",
-                "text": "and"
-              },
-              {
-                "op": "same",
-                "text": " disclose your personal "
-              },
-              {
-                "op": "removed",
-                "text": "data, where permitted by applicable law."
-              },
-              {
-                "op": "added",
-                "text": "data when you use Qwen and related services (the “Services”)."
-              },
-              {
-                "op": "same",
-                "text": " This"
-              },
-              {
-                "op": "removed",
-                "text": " Privacy"
-              },
-              {
-                "op": "same",
-                "text": " Policy "
-              },
-              {
-                "op": "removed",
-                "text": "(“Privacy Policy”) applies"
-              },
-              {
-                "op": "added",
-                "text": "does not apply"
-              },
-              {
-                "op": "same",
-                "text": " to "
-              },
-              {
-                "op": "removed",
-                "text": "your"
-              },
-              {
-                "op": "added",
-                "text": "third-party services that you"
-              },
-              {
-                "op": "same",
-                "text": " access "
-              },
-              {
-                "op": "removed",
-                "text": "and/or use of"
-              },
-              {
-                "op": "added",
-                "text": "while using"
-              },
-              {
-                "op": "same",
-                "text": " the Qwen "
-              },
-              {
-                "op": "removed",
-                "text": "Studio"
-              },
-              {
-                "op": "added",
-                "text": "Services; those"
-              },
-              {
-                "op": "same",
-                "text": " services "
-              },
-              {
-                "op": "removed",
-                "text": "and other"
-              },
-              {
-                "op": "added",
-                "text": "are subject to their own privacy policies. We assume no responsibility for any products or"
-              },
-              {
-                "op": "same",
-                "text": " services "
-              },
-              {
-                "op": "removed",
-                "text": "accessible via"
-              },
-              {
-                "op": "added",
-                "text": "independently provided by third parties, and we recommend that you review the relevant third party’s privacy policy to understand how it processes data."
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "This Policy applies to all Qwen Services accessed and used through the Qwen mobile application (the “App”), the"
-              },
-              {
-                "op": "same",
-                "text": " qwen.ai "
-              },
-              {
-                "op": "removed",
-                "text": "and/or such"
-              },
-              {
-                "op": "added",
-                "text": "website (the “Website”), the Qwen desktop client (the “PC Client”), and"
-              },
-              {
-                "op": "same",
-                "text": " other "
-              },
-              {
-                "op": "removed",
-                "text": "location as"
-              },
-              {
-                "op": "added",
-                "text": "platforms"
-              },
-              {
-                "op": "same",
-                "text": " we may designate from time to time"
-              },
-              {
-                "op": "removed",
-                "text": " (“Services”) provided by Alibaba Cloud (Singapore) Private Limited. By accessing and/or using any Services, or clicking \"Agree\"on the account registration screen, you agree and consent to Qwen and its related corporations"
-              },
-              {
-                "op": "same",
-                "text": " (collectively, the "
-              },
-              {
-                "op": "removed",
-                "text": "\"Companies\") as well as their respective representatives and agents (\"Representatives\") (the Companies"
-              },
-              {
-                "op": "added",
-                "text": "“Services”)."
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "Data controller: The Qwen service is operated"
-              },
-              {
-                "op": "same",
-                "text": " and "
-              },
-              {
-                "op": "removed",
-                "text": "Representatives collectively referred"
-              },
-              {
-                "op": "added",
-                "text": "provided by NTH POWER GLOBAL TECH SINGAPORE PTE. LTD., a company registered in Singapore (referred"
-              },
-              {
-                "op": "same",
-                "text": " to as "
-              },
-              {
-                "op": "removed",
-                "text": "“we”, “us”,“our” or “Qwen” hereinafter) collecting, using, disclosing, and/or sharing your"
-              },
-              {
-                "op": "added",
-                "text": "“we”). If you have questions about"
-              },
-              {
-                "op": "same",
-                "text": " personal data, "
-              },
-              {
-                "op": "added",
-                "text": "please contact us at privacy@qwen.com or through the “Help Center” in the App or Website."
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "Please read this Policy when installing or registering for Qwen to understand how we process"
-              },
-              {
-                "op": "same",
-                "text": " and "
-              },
-              {
-                "op": "removed",
-                "text": "disclosing"
-              },
-              {
-                "op": "added",
-                "text": "protect"
-              },
-              {
-                "op": "same",
-                "text": " your personal "
-              },
-              {
-                "op": "removed",
-                "text": "data to"
-              },
-              {
-                "op": "added",
-                "text": "data. By downloading, registering for, or using"
-              },
-              {
-                "op": "same",
-                "text": " our "
-              },
-              {
-                "op": "removed",
-                "text": "authorised service providers and relevant third parties in the manner and for any of the purposes set forth in this Privacy Policy."
-              },
-              {
-                "op": "added",
-                "text": "Services, you agree to these practices."
-              },
-              {
-                "op": "same",
-                "text": " If you do not "
-              },
-              {
-                "op": "removed",
-                "text": "agree with the terms of this Privacy Policy, you must"
-              },
-              {
-                "op": "added",
-                "text": "agree, please do"
-              },
-              {
-                "op": "same",
-                "text": " not"
-              },
-              {
-                "op": "removed",
-                "text": " access or"
-              },
-              {
-                "op": "same",
-                "text": " use "
-              },
-              {
-                "op": "removed",
-                "text": "any"
-              },
-              {
-                "op": "added",
-                "text": "the"
-              },
-              {
-                "op": "same",
-                "text": " Services. "
-              },
-              {
-                "op": "removed",
-                "text": "This Privacy"
-              },
-              {
-                "op": "added",
-                "text": "We may update this"
-              },
-              {
-                "op": "same",
-                "text": " Policy "
-              },
-              {
-                "op": "removed",
-                "text": "supplements but does not supersede nor replace any other consents you may have previously provided to us in respect of your personal data, and any consents you may have provided in connection with this Privacy Policy are cumulative"
-              },
-              {
-                "op": "added",
-                "text": "periodically,"
-              },
-              {
-                "op": "same",
-                "text": " and"
-              },
-              {
-                "op": "removed",
-                "text": " additional to any rights which we may have under applicable law to handle or process your personal data."
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "Unless otherwise specified, the Privacy Policy does not apply to any products and/or services provided by any third party independently through our Services, such as the products or websites displayed as"
-              },
-              {
-                "op": "same",
-                "text": " your "
-              },
-              {
-                "op": "removed",
-                "text": "search results or other websites linked via our Services. We are not responsible for the privacy practices of third parties. If you access or use any third party products or services, you should check the applicable third party privacy policy to determine how they will handle any personal data you provide to them or which they collect from you. We "
-              },
-              {
-                "op": "cut"
-              },
-              {
-                "op": "added",
-                "text": "continued"
-              },
-              {
-                "op": "same",
-                "text": " use "
-              },
-              {
-                "op": "removed",
-                "text": "or disclosure"
-              },
-              {
-                "op": "added",
-                "text": "after an update indicates your acceptance"
-              },
-              {
-                "op": "same",
-                "text": " of"
-              },
-              {
-                "op": "removed",
-                "text": " any personal data."
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "This Privacy Policy will help you understand the following:"
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "I. How Do We Collect and Process Your Personal Data"
-              }
-            ]
-          ],
-          "moreParagraphs": 255
         }
       ]
     },
@@ -12355,302 +12172,6 @@
             ]
           ],
           "moreParagraphs": 16
-        },
-        {
-          "otaFetchedAt": "2026-09-18T10:34:25Z",
-          "commit": "ed577ad85b1e342805e5b0f7a0769020795b926d",
-          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/ed577ad85b1e342805e5b0f7a0769020795b926d",
-          "paragraphs": [
-            [
-              {
-                "op": "removed",
-                "text": "Terms of "
-              },
-              {
-                "op": "same",
-                "text": "Service "
-              },
-              {
-                "op": "removed",
-                "text": "Last updated: May 19,"
-              },
-              {
-                "op": "added",
-                "text": "Agreement"
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "Effective Date: September 10,"
-              },
-              {
-                "op": "same",
-                "text": " 2026"
-              }
-            ],
-            [
-              {
-                "op": "same",
-                "text": "Thank you for using our "
-              },
-              {
-                "op": "removed",
-                "text": "services! Before you access our services, please"
-              },
-              {
-                "op": "added",
-                "text": "Services! Please"
-              },
-              {
-                "op": "same",
-                "text": " read "
-              },
-              {
-                "op": "removed",
-                "text": "these terms of service."
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "These Terms of"
-              },
-              {
-                "op": "added",
-                "text": "this Service Agreement (the “Agreement”) before accessing our Services."
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "This"
-              },
-              {
-                "op": "same",
-                "text": " Service "
-              },
-              {
-                "op": "removed",
-                "text": "govern"
-              },
-              {
-                "op": "added",
-                "text": "Agreement (“Agreement”) applies to"
-              },
-              {
-                "op": "same",
-                "text": " your"
-              },
-              {
-                "op": "removed",
-                "text": " access and"
-              },
-              {
-                "op": "same",
-                "text": " use of Qwen"
-              },
-              {
-                "op": "removed",
-                "text": " Studio"
-              },
-              {
-                "op": "same",
-                "text": " and other "
-              },
-              {
-                "op": "removed",
-                "text": "services accessible via qwen.ai (collectively “Services”), made available"
-              },
-              {
-                "op": "added",
-                "text": "Services provided"
-              },
-              {
-                "op": "same",
-                "text": " by "
-              },
-              {
-                "op": "removed",
-                "text": "Alibaba Cloud (Singapore) Private Limited (“Qwen”, “we”, “our”). These Terms explain what rights you have with respect"
-              },
-              {
-                "op": "added",
-                "text": "Qwen for individual users, including related applications and websites (collectively referred"
-              },
-              {
-                "op": "same",
-                "text": " to "
-              },
-              {
-                "op": "removed",
-                "text": "your inputs"
-              },
-              {
-                "op": "added",
-                "text": "as the “Service”)."
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "This Agreement constitutes a legally binding agreement between you"
-              },
-              {
-                "op": "same",
-                "text": " and "
-              },
-              {
-                "op": "removed",
-                "text": "generated content, your use of"
-              },
-              {
-                "op": "added",
-                "text": "Nth Power Global Tech Singapore Pte. Ltd. (a company incorporated under"
-              },
-              {
-                "op": "same",
-                "text": " the "
-              },
-              {
-                "op": "removed",
-                "text": "Services,"
-              },
-              {
-                "op": "added",
-                "text": "laws of Singapore, hereinafter referred to as “Qwen”, “we/us”, or “the Company”)"
-              },
-              {
-                "op": "same",
-                "text": " and "
-              },
-              {
-                "op": "removed",
-                "text": "other"
-              },
-              {
-                "op": "added",
-                "text": "includes"
-              },
-              {
-                "op": "same",
-                "text": " important "
-              },
-              {
-                "op": "removed",
-                "text": "topics."
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "Please carefully read these Terms, along with our Privacy Policy,"
-              },
-              {
-                "op": "added",
-                "text": "provisions regarding applicable law"
-              },
-              {
-                "op": "same",
-                "text": " and "
-              },
-              {
-                "op": "removed",
-                "text": "all other documents referenced in these Terms (collectively, the \"Terms\"). By using or accessing"
-              },
-              {
-                "op": "added",
-                "text": "dispute resolution. Your use of"
-              },
-              {
-                "op": "same",
-                "text": " our "
-              },
-              {
-                "op": "removed",
-                "text": "Services, you agree"
-              },
-              {
-                "op": "added",
-                "text": "Service constitutes your agreement"
-              },
-              {
-                "op": "same",
-                "text": " to be bound by "
-              },
-              {
-                "op": "removed",
-                "text": "these Terms, as may be updated from time to time."
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "We may at any time at our sole and absolute discretion, update these Terms, and/or any other terms we may have prescribed in connection with"
-              },
-              {
-                "op": "added",
-                "text": "this Agreement. By using"
-              },
-              {
-                "op": "same",
-                "text": " the "
-              },
-              {
-                "op": "removed",
-                "text": "Services. We may notify"
-              },
-              {
-                "op": "added",
-                "text": "Company’s Services,"
-              },
-              {
-                "op": "same",
-                "text": " you "
-              },
-              {
-                "op": "removed",
-                "text": "of changes to our Terms by updating the Terms on our website at [qwen.ai], via email to you, and/or through any other means"
-              },
-              {
-                "op": "added",
-                "text": "acknowledge"
-              },
-              {
-                "op": "same",
-                "text": " that"
-              },
-              {
-                "op": "removed",
-                "text": " we believe to be appropriate. If you do not accept any such changes, you must immediately instruct us in writing to terminate your account and you must immediately cease to access and/or use our Services. If you continue to maintain your account, or access and/or use Services, after such notification,"
-              },
-              {
-                "op": "same",
-                "text": " you"
-              },
-              {
-                "op": "removed",
-                "text": " shall be deemed to"
-              },
-              {
-                "op": "same",
-                "text": " have "
-              },
-              {
-                "op": "added",
-                "text": "read, understood, and"
-              },
-              {
-                "op": "same",
-                "text": " agreed to "
-              },
-              {
-                "op": "added",
-                "text": "be bound by this Agreement."
-              }
-            ]
-          ],
-          "moreParagraphs": 293
         }
       ]
     },
