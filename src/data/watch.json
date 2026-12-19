@@ -5,7 +5,7 @@
     "openTermsArchive": "https://opentermsarchive.org",
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
-  "checkedAt": "2026-12-17T23:35:51Z",
+  "checkedAt": "2026-12-18T23:35:54Z",
   "questions": [
     {
       "id": "training",
@@ -379,8 +379,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
           "vendorLink": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps:~:text=Depending%20on%20your%20settings%2C%20Google,models%20and%20personalize%20your%20experience.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -392,8 +392,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
           "vendorLink": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps:~:text=You%20can%20control%20whether%20Google,AI%20models%20in%20Gemini%20History.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -405,8 +405,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
           "vendorLink": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps:~:text=You%20can%20change%20your%20auto%2Ddelete,your%20Gemini%20Apps%20chats%20anytime.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -418,8 +418,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
           "vendorLink": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps:~:text=Chats%20reviewed%20by%20human%20reviewers,for%20up%20to%20three%20years.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -431,8 +431,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
           "vendorLink": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps:~:text=A%20subset%20of%20chats%20are,to%20help%20improve%20Google%20services.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -444,8 +444,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
           "vendorLink": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps:~:text=Depending%20on%20eligibility%20and%20your,repeat%20info%20in%20new%20chats.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -457,8 +457,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
           "vendorLink": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps:~:text=By%20default%2C%20your%20Gemini%20Apps,clearly%20communicate%20it%20to%20you.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -470,8 +470,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
           "vendorLink": "https://policies.google.com/privacy?hl=en-GB&gl=IE#:~:text=We%20do%20not%20share%20your,except%20in%20the%20following%20cases%3A",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -483,8 +483,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
           "vendorLink": "https://policies.google.com/privacy?hl=en-GB&gl=IE#:~:text=You%20can%20export%20a%20copy,a%20service%20outside%20of%20Google.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -496,8 +496,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
           "vendorLink": "https://policies.google.com/privacy?hl=en-GB&gl=IE#:~:text=You%20can%20edit%20or%20delete,through%20your%20Google%20Account%20settings.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },
@@ -509,8 +509,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
           "vendorLink": "https://policies.google.com/privacy?hl=en-GB&gl=IE#:~:text=We%20maintain%20servers%20around%20the,the%20country%20where%20you%20live.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/0973c021ba07925aac5ea85df49722db17821997/Gemini/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-17T23:32:05Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/faed125ea39d056a8ac86a6817dcf38183875505/Gemini/Privacy%20Policy.md",
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
           "state": "live",
           "since": null
         },

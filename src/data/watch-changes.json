@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-09-18T23:32:05Z",
-    "to": "2026-12-17T23:32:05Z"
+    "from": "2026-09-19T23:32:05Z",
+    "to": "2026-12-18T23:32:05Z"
   },
   "documents": [
     {
@@ -15,6 +15,237 @@
       "document": "Acceptable Use Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Acceptable%20Use%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-18T11:30:25Z",
+          "commit": "5e605d5c217d7dda5c4b17b0bd02caa5b45740ba",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/5e605d5c217d7dda5c4b17b0bd02caa5b45740ba",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Effective: "
+              },
+              {
+                "op": "added",
+                "text": "17"
+              },
+              {
+                "op": "same",
+                "text": " December"
+              },
+              {
+                "op": "removed",
+                "text": " 17,"
+              },
+              {
+                "op": "same",
+                "text": " 2026 | Previous "
+              },
+              {
+                "op": "removed",
+                "text": "Version"
+              },
+              {
+                "op": "added",
+                "text": "version"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "We aim for our tools to be used safely and responsibly, while "
+              },
+              {
+                "op": "removed",
+                "text": "maximizing"
+              },
+              {
+                "op": "added",
+                "text": "maximising"
+              },
+              {
+                "op": "same",
+                "text": " your control over how you use them. In building our Usage "
+              },
+              {
+                "op": "cut"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "We empower users to innovate with AI. We build AI products that "
+              },
+              {
+                "op": "removed",
+                "text": "maximize"
+              },
+              {
+                "op": "added",
+                "text": "maximise"
+              },
+              {
+                "op": "same",
+                "text": " helpfulness and freedom, while ensuring safety. Usage Policies are just one "
+              },
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "You can learn more about our safety approach and our commitment to "
+              },
+              {
+                "op": "removed",
+                "text": "customizability, transparency,"
+              },
+              {
+                "op": "added",
+                "text": "customisability, transparency"
+              },
+              {
+                "op": "same",
+                "text": " and intellectual freedom to explore, "
+              },
+              {
+                "op": "removed",
+                "text": "debate,"
+              },
+              {
+                "op": "added",
+                "text": "debate"
+              },
+              {
+                "op": "same",
+                "text": " and create with AI."
+              }
+            ],
+            [
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "priority. We assume the very best of our users. Our terms and "
+              },
+              {
+                "op": "removed",
+                "text": "policies—including"
+              },
+              {
+                "op": "added",
+                "text": "policies – including"
+              },
+              {
+                "op": "same",
+                "text": " these Usage "
+              },
+              {
+                "op": "removed",
+                "text": "Policies—set"
+              },
+              {
+                "op": "added",
+                "text": "Policies – set"
+              },
+              {
+                "op": "same",
+                "text": " a reasonable bar for acceptable use. Our rules are no substitute for legal requirements, professional "
+              },
+              {
+                "op": "removed",
+                "text": "duties,"
+              },
+              {
+                "op": "added",
+                "text": "duties"
+              },
+              {
+                "op": "same",
+                "text": " or ethical obligations that should influence how people use AI. We "
+              },
+              {
+                "op": "cut"
+              }
+            ],
+            [
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "We publish what our systems can and can’t do, share research and "
+              },
+              {
+                "op": "removed",
+                "text": "updates,"
+              },
+              {
+                "op": "added",
+                "text": "updates"
+              },
+              {
+                "op": "same",
+                "text": " and provide a simple way to report misuse."
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "threats, intimidation, "
+              },
+              {
+                "op": "removed",
+                "text": "harassment,"
+              },
+              {
+                "op": "added",
+                "text": "harassment"
+              },
+              {
+                "op": "same",
+                "text": " or defamation"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "suicide, "
+              },
+              {
+                "op": "removed",
+                "text": "self-harm,"
+              },
+              {
+                "op": "added",
+                "text": "self-harm"
+              },
+              {
+                "op": "same",
+                "text": " or disordered eating promotion or facilitation"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "weapons development, "
+              },
+              {
+                "op": "removed",
+                "text": "procurement,"
+              },
+              {
+                "op": "added",
+                "text": "procurement"
+              },
+              {
+                "op": "same",
+                "text": " or use, including conventional weapons or CBRNE"
+              }
+            ]
+          ],
+          "moreParagraphs": 50
+        },
         {
           "otaFetchedAt": "2026-12-17T23:30:29Z",
           "commit": "2c900d5c19f06450fc837bb86c3fd31492b1419b",
@@ -1938,6 +2169,32 @@
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Trackers%20Policy.md",
       "changes": [
         {
+          "otaFetchedAt": "2026-12-18T23:31:30Z",
+          "commit": "6baedf5f9b49b371901b065e7aac54d5ddfa324b",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/6baedf5f9b49b371901b065e7aac54d5ddfa324b",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Last updated: "
+              },
+              {
+                "op": "removed",
+                "text": "9"
+              },
+              {
+                "op": "added",
+                "text": "18"
+              },
+              {
+                "op": "same",
+                "text": " December 2026"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
+        {
           "otaFetchedAt": "2026-12-10T11:31:26Z",
           "commit": "d8c71b0c7c9086e0ccc803e2e6780956160f36a8",
           "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/d8c71b0c7c9086e0ccc803e2e6780956160f36a8",
@@ -3828,6 +4085,228 @@
       "document": "Privacy Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Gemini/Privacy%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-18T23:32:05Z",
+          "commit": "faed125ea39d056a8ac86a6817dcf38183875505",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/faed125ea39d056a8ac86a6817dcf38183875505",
+          "paragraphs": [
+            [
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "example, in Gems and Skills as well as Instructions for Gemini (“Saved "
+              },
+              {
+                "op": "removed",
+                "text": "Info”in"
+              },
+              {
+                "op": "added",
+                "text": "Info” in"
+              },
+              {
+                "op": "same",
+                "text": " some locales)"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "When you disconnect Google Messages in Android beta in Gemini,"
+              },
+              {
+                "op": "removed",
+                "text": " Gemini immediately stops"
+              },
+              {
+                "op": "same",
+                "text": " syncing "
+              },
+              {
+                "op": "added",
+                "text": "to Private AI Compute"
+              },
+              {
+                "op": "same",
+                "text": " and "
+              },
+              {
+                "op": "removed",
+                "text": "accessing your message history."
+              },
+              {
+                "op": "added",
+                "text": "sharing with Gemini stop."
+              },
+              {
+                "op": "same",
+                "text": " Disconnecting Google Messages in Android beta—or deleting or editing a message "
+              },
+              {
+                "op": "cut"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
+        {
+          "otaFetchedAt": "2026-12-18T11:31:56Z",
+          "commit": "7f8b181ff8a4c9625bdce9f7d3e2076c2a3209b7",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/7f8b181ff8a4c9625bdce9f7d3e2076c2a3209b7",
+          "paragraphs": [
+            [
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "stored on your device. Safeguards within Private AI Compute are designed to "
+              },
+              {
+                "op": "removed",
+                "text": "determine and share"
+              },
+              {
+                "op": "added",
+                "text": "ensure Gemini"
+              },
+              {
+                "op": "same",
+                "text": " only "
+              },
+              {
+                "op": "removed",
+                "text": "the"
+              },
+              {
+                "op": "added",
+                "text": "has access to relevant"
+              },
+              {
+                "op": "same",
+                "text": " information"
+              },
+              {
+                "op": "removed",
+                "text": " Gemini needs"
+              },
+              {
+                "op": "same",
+                "text": " to "
+              },
+              {
+                "op": "removed",
+                "text": "help you (such"
+              },
+              {
+                "op": "added",
+                "text": "assist you, such"
+              },
+              {
+                "op": "same",
+                "text": " as "
+              },
+              {
+                "op": "removed",
+                "text": "relevant summaries,"
+              },
+              {
+                "op": "added",
+                "text": "summarized texts"
+              },
+              {
+                "op": "same",
+                "text": " or "
+              },
+              {
+                "op": "removed",
+                "text": "actual"
+              },
+              {
+                "op": "added",
+                "text": "specific"
+              },
+              {
+                "op": "same",
+                "text": " messages when you explicitly ask for "
+              },
+              {
+                "op": "removed",
+                "text": "them). Data used by"
+              },
+              {
+                "op": "added",
+                "text": "them. The data shared with"
+              },
+              {
+                "op": "same",
+                "text": " Gemini is"
+              },
+              {
+                "op": "removed",
+                "text": " shared outside this encrypted space and becomes accessible by Google,"
+              },
+              {
+                "op": "same",
+                "text": " subject to the Google Privacy Policy and the Gemini Apps Privacy "
+              },
+              {
+                "op": "cut"
+              }
+            ],
+            [
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "Gemini History. You can also manage or delete information in your memory "
+              },
+              {
+                "op": "removed",
+                "text": "summary and"
+              },
+              {
+                "op": "added",
+                "text": "summary. You can also"
+              },
+              {
+                "op": "same",
+                "text": " control whether your chat content is used to train generative AI "
+              },
+              {
+                "op": "cut"
+              }
+            ],
+            [
+              {
+                "op": "cut"
+              },
+              {
+                "op": "same",
+                "text": "Android beta in Gemini, Gemini immediately stops syncing and accessing your message "
+              },
+              {
+                "op": "removed",
+                "text": "history, and your synced copy in Private AI Compute is queued for deletion."
+              },
+              {
+                "op": "added",
+                "text": "history."
+              },
+              {
+                "op": "same",
+                "text": " Disconnecting Google Messages in Android beta—or deleting or editing a message "
+              },
+              {
+                "op": "cut"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-17T23:32:05Z",
           "commit": "0973c021ba07925aac5ea85df49722db17821997",
