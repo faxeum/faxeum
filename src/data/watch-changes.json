@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-09-19T23:32:05Z",
-    "to": "2026-12-18T23:32:05Z"
+    "from": "2026-09-20T23:31:28Z",
+    "to": "2026-12-19T23:31:28Z"
   },
   "documents": [
     {
@@ -2168,6 +2168,68 @@
       "document": "Trackers Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Trackers%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-19T23:31:28Z",
+          "commit": "35099da9659c94caa2add2d8b75442169d6fe608",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/35099da9659c94caa2add2d8b75442169d6fe608",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "OpenAI oai-content-analytics-id 30 days Analytics developers.openai.com learn.chatgpt.com"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "Google IDE "
+              },
+              {
+                "op": "removed",
+                "text": "24"
+              },
+              {
+                "op": "added",
+                "text": "6"
+              },
+              {
+                "op": "same",
+                "text": " months Marketing measurement openai.com chatgpt.com ads.openai.com"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "Google "
+              },
+              {
+                "op": "removed",
+                "text": "_glc_dc"
+              },
+              {
+                "op": "added",
+                "text": "_gcl_dc 90 days Marketing measurement openai.com"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Google DSID 2 weeks Marketing measurement openai.com"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Google _gcl_ls"
+              },
+              {
+                "op": "same",
+                "text": " 90 days Marketing measurement openai.com"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-18T23:31:30Z",
           "commit": "6baedf5f9b49b371901b065e7aac54d5ddfa324b",
@@ -12658,80 +12720,7 @@
       "app": "qwen",
       "document": "Trackers Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Qwen%20Chat/Trackers%20Policy.md",
-      "changes": [
-        {
-          "otaFetchedAt": "2026-09-20T10:34:52Z",
-          "commit": "6b655e12b20c549db5bc276a47598d994bf07011",
-          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/6b655e12b20c549db5bc276a47598d994bf07011",
-          "paragraphs": [
-            [
-              {
-                "op": "same",
-                "text": "Last updated: "
-              },
-              {
-                "op": "removed",
-                "text": "April 9,"
-              },
-              {
-                "op": "added",
-                "text": "September 17,"
-              },
-              {
-                "op": "same",
-                "text": " 2026"
-              }
-            ],
-            [
-              {
-                "op": "removed",
-                "text": "1.2 Advertising"
-              },
-              {
-                "op": "added",
-                "text": "qwen_age_verification Qwen Service functionality 365 days .qwen.ai"
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "qwen-sidebar_visible Qwen Service functionality 365 days .qwen.ai"
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "1.2. Analytics Cookies"
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "These cookies are used to collect information about how visitors use our website, helping us understand and improve the performance of our services. The data collected includes the number of visitors, the pages visited, the sources of visits, and other aggregated usage statistics."
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "Cookie name Source Purpose Cookie type and duration Domain"
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "_ga_64K8VGJ460 Google Analytics 765 days .qwen.ai"
-              }
-            ],
-            [
-              {
-                "op": "added",
-                "text": "_ga Google Analytics 765 days .qwen.ai"
-              }
-            ]
-          ],
-          "moreParagraphs": 2
-        }
-      ]
+      "changes": []
     },
     {
       "app": "vibe",
