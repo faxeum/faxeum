@@ -5,7 +5,7 @@
     "openTermsArchive": "https://opentermsarchive.org",
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
-  "checkedAt": "2026-12-29T23:35:39Z",
+  "checkedAt": "2026-12-30T23:35:36Z",
   "questions": [
     {
       "id": "training",
@@ -1300,8 +1300,8 @@
           "document": "Terms of Service",
           "vendorUrl": "https://chat.qwen.ai/legal-agreement/terms-of-service",
           "vendorLink": "https://chat.qwen.ai/legal-agreement/terms-of-service#:~:text=You%20may%20opt%20out%20of,be%20used%20for%20model%20training.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/da97da359b7ca83cabc161b23c71a48b26f1b3ef/Qwen%20Chat/Terms%20of%20Service.md",
-          "otaFetchedAt": "2026-09-30T10:34:36Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/25f72c4cc87d9ea34cb17bf812cb6e1d13461fbd/Qwen%20Chat/Terms%20of%20Service.md",
+          "otaFetchedAt": "2026-12-30T11:34:49Z",
           "state": "live",
           "since": null
         },
@@ -1430,8 +1430,8 @@
           "document": "Terms of Service",
           "vendorUrl": "https://chat.qwen.ai/legal-agreement/terms-of-service",
           "vendorLink": "https://chat.qwen.ai/legal-agreement/terms-of-service#:~:text=You%20must%20be%20at%20least,your%20location%2C%20whichever%20is%20greater.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/da97da359b7ca83cabc161b23c71a48b26f1b3ef/Qwen%20Chat/Terms%20of%20Service.md",
-          "otaFetchedAt": "2026-09-30T10:34:36Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/25f72c4cc87d9ea34cb17bf812cb6e1d13461fbd/Qwen%20Chat/Terms%20of%20Service.md",
+          "otaFetchedAt": "2026-12-30T11:34:49Z",
           "state": "live",
           "since": null
         }

@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-09-30T23:30:14Z",
-    "to": "2026-12-29T23:30:14Z"
+    "from": "2026-10-01T23:30:15Z",
+    "to": "2026-12-30T23:30:15Z"
   },
   "documents": [
     {
@@ -15,6 +15,20 @@
       "document": "Acceptable Use Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Acceptable%20Use%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-30T23:30:15Z",
+          "commit": "d54733008f2d5c73b261e00857c1d66ffcd8928a",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/d54733008f2d5c73b261e00857c1d66ffcd8928a",
+          "paragraphs": [
+            [
+              {
+                "op": "added",
+                "text": "Updated: yesterday"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-18T11:30:25Z",
           "commit": "5e605d5c217d7dda5c4b17b0bd02caa5b45740ba",
@@ -7057,40 +7071,6 @@
             ]
           ],
           "moreParagraphs": 0
-        },
-        {
-          "otaFetchedAt": "2026-10-01T22:32:12Z",
-          "commit": "82c5b3af00f414ddace9824c7683744e90ad7ee6",
-          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/82c5b3af00f414ddace9824c7683744e90ad7ee6",
-          "paragraphs": [
-            [
-              {
-                "op": "cut"
-              },
-              {
-                "op": "same",
-                "text": "help you create albums, collages and other creations that you can share."
-              },
-              {
-                "op": "removed",
-                "text": " Learn more"
-              }
-            ],
-            [
-              {
-                "op": "cut"
-              },
-              {
-                "op": "same",
-                "text": "certain period of time and shares those results publicly in aggregated terms."
-              },
-              {
-                "op": "removed",
-                "text": " Learn more"
-              }
-            ]
-          ],
-          "moreParagraphs": 0
         }
       ]
     },
@@ -11547,7 +11527,26 @@
       "app": "qwen",
       "document": "Terms of Service",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Qwen%20Chat/Terms%20of%20Service.md",
-      "changes": []
+      "changes": [
+        {
+          "otaFetchedAt": "2026-12-30T11:34:49Z",
+          "commit": "25f72c4cc87d9ea34cb17bf812cb6e1d13461fbd",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/25f72c4cc87d9ea34cb17bf812cb6e1d13461fbd",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Previous Versions "
+              },
+              {
+                "op": "added",
+                "text": "(2026-02-06)Previous Versions (2026-05-19)"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        }
+      ]
     },
     {
       "app": "qwen",
