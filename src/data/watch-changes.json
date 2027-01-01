@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-10-01T23:30:15Z",
-    "to": "2026-12-30T23:30:15Z"
+    "from": "2026-10-02T11:30:15Z",
+    "to": "2026-12-31T11:30:15Z"
   },
   "documents": [
     {
@@ -15,6 +15,20 @@
       "document": "Acceptable Use Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/ChatGPT/Acceptable%20Use%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2026-12-31T11:30:15Z",
+          "commit": "fab5ae20c1efe73cabef87d111530fd2701bed6e",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/fab5ae20c1efe73cabef87d111530fd2701bed6e",
+          "paragraphs": [
+            [
+              {
+                "op": "removed",
+                "text": "Updated: yesterday"
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-12-30T23:30:15Z",
           "commit": "d54733008f2d5c73b261e00857c1d66ffcd8928a",
@@ -7041,32 +7055,6 @@
               {
                 "op": "added",
                 "text": "preferences across conversations so you don’t have to repeat info in new chats. You can ask Gemini to remember details simply by talking to it."
-              }
-            ]
-          ],
-          "moreParagraphs": 0
-        },
-        {
-          "otaFetchedAt": "2026-10-02T10:31:59Z",
-          "commit": "a2cbbab68a7697e59bcf0bccf784bbb34b033f7c",
-          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/a2cbbab68a7697e59bcf0bccf784bbb34b033f7c",
-          "paragraphs": [
-            [
-              {
-                "op": "same",
-                "text": "Effective "
-              },
-              {
-                "op": "removed",
-                "text": "2 April"
-              },
-              {
-                "op": "added",
-                "text": "1 October"
-              },
-              {
-                "op": "same",
-                "text": " 2026 | Archived versions | Download PDF"
               }
             ]
           ],
