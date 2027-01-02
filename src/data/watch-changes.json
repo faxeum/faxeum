@@ -6,8 +6,8 @@
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
   "window": {
-    "from": "2026-10-02T11:30:15Z",
-    "to": "2026-12-31T11:30:15Z"
+    "from": "2026-10-03T11:34:04Z",
+    "to": "2027-01-01T11:34:04Z"
   },
   "documents": [
     {
@@ -10693,6 +10693,132 @@
       "document": "Privacy Policy",
       "history": "https://github.com/OpenTermsArchive/genai-eu-versions/commits/main/Perplexity/Privacy%20Policy.md",
       "changes": [
+        {
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
+          "commit": "97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99",
+          "url": "https://github.com/OpenTermsArchive/genai-eu-versions/commit/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99",
+          "paragraphs": [
+            [
+              {
+                "op": "same",
+                "text": "Last updated "
+              },
+              {
+                "op": "removed",
+                "text": "23 October 2026"
+              },
+              {
+                "op": "added",
+                "text": "1 January 2027"
+              }
+            ],
+            [
+              {
+                "op": "same",
+                "text": "Our websites and online services are "
+              },
+              {
+                "op": "removed",
+                "text": "not meant"
+              },
+              {
+                "op": "added",
+                "text": "intended only"
+              },
+              {
+                "op": "same",
+                "text": " for "
+              },
+              {
+                "op": "removed",
+                "text": "children under 13"
+              },
+              {
+                "op": "added",
+                "text": "individuals who are at least 18"
+              },
+              {
+                "op": "same",
+                "text": " years "
+              },
+              {
+                "op": "removed",
+                "text": "old,"
+              },
+              {
+                "op": "added",
+                "text": "old"
+              },
+              {
+                "op": "same",
+                "text": " and "
+              },
+              {
+                "op": "removed",
+                "text": "we"
+              },
+              {
+                "op": "added",
+                "text": "legally adults under the laws where they live. If the age of adulthood where you live is higher than 18, you must meet that higher age requirement."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "We"
+              },
+              {
+                "op": "same",
+                "text": " do not knowingly collect personal data from children under "
+              },
+              {
+                "op": "added",
+                "text": "18 except as needed to determine eligibility, block access, or comply with law. If you do not meet our"
+              },
+              {
+                "op": "same",
+                "text": " age "
+              },
+              {
+                "op": "removed",
+                "text": "16 without parental consent. Children under 13"
+              },
+              {
+                "op": "added",
+                "text": "requirements, you"
+              },
+              {
+                "op": "same",
+                "text": " should not give us "
+              },
+              {
+                "op": "removed",
+                "text": "their"
+              },
+              {
+                "op": "added",
+                "text": "your"
+              },
+              {
+                "op": "same",
+                "text": " personal data."
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "Option 3: Email Perplexity’s Privacy Team"
+              }
+            ],
+            [
+              {
+                "op": "added",
+                "text": "You may also contact our privacy team at privacy@perplexity.ai."
+              }
+            ]
+          ],
+          "moreParagraphs": 0
+        },
         {
           "otaFetchedAt": "2026-11-16T23:34:30Z",
           "commit": "04c1ed34a03de4b780d147566153c921034c7cb4",

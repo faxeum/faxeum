@@ -5,7 +5,7 @@
     "openTermsArchive": "https://opentermsarchive.org",
     "license": "https://opendatacommons.org/licenses/by/1-0/"
   },
-  "checkedAt": "2026-12-31T23:35:40Z",
+  "checkedAt": "2027-01-01T23:35:35Z",
   "questions": [
     {
       "id": "training",
@@ -1141,8 +1141,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=We%20also%20use%20data%20to%3A,products%2C%20including%20our%20AI%20models.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1159,8 +1159,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=We%20keep%20your%20personal%20data,required%20or%20permitted%20by%20law.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1172,8 +1172,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=Note%2C%20however%2C%20that%20in%20many,or%20for%20other%20business%20purposes.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1190,8 +1190,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=We%20also%20use%20this%20data,to%20your%20interests%20and%20needs.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1203,8 +1203,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=Among%20other%20things%2C%20third%20parties,about%20our%20products%20or%20services.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1216,8 +1216,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=We%20may%20share%20data%20with,a%20cookie%20or%20a%20pixel).",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1229,8 +1229,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=You%20can%20export%20or%20delete,yourself%20from%20your%20account%20settings.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1242,8 +1242,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=Go%20to%20https%3A%2F%2Fwww.perplexity.ai%2Faccount%2Fdetails%2C%20or%20click,Delete%20account%20%2F%20Learn%20more.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
@@ -1255,8 +1255,8 @@
           "document": "Privacy Policy",
           "vendorUrl": "https://www.perplexity.ai/hub/legal/privacy-policy",
           "vendorLink": "https://www.perplexity.ai/hub/legal/privacy-policy#:~:text=By%20submitting%20your%20personal%20data,limited%20to%2C%20the%20United%20States.",
-          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/346f5208f0816e29a19def633d3e127cc9db7be1/Perplexity/Privacy%20Policy.md",
-          "otaFetchedAt": "2026-12-15T23:34:22Z",
+          "otaVersionUrl": "https://github.com/OpenTermsArchive/genai-eu-versions/blob/97cd7c06e3a34fb5bbe11acb9d66eab0777d4a99/Perplexity/Privacy%20Policy.md",
+          "otaFetchedAt": "2027-01-01T11:34:04Z",
           "state": "live",
           "since": null
         },
